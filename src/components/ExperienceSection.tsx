@@ -19,8 +19,8 @@ export default function ExperienceSection() {
           </h2>
           <p className="text-base leading-relaxed text-slate-400 sm:text-[17px]">
             Current Data Analyst experience at Madul Tech Software Private
-            Limited in Hyderabad, preceded by two years of UK commercial
-            operations and daily financial reporting in London.
+            Limited in Hyderabad, preceded by UK commercial operations and daily
+            financial reporting experience in London (Oct 2022 – Jan 2024).
           </p>
         </div>
 

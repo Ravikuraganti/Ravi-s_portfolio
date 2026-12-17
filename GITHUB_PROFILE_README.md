@@ -11,8 +11,8 @@
 ---
 
 ### About Me
-- Data Analyst at **Madul Tech Software Private Limited** (Hyderabad, India | Mar 2024 – Present), building recurring SQL, Excel, Power BI, and Tableau reports and KPI dashboards.
-- Previously worked at **Betfred** (London, UK | 2022 – 2024) supporting high-volume transactions, daily business figures, and end-of-day cash reconciliation.
+- Data Analyst at **Madul Tech Software Private Limited** (Hyderabad, India | Aug 2024 – Present), building recurring SQL, Excel, Power BI, and Tableau reports and KPI dashboards.
+- Previously worked at **Betfred** (London, UK | Oct 2022 – Jan 2024) supporting high-volume transactions, daily business figures, and end-of-day cash reconciliation.
 - **Education:** MSc in Management & International Business — *Birmingham City University, UK (2021)* | B.Com — *GITAM University, India (2019)*
 
 ### Core Analytics Stack

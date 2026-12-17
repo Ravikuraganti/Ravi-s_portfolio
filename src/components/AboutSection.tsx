@@ -32,8 +32,8 @@ export default function AboutSection() {
               </strong>{" "}
               from Birmingham City University (UK), a{" "}
               <strong className="font-medium text-slate-200">B.Com</strong> from
-              GITAM University, and two years handling daily financial
-              reconciliation and transaction reporting in London.
+              GITAM University, and prior UK retail operations and daily
+              financial reconciliation experience in London (Oct 2022 – Jan 2024).
             </p>
             <p className="text-base leading-relaxed text-slate-400">
               Based in{" "}

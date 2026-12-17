@@ -24,7 +24,7 @@ export const PROFILE = {
   heroSummary:
     "Data Analyst with professional experience in business reporting and data analysis at Madul Tech Software Private Limited (Hyderabad) and prior UK operations experience in London. Skilled in SQL (MySQL), Python, Pandas, Power BI, Tableau, and Excel.",
   identityBadgeRole: "DATA ANALYST",
-  identityBadgeExp: "Madul Tech · Mar 2024 – Present",
+  identityBadgeExp: "Madul Tech · Aug 2024 – Present",
   proofStrip: [
     {
       id: "stack",
@@ -35,8 +35,8 @@ export const PROFILE = {
     {
       id: "experience",
       label: "Work Experience",
-      value: "Madul Tech · Mar 2024 – Present",
-      detail: "Data Analyst + Betfred, UK (2022–24)",
+      value: "Madul Tech · Aug 2024 – Present",
+      detail: "Data Analyst + Betfred, UK (Oct 2022–Jan 2024)",
     },
     {
       id: "education",
@@ -435,7 +435,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: "Data Analyst",
     company: "Madul Tech Software Private Limited",
     location: "Hyderabad, India",
-    period: "Mar 2024 – Present",
+    period: "Aug 2024 – Present",
     highlightTag: "Current Role · Analytics & Reporting",
     summary:
       "Transforming business data into reliable recurring reports, KPI dashboards, and actionable stakeholder recommendations.",
@@ -450,7 +450,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: "Sales Assistant",
     company: "Betfred",
     location: "London, United Kingdom",
-    period: "2022 – 2024",
+    period: "Oct 2022 – Jan 2024",
     highlightTag: "UK Operations & Daily Reporting",
     summary:
       "Processed high-volume transactions and supported daily financial reconciliation and business monitoring in a regulated UK retail environment.",
