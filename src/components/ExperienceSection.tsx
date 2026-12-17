@@ -15,18 +15,18 @@ export default function ExperienceSection() {
             Experience &amp; Education
           </p>
           <h2 className="font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-            Commercial Background &amp; Academic Credentials
+            Analytics Experience &amp; Academic Credentials
           </h2>
           <p className="text-base leading-relaxed text-slate-400 sm:text-[17px]">
-            Two years of front-line UK commercial operations and daily financial
-            reporting in London, backed by postgraduate international business
-            study.
+            Current Data Analyst experience at Madul Tech Software Private
+            Limited in Hyderabad, preceded by two years of UK commercial
+            operations and daily financial reporting in London.
           </p>
         </div>
 
         <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-12">
-          {/* Commercial Experience (7 cols) */}
-          <div className="space-y-4 lg:col-span-7">
+          {/* Professional Experience (7 cols) */}
+          <div className="space-y-5 lg:col-span-7">
             <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-400">
               <Briefcase className="h-4 w-4 text-accent-blue" />
               Professional Experience
@@ -44,6 +44,11 @@ export default function ExperienceSection() {
                     </p>
                     <h3 className="mt-1.5 font-display text-xl font-semibold text-white">
                       {exp.role}
+                      {exp.roleProgression && (
+                        <span className="ml-2 text-xs font-normal italic text-slate-400">
+                          ({exp.roleProgression})
+                        </span>
+                      )}
                     </h3>
                     <p className="mt-0.5 text-sm font-semibold text-accent-blue">
                       {exp.company}
@@ -66,14 +71,49 @@ export default function ExperienceSection() {
                   {exp.summary}
                 </p>
 
-                <ul className="mt-4 space-y-2.5 text-sm leading-relaxed text-slate-400">
-                  {exp.bullets.map((bullet) => (
-                    <li key={bullet} className="flex items-start gap-3">
-                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-cyan" />
-                      <span>{bullet}</span>
-                    </li>
-                  ))}
-                </ul>
+                {exp.projects && exp.projects.length > 0 && (
+                  <div className="mt-6 space-y-6">
+                    {exp.projects.map((proj) => (
+                      <div
+                        key={proj.title}
+                        className="border-l-2 border-cyan-400/40 pl-4"
+                      >
+                        <div className="flex flex-wrap items-baseline justify-between gap-2">
+                          <h4 className="font-display text-sm font-semibold text-white">
+                            {proj.title}
+                            {proj.roleNote && (
+                              <span className="ml-1.5 text-xs font-normal italic text-slate-400">
+                                ({proj.roleNote})
+                              </span>
+                            )}
+                          </h4>
+                          <span className="text-[11px] font-medium text-accent-cyan">
+                            {proj.stack}
+                          </span>
+                        </div>
+                        <ul className="mt-2.5 space-y-2 text-sm leading-relaxed text-slate-400">
+                          {proj.bullets.map((bullet) => (
+                            <li key={bullet} className="flex items-start gap-3">
+                              <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-cyan" />
+                              <span>{bullet}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                {exp.bullets && exp.bullets.length > 0 && (
+                  <ul className="mt-4 space-y-2.5 text-sm leading-relaxed text-slate-400">
+                    {exp.bullets.map((bullet) => (
+                      <li key={bullet} className="flex items-start gap-3">
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-cyan" />
+                        <span>{bullet}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
             ))}
           </div>

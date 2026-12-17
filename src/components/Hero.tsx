@@ -215,7 +215,7 @@ export default function Hero() {
                       Data Analyst
                     </p>
                     <p className="mt-0.5 text-xs font-medium text-slate-200">
-                      SQL · Power BI · Tableau · Excel
+                      SQL · Python · Power BI · Tableau · Excel
                     </p>
                   </div>
                 </div>

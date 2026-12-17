@@ -22,21 +22,21 @@ export const PROFILE = {
   heroHeadline: "Turning Business Data into",
   heroHeadlineAccent: "Clear, Actionable Decisions.",
   heroSummary:
-    "Data Analyst with 2+ years of UK commercial experience in sales, operations, and daily financial reporting. Skilled in SQL (MySQL), Power BI, Tableau, and Excel, with a focus on turning raw datasets into executive dashboards and business insights.",
+    "Data Analyst at Madul Tech Software Private Limited (promoted from Data Associate), with prior UK commercial operations and daily financial reporting experience in London. Skilled in SQL (MySQL), Python, Pandas, Power BI, Tableau, Excel, and Statistics.",
   identityBadgeRole: "DATA ANALYST",
-  identityBadgeExp: "2+ Years UK Commercial Ops",
+  identityBadgeExp: "Madul Tech · Mar 2024 – Present",
   proofStrip: [
     {
       id: "stack",
       label: "Core Analytics Stack",
-      value: "SQL · Power BI · Tableau · Excel",
-      detail: "MySQL Workbench, Data Modeling & BI",
+      value: "SQL · Python · Power BI · Tableau",
+      detail: "MySQL, Pandas, Excel & Statistics",
     },
     {
       id: "experience",
-      label: "Commercial Experience",
-      value: "2+ Years · London, UK",
-      detail: "Sales · Operations · Financial Reporting",
+      label: "Work Experience",
+      value: "Madul Tech · Mar 2024 – Present",
+      detail: "Data Analyst + UK Ops (Betfred, 2022–24)",
     },
     {
       id: "education",
@@ -47,8 +47,8 @@ export const PROFILE = {
     {
       id: "focus",
       label: "Focus Areas",
-      value: "Dashboards · KPI Reporting",
-      detail: "Customer & Profitability Insights",
+      value: "Dashboards · Retention · KPIs",
+      detail: "E-Commerce, Churn & Margin Insights",
     },
   ],
 };
@@ -234,14 +234,14 @@ ORDER BY profit_k DESC;`;
 export const SKILLS_CATEGORIES = [
   {
     id: "sql",
-    category: "Data Querying & Databases",
-    primaryTool: "SQL (MySQL)",
+    category: "Programming & Databases",
+    primaryTool: "SQL (MySQL) & Python",
     badge: "Core Query Engine",
     description:
-      "Writing structured analytical queries to clean, join, and aggregate multi-table business datasets in MySQL Workbench.",
+      "Writing structured SQL queries and Python/Pandas workflows to clean, join, segment, and analyze multi-table business datasets.",
     capabilities: [
-      "Multi-table JOINs & Subqueries",
-      "GROUP BY & KPI Aggregations",
+      "SQL JOINs, Subqueries & GROUP BY",
+      "Python & Pandas EDA",
       "Data Cleaning & Deduplication",
       "MySQL Workbench",
     ],
@@ -276,21 +276,73 @@ export const SKILLS_CATEGORIES = [
   },
   {
     id: "ops",
-    category: "Business & Ops Reporting",
+    category: "Statistics & Business Reporting",
     primaryTool: "Commercial Analytics",
     badge: "Domain Strength",
     description:
-      "Bridging technical analysis with real-world commercial acumen gained from UK retail operations and international business study.",
+      "Combining statistical segmentation with real-world commercial acumen from Hyderabad IT analytics and UK retail operations.",
     capabilities: [
+      "Statistical & Churn Analysis",
       "Daily Financial & EOD Figures",
       "Cash-Handling Reconciliation",
-      "Customer Pattern Monitoring",
-      "Profitability Recommendations",
+      "Profitability & Retention Insights",
     ],
   },
 ];
 
-export const EXPERIENCE = [
+export interface ExperienceProject {
+  title: string;
+  roleNote?: string;
+  stack: string;
+  bullets: string[];
+}
+
+export interface ExperienceItem {
+  role: string;
+  roleProgression?: string;
+  company: string;
+  location: string;
+  period: string;
+  highlightTag: string;
+  summary: string;
+  bullets?: string[];
+  projects?: ExperienceProject[];
+}
+
+export const EXPERIENCE: ExperienceItem[] = [
+  {
+    role: "Data Analyst",
+    roleProgression: "Progressed from Data Associate",
+    company: "Madul Tech Software Private Limited",
+    location: "Hyderabad, Telangana, India",
+    period: "Mar 2024 – Present",
+    highlightTag: "Current Role · Analytics & BI",
+    summary:
+      "Delivering end-to-end SQL, Python/Pandas, Power BI, and statistical analytics solutions across e-commerce sales performance and customer retention.",
+    projects: [
+      {
+        title: "Customer Churn & Retention Analytics",
+        stack: "SQL · Python · Pandas · Power BI · Statistics",
+        bullets: [
+          "Analyzed customer subscription, usage, payment, and engagement data using SQL and Python/Pandas to identify factors associated with customer churn.",
+          "Developed an interactive Power BI dashboard monitoring churn rate, retention rate, customer tenure, subscription plans, and churn trends across customer segments.",
+          "Performed customer segmentation and statistical analysis to identify high-risk customer groups and key retention patterns.",
+          "Presented data-driven recommendations focused on customer onboarding, retention strategies, and reducing churn.",
+        ],
+      },
+      {
+        title: "E-Commerce Sales & Customer Analytics Dashboard",
+        roleNote: "Data Associate",
+        stack: "SQL · Python · Pandas · Power BI · Excel",
+        bullets: [
+          "Analyzed e-commerce sales, customer, product, and regional data using SQL and Python/Pandas to identify revenue trends, customer behavior, and product performance.",
+          "Built an interactive Power BI dashboard tracking revenue, orders, profit, average order value (AOV), customer segments, and monthly sales trends.",
+          "Performed KPI and profitability analysis to identify high-performing products, low-margin categories, and customer segments requiring business attention.",
+          "Transformed analytical findings into actionable business recommendations for sales growth, customer retention, and product optimization.",
+        ],
+      },
+    ],
+  },
   {
     role: "Sales & Operations Assistant",
     company: "Betfred",

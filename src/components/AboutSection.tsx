@@ -18,24 +18,31 @@ export default function AboutSection() {
               Bridging Commercial Operations &amp; Business Intelligence
             </h2>
             <p className="text-base leading-relaxed text-slate-400">
-              With an{" "}
+              Currently working as a{" "}
+              <strong className="font-medium text-slate-200">
+                Data Analyst
+              </strong>{" "}
+              (progressed from Data Associate) at{" "}
+              <strong className="font-medium text-slate-200">
+                Madul Tech Software Private Limited
+              </strong>{" "}
+              in Hyderabad, backed by an{" "}
               <strong className="font-medium text-slate-200">
                 MSc in Management &amp; International Business
               </strong>{" "}
               from Birmingham City University (UK), a{" "}
               <strong className="font-medium text-slate-200">B.Com</strong> from
               GITAM University, and two years handling daily financial
-              reconciliation and transaction reporting in London, I approach
-              datasets from a practical business lens first.
+              reconciliation and transaction reporting in London.
             </p>
             <p className="text-base leading-relaxed text-slate-400">
               Based in{" "}
               <strong className="font-medium text-slate-200">
                 {PROFILE.location}
               </strong>{" "}
-              and open to relocation, I focus on building reliable SQL queries,
-              clean Excel models, and intuitive Power BI / Tableau dashboards
-              that help teams act with clarity.
+              and open to relocation, I focus on SQL queries, Python/Pandas
+              analysis, Excel models, statistical segmentation, and intuitive
+              Power BI / Tableau dashboards that help teams act with clarity.
             </p>
           </div>
 
