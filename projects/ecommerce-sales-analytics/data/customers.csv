@@ -1,0 +1,2401 @@
+customer_id,signup_date,region,city_tier,segment
+CUST-0001,2023-07-03,South,Tier 1,Consumer
+CUST-0002,2024-03-09,South,Tier 1,Consumer
+CUST-0003,2024-01-25,North,Tier 2,Small Business
+CUST-0004,2023-11-08,East,Tier 1,Consumer
+CUST-0005,2023-11-06,West,Tier 3,Consumer
+CUST-0006,2024-04-09,West,Tier 1,Consumer
+CUST-0007,2023-07-02,East,Tier 1,Small Business
+CUST-0008,2024-02-10,South,Tier 1,Corporate
+CUST-0009,2023-08-13,West,Tier 1,Small Business
+CUST-0010,2023-07-05,South,Tier 1,Corporate
+CUST-0011,2023-12-10,East,Tier 2,Small Business
+CUST-0012,2024-05-22,North,Tier 1,Small Business
+CUST-0013,2024-02-24,South,Tier 2,Consumer
+CUST-0014,2024-03-04,South,Tier 3,Small Business
+CUST-0015,2024-02-17,West,Tier 2,Consumer
+CUST-0016,2024-03-13,South,Tier 2,Consumer
+CUST-0017,2023-12-05,South,Tier 1,Consumer
+CUST-0018,2023-07-17,South,Tier 1,Small Business
+CUST-0019,2024-04-02,East,Tier 1,Small Business
+CUST-0020,2023-11-12,West,Tier 3,Corporate
+CUST-0021,2023-11-30,West,Tier 2,Corporate
+CUST-0022,2023-10-14,West,Tier 1,Corporate
+CUST-0023,2023-08-06,North,Tier 1,Consumer
+CUST-0024,2024-05-04,East,Tier 3,Corporate
+CUST-0025,2024-03-12,West,Tier 2,Small Business
+CUST-0026,2024-01-22,North,Tier 2,Corporate
+CUST-0027,2023-10-25,South,Tier 3,Consumer
+CUST-0028,2024-03-27,South,Tier 2,Consumer
+CUST-0029,2023-12-17,North,Tier 2,Corporate
+CUST-0030,2023-11-09,West,Tier 1,Consumer
+CUST-0031,2023-11-12,West,Tier 1,Consumer
+CUST-0032,2023-08-22,South,Tier 3,Consumer
+CUST-0033,2023-07-04,West,Tier 2,Consumer
+CUST-0034,2023-12-20,East,Tier 1,Consumer
+CUST-0035,2024-04-20,West,Tier 2,Corporate
+CUST-0036,2023-06-24,West,Tier 1,Corporate
+CUST-0037,2024-04-09,West,Tier 3,Corporate
+CUST-0038,2024-03-29,South,Tier 1,Consumer
+CUST-0039,2023-09-10,West,Tier 3,Consumer
+CUST-0040,2024-01-17,West,Tier 2,Consumer
+CUST-0041,2023-07-31,North,Tier 1,Consumer
+CUST-0042,2024-03-03,South,Tier 1,Consumer
+CUST-0043,2024-02-11,South,Tier 3,Small Business
+CUST-0044,2023-10-08,West,Tier 1,Corporate
+CUST-0045,2023-06-25,South,Tier 1,Consumer
+CUST-0046,2024-05-20,West,Tier 2,Consumer
+CUST-0047,2023-11-10,East,Tier 1,Consumer
+CUST-0048,2024-04-21,West,Tier 1,Consumer
+CUST-0049,2024-02-03,North,Tier 1,Consumer
+CUST-0050,2024-03-11,North,Tier 3,Consumer
+CUST-0051,2024-03-04,West,Tier 1,Consumer
+CUST-0052,2023-08-11,West,Tier 1,Consumer
+CUST-0053,2023-10-11,West,Tier 1,Corporate
+CUST-0054,2023-11-18,East,Tier 1,Consumer
+CUST-0055,2023-11-29,West,Tier 1,Consumer
+CUST-0056,2023-06-16,North,Tier 1,Consumer
+CUST-0057,2023-12-17,East,Tier 1,Consumer
+CUST-0058,2023-07-27,North,Tier 1,Small Business
+CUST-0059,2024-02-27,South,Tier 3,Small Business
+CUST-0060,2024-02-05,North,Tier 1,Corporate
+CUST-0061,2024-05-02,West,Tier 1,Small Business
+CUST-0062,2024-02-27,South,Tier 3,Consumer
+CUST-0063,2023-10-12,South,Tier 3,Consumer
+CUST-0064,2024-05-19,North,Tier 2,Consumer
+CUST-0065,2023-10-28,South,Tier 1,Consumer
+CUST-0066,2023-09-27,East,Tier 1,Corporate
+CUST-0067,2024-04-26,West,Tier 1,Consumer
+CUST-0068,2023-10-14,North,Tier 1,Consumer
+CUST-0069,2023-06-28,South,Tier 1,Consumer
+CUST-0070,2023-11-19,South,Tier 2,Consumer
+CUST-0071,2024-03-17,North,Tier 1,Corporate
+CUST-0072,2023-08-09,South,Tier 2,Consumer
+CUST-0073,2023-11-16,South,Tier 1,Consumer
+CUST-0074,2023-07-18,South,Tier 1,Consumer
+CUST-0075,2024-02-06,West,Tier 2,Small Business
+CUST-0076,2023-11-21,South,Tier 3,Consumer
+CUST-0077,2023-09-29,West,Tier 1,Small Business
+CUST-0078,2023-08-22,West,Tier 2,Consumer
+CUST-0079,2023-12-24,North,Tier 1,Consumer
+CUST-0080,2024-01-31,South,Tier 1,Corporate
+CUST-0081,2024-05-09,South,Tier 2,Consumer
+CUST-0082,2023-11-07,South,Tier 1,Consumer
+CUST-0083,2023-07-29,South,Tier 1,Small Business
+CUST-0084,2024-03-30,East,Tier 2,Consumer
+CUST-0085,2024-01-16,North,Tier 1,Consumer
+CUST-0086,2024-02-11,North,Tier 1,Small Business
+CUST-0087,2023-07-06,South,Tier 1,Consumer
+CUST-0088,2023-09-23,South,Tier 3,Consumer
+CUST-0089,2024-03-07,South,Tier 2,Consumer
+CUST-0090,2024-03-30,South,Tier 1,Small Business
+CUST-0091,2023-11-06,South,Tier 1,Consumer
+CUST-0092,2024-03-20,East,Tier 2,Consumer
+CUST-0093,2024-04-03,South,Tier 1,Small Business
+CUST-0094,2023-10-20,South,Tier 2,Small Business
+CUST-0095,2024-04-23,South,Tier 2,Corporate
+CUST-0096,2023-09-14,South,Tier 1,Consumer
+CUST-0097,2023-08-27,West,Tier 1,Consumer
+CUST-0098,2024-02-05,West,Tier 1,Consumer
+CUST-0099,2024-01-19,East,Tier 1,Small Business
+CUST-0100,2023-07-22,South,Tier 1,Consumer
+CUST-0101,2024-03-30,West,Tier 3,Consumer
+CUST-0102,2023-08-12,South,Tier 1,Consumer
+CUST-0103,2024-03-20,East,Tier 2,Corporate
+CUST-0104,2023-06-03,West,Tier 2,Small Business
+CUST-0105,2024-03-17,North,Tier 1,Consumer
+CUST-0106,2024-03-14,North,Tier 1,Corporate
+CUST-0107,2024-03-11,East,Tier 1,Corporate
+CUST-0108,2024-01-29,East,Tier 2,Consumer
+CUST-0109,2023-11-20,West,Tier 1,Consumer
+CUST-0110,2024-02-13,North,Tier 2,Small Business
+CUST-0111,2023-09-10,South,Tier 3,Consumer
+CUST-0112,2024-03-11,North,Tier 2,Consumer
+CUST-0113,2023-12-20,South,Tier 3,Consumer
+CUST-0114,2023-11-15,West,Tier 2,Corporate
+CUST-0115,2023-12-02,West,Tier 3,Consumer
+CUST-0116,2023-12-25,East,Tier 3,Small Business
+CUST-0117,2023-06-14,South,Tier 2,Consumer
+CUST-0118,2023-07-22,West,Tier 3,Consumer
+CUST-0119,2023-08-29,East,Tier 3,Corporate
+CUST-0120,2023-07-12,North,Tier 2,Consumer
+CUST-0121,2023-11-08,South,Tier 2,Consumer
+CUST-0122,2024-01-30,South,Tier 2,Consumer
+CUST-0123,2024-01-25,West,Tier 3,Small Business
+CUST-0124,2023-11-19,East,Tier 1,Consumer
+CUST-0125,2024-04-08,South,Tier 3,Consumer
+CUST-0126,2023-12-24,North,Tier 2,Consumer
+CUST-0127,2023-06-29,South,Tier 3,Consumer
+CUST-0128,2024-03-06,South,Tier 1,Consumer
+CUST-0129,2023-12-27,West,Tier 2,Consumer
+CUST-0130,2024-01-18,West,Tier 2,Consumer
+CUST-0131,2023-12-24,East,Tier 3,Consumer
+CUST-0132,2023-12-20,South,Tier 3,Small Business
+CUST-0133,2023-07-04,South,Tier 2,Small Business
+CUST-0134,2023-12-22,North,Tier 2,Consumer
+CUST-0135,2024-03-17,North,Tier 1,Consumer
+CUST-0136,2023-09-19,North,Tier 3,Consumer
+CUST-0137,2024-01-07,West,Tier 1,Corporate
+CUST-0138,2023-06-12,East,Tier 2,Consumer
+CUST-0139,2023-10-05,North,Tier 2,Consumer
+CUST-0140,2023-11-07,South,Tier 1,Consumer
+CUST-0141,2024-05-24,West,Tier 1,Consumer
+CUST-0142,2023-08-18,North,Tier 1,Consumer
+CUST-0143,2023-09-09,South,Tier 3,Consumer
+CUST-0144,2023-10-28,South,Tier 2,Small Business
+CUST-0145,2024-05-28,North,Tier 1,Small Business
+CUST-0146,2024-04-07,East,Tier 2,Small Business
+CUST-0147,2023-06-13,South,Tier 1,Small Business
+CUST-0148,2023-08-25,South,Tier 3,Consumer
+CUST-0149,2024-03-26,South,Tier 1,Corporate
+CUST-0150,2023-06-22,West,Tier 1,Small Business
+CUST-0151,2024-04-08,East,Tier 1,Small Business
+CUST-0152,2023-09-11,North,Tier 2,Small Business
+CUST-0153,2024-04-30,West,Tier 1,Consumer
+CUST-0154,2023-09-16,West,Tier 2,Consumer
+CUST-0155,2023-11-06,North,Tier 2,Consumer
+CUST-0156,2024-01-28,West,Tier 1,Consumer
+CUST-0157,2023-07-17,South,Tier 1,Consumer
+CUST-0158,2023-12-21,South,Tier 1,Consumer
+CUST-0159,2023-12-02,East,Tier 3,Consumer
+CUST-0160,2024-03-13,West,Tier 1,Corporate
+CUST-0161,2024-05-29,East,Tier 3,Small Business
+CUST-0162,2024-01-29,South,Tier 1,Small Business
+CUST-0163,2023-10-28,East,Tier 1,Consumer
+CUST-0164,2023-10-27,West,Tier 1,Small Business
+CUST-0165,2023-10-31,South,Tier 1,Corporate
+CUST-0166,2024-03-24,South,Tier 2,Small Business
+CUST-0167,2023-09-26,West,Tier 2,Small Business
+CUST-0168,2023-07-31,West,Tier 1,Consumer
+CUST-0169,2023-10-01,West,Tier 2,Consumer
+CUST-0170,2023-06-09,South,Tier 2,Small Business
+CUST-0171,2023-07-09,West,Tier 3,Corporate
+CUST-0172,2023-07-03,North,Tier 3,Consumer
+CUST-0173,2024-03-08,South,Tier 2,Consumer
+CUST-0174,2024-02-19,East,Tier 3,Consumer
+CUST-0175,2024-02-10,North,Tier 2,Consumer
+CUST-0176,2023-11-16,West,Tier 2,Corporate
+CUST-0177,2024-02-17,East,Tier 2,Small Business
+CUST-0178,2023-07-29,North,Tier 1,Consumer
+CUST-0179,2024-04-24,East,Tier 2,Consumer
+CUST-0180,2023-11-30,South,Tier 3,Consumer
+CUST-0181,2024-05-08,South,Tier 1,Consumer
+CUST-0182,2023-07-26,West,Tier 3,Consumer
+CUST-0183,2023-11-29,South,Tier 3,Small Business
+CUST-0184,2024-02-10,North,Tier 1,Small Business
+CUST-0185,2023-11-28,North,Tier 2,Consumer
+CUST-0186,2023-11-10,West,Tier 3,Small Business
+CUST-0187,2023-07-31,East,Tier 3,Small Business
+CUST-0188,2023-10-18,West,Tier 1,Consumer
+CUST-0189,2023-08-27,North,Tier 1,Small Business
+CUST-0190,2023-09-19,West,Tier 2,Small Business
+CUST-0191,2024-02-05,North,Tier 1,Small Business
+CUST-0192,2024-01-17,North,Tier 1,Consumer
+CUST-0193,2024-01-08,West,Tier 1,Consumer
+CUST-0194,2023-10-11,West,Tier 1,Consumer
+CUST-0195,2024-05-16,North,Tier 2,Consumer
+CUST-0196,2023-07-02,West,Tier 2,Consumer
+CUST-0197,2023-10-04,South,Tier 2,Small Business
+CUST-0198,2023-07-14,North,Tier 2,Consumer
+CUST-0199,2023-10-02,South,Tier 1,Consumer
+CUST-0200,2024-05-17,South,Tier 1,Corporate
+CUST-0201,2023-10-12,South,Tier 1,Consumer
+CUST-0202,2024-04-27,West,Tier 1,Consumer
+CUST-0203,2023-11-28,North,Tier 1,Consumer
+CUST-0204,2024-02-11,South,Tier 1,Consumer
+CUST-0205,2023-11-14,West,Tier 1,Consumer
+CUST-0206,2023-09-06,West,Tier 1,Small Business
+CUST-0207,2024-03-05,North,Tier 2,Consumer
+CUST-0208,2024-05-19,West,Tier 2,Consumer
+CUST-0209,2023-09-05,North,Tier 3,Consumer
+CUST-0210,2024-03-11,East,Tier 2,Corporate
+CUST-0211,2023-09-04,North,Tier 2,Consumer
+CUST-0212,2024-02-17,North,Tier 1,Small Business
+CUST-0213,2024-03-14,North,Tier 2,Consumer
+CUST-0214,2023-11-12,North,Tier 1,Small Business
+CUST-0215,2024-02-24,West,Tier 1,Consumer
+CUST-0216,2023-09-08,East,Tier 1,Consumer
+CUST-0217,2023-06-29,South,Tier 1,Consumer
+CUST-0218,2023-07-06,South,Tier 1,Small Business
+CUST-0219,2023-11-11,North,Tier 2,Consumer
+CUST-0220,2024-04-25,North,Tier 3,Consumer
+CUST-0221,2023-07-17,East,Tier 2,Consumer
+CUST-0222,2023-11-14,South,Tier 2,Consumer
+CUST-0223,2024-02-12,South,Tier 2,Small Business
+CUST-0224,2023-08-13,South,Tier 1,Consumer
+CUST-0225,2024-02-19,South,Tier 2,Consumer
+CUST-0226,2023-09-20,South,Tier 2,Consumer
+CUST-0227,2024-03-22,West,Tier 1,Consumer
+CUST-0228,2023-12-29,West,Tier 1,Consumer
+CUST-0229,2023-12-17,East,Tier 3,Consumer
+CUST-0230,2023-08-04,South,Tier 2,Consumer
+CUST-0231,2023-11-17,North,Tier 2,Corporate
+CUST-0232,2024-04-08,East,Tier 2,Consumer
+CUST-0233,2023-06-08,West,Tier 1,Small Business
+CUST-0234,2024-03-03,West,Tier 2,Consumer
+CUST-0235,2023-11-27,West,Tier 1,Consumer
+CUST-0236,2024-02-18,North,Tier 1,Consumer
+CUST-0237,2024-01-29,West,Tier 2,Consumer
+CUST-0238,2023-11-05,South,Tier 1,Small Business
+CUST-0239,2023-09-21,North,Tier 2,Small Business
+CUST-0240,2024-01-15,North,Tier 1,Small Business
+CUST-0241,2023-07-22,West,Tier 2,Small Business
+CUST-0242,2023-12-31,West,Tier 2,Consumer
+CUST-0243,2023-07-05,West,Tier 2,Consumer
+CUST-0244,2024-01-24,West,Tier 2,Small Business
+CUST-0245,2024-01-16,West,Tier 3,Consumer
+CUST-0246,2023-07-01,South,Tier 2,Consumer
+CUST-0247,2024-03-03,North,Tier 2,Corporate
+CUST-0248,2023-10-30,South,Tier 2,Corporate
+CUST-0249,2024-03-14,East,Tier 1,Small Business
+CUST-0250,2023-06-16,West,Tier 1,Consumer
+CUST-0251,2023-08-05,East,Tier 1,Small Business
+CUST-0252,2023-11-28,East,Tier 1,Consumer
+CUST-0253,2023-08-08,North,Tier 1,Consumer
+CUST-0254,2023-09-29,North,Tier 1,Consumer
+CUST-0255,2024-01-28,South,Tier 2,Corporate
+CUST-0256,2023-07-23,West,Tier 1,Corporate
+CUST-0257,2024-02-03,West,Tier 3,Small Business
+CUST-0258,2023-07-08,South,Tier 1,Consumer
+CUST-0259,2023-08-03,North,Tier 2,Consumer
+CUST-0260,2024-01-01,South,Tier 1,Consumer
+CUST-0261,2024-03-16,East,Tier 2,Corporate
+CUST-0262,2023-08-02,South,Tier 1,Consumer
+CUST-0263,2023-09-18,West,Tier 2,Consumer
+CUST-0264,2024-05-03,South,Tier 1,Small Business
+CUST-0265,2024-05-27,East,Tier 3,Consumer
+CUST-0266,2023-12-30,East,Tier 1,Small Business
+CUST-0267,2023-11-11,South,Tier 2,Consumer
+CUST-0268,2023-10-05,West,Tier 1,Small Business
+CUST-0269,2024-01-10,East,Tier 2,Consumer
+CUST-0270,2024-01-02,West,Tier 2,Consumer
+CUST-0271,2023-09-16,North,Tier 1,Consumer
+CUST-0272,2023-06-09,West,Tier 1,Consumer
+CUST-0273,2023-07-26,West,Tier 1,Small Business
+CUST-0274,2024-05-15,South,Tier 1,Consumer
+CUST-0275,2023-10-31,South,Tier 3,Consumer
+CUST-0276,2023-11-24,South,Tier 1,Small Business
+CUST-0277,2023-11-18,South,Tier 1,Consumer
+CUST-0278,2024-03-12,North,Tier 3,Small Business
+CUST-0279,2023-06-24,South,Tier 1,Small Business
+CUST-0280,2023-07-01,South,Tier 1,Consumer
+CUST-0281,2023-09-09,South,Tier 2,Small Business
+CUST-0282,2023-11-25,West,Tier 3,Consumer
+CUST-0283,2024-01-31,East,Tier 2,Consumer
+CUST-0284,2023-11-27,West,Tier 2,Consumer
+CUST-0285,2023-11-09,East,Tier 3,Small Business
+CUST-0286,2024-05-08,West,Tier 1,Small Business
+CUST-0287,2023-07-29,North,Tier 3,Consumer
+CUST-0288,2023-12-26,South,Tier 3,Corporate
+CUST-0289,2023-12-15,North,Tier 3,Consumer
+CUST-0290,2023-11-20,South,Tier 1,Corporate
+CUST-0291,2024-03-21,West,Tier 1,Small Business
+CUST-0292,2023-09-06,North,Tier 2,Corporate
+CUST-0293,2024-05-14,East,Tier 2,Corporate
+CUST-0294,2023-09-30,East,Tier 2,Corporate
+CUST-0295,2023-12-16,South,Tier 3,Consumer
+CUST-0296,2023-12-08,East,Tier 2,Small Business
+CUST-0297,2024-04-06,North,Tier 1,Small Business
+CUST-0298,2023-11-08,East,Tier 1,Small Business
+CUST-0299,2023-09-12,South,Tier 1,Consumer
+CUST-0300,2023-06-08,East,Tier 1,Corporate
+CUST-0301,2023-10-11,East,Tier 1,Consumer
+CUST-0302,2024-03-28,North,Tier 3,Consumer
+CUST-0303,2023-06-04,South,Tier 2,Consumer
+CUST-0304,2024-04-23,South,Tier 2,Consumer
+CUST-0305,2023-12-16,North,Tier 1,Small Business
+CUST-0306,2023-07-22,South,Tier 2,Consumer
+CUST-0307,2023-09-19,East,Tier 3,Small Business
+CUST-0308,2023-12-20,South,Tier 3,Corporate
+CUST-0309,2023-09-24,West,Tier 2,Consumer
+CUST-0310,2023-07-10,East,Tier 3,Small Business
+CUST-0311,2024-01-30,West,Tier 2,Consumer
+CUST-0312,2024-02-01,West,Tier 2,Corporate
+CUST-0313,2023-07-14,East,Tier 3,Corporate
+CUST-0314,2023-09-11,East,Tier 1,Consumer
+CUST-0315,2023-08-29,North,Tier 1,Small Business
+CUST-0316,2024-01-27,West,Tier 1,Consumer
+CUST-0317,2024-02-22,West,Tier 2,Consumer
+CUST-0318,2024-02-21,North,Tier 2,Small Business
+CUST-0319,2024-05-08,West,Tier 2,Consumer
+CUST-0320,2024-03-07,West,Tier 1,Small Business
+CUST-0321,2023-09-26,West,Tier 1,Consumer
+CUST-0322,2023-07-10,South,Tier 3,Consumer
+CUST-0323,2024-01-11,North,Tier 1,Corporate
+CUST-0324,2024-04-30,East,Tier 3,Consumer
+CUST-0325,2024-05-21,East,Tier 1,Small Business
+CUST-0326,2023-08-24,West,Tier 2,Consumer
+CUST-0327,2023-08-26,South,Tier 2,Corporate
+CUST-0328,2023-06-14,South,Tier 3,Small Business
+CUST-0329,2023-07-22,West,Tier 1,Consumer
+CUST-0330,2023-12-20,West,Tier 3,Consumer
+CUST-0331,2023-12-17,West,Tier 2,Consumer
+CUST-0332,2023-10-14,West,Tier 2,Corporate
+CUST-0333,2023-09-22,South,Tier 2,Consumer
+CUST-0334,2024-03-29,East,Tier 1,Consumer
+CUST-0335,2023-11-15,West,Tier 2,Small Business
+CUST-0336,2024-03-22,South,Tier 1,Consumer
+CUST-0337,2024-05-17,East,Tier 1,Consumer
+CUST-0338,2023-09-24,East,Tier 2,Consumer
+CUST-0339,2023-08-13,North,Tier 2,Consumer
+CUST-0340,2024-05-13,South,Tier 1,Small Business
+CUST-0341,2024-01-18,North,Tier 1,Corporate
+CUST-0342,2023-09-15,West,Tier 1,Corporate
+CUST-0343,2024-01-13,South,Tier 1,Corporate
+CUST-0344,2023-12-05,West,Tier 2,Consumer
+CUST-0345,2024-04-26,South,Tier 1,Consumer
+CUST-0346,2023-09-02,South,Tier 3,Small Business
+CUST-0347,2024-05-27,West,Tier 1,Corporate
+CUST-0348,2024-05-07,East,Tier 1,Small Business
+CUST-0349,2023-08-05,South,Tier 3,Consumer
+CUST-0350,2023-07-31,West,Tier 1,Small Business
+CUST-0351,2023-12-12,West,Tier 1,Small Business
+CUST-0352,2023-06-17,South,Tier 3,Corporate
+CUST-0353,2023-09-18,West,Tier 3,Small Business
+CUST-0354,2023-11-06,South,Tier 2,Consumer
+CUST-0355,2024-05-19,West,Tier 1,Consumer
+CUST-0356,2024-05-28,East,Tier 2,Consumer
+CUST-0357,2023-07-26,North,Tier 3,Consumer
+CUST-0358,2024-04-21,South,Tier 3,Corporate
+CUST-0359,2023-07-04,East,Tier 1,Consumer
+CUST-0360,2024-02-29,North,Tier 1,Consumer
+CUST-0361,2024-04-04,North,Tier 1,Consumer
+CUST-0362,2024-04-21,East,Tier 1,Small Business
+CUST-0363,2023-08-21,North,Tier 2,Consumer
+CUST-0364,2024-04-22,North,Tier 1,Consumer
+CUST-0365,2023-07-13,East,Tier 1,Corporate
+CUST-0366,2023-12-07,South,Tier 1,Consumer
+CUST-0367,2023-11-19,West,Tier 2,Consumer
+CUST-0368,2023-09-24,West,Tier 1,Consumer
+CUST-0369,2023-06-09,South,Tier 1,Consumer
+CUST-0370,2024-03-08,South,Tier 1,Small Business
+CUST-0371,2023-10-01,South,Tier 3,Corporate
+CUST-0372,2024-01-28,South,Tier 1,Consumer
+CUST-0373,2023-10-28,South,Tier 2,Corporate
+CUST-0374,2023-10-15,North,Tier 1,Small Business
+CUST-0375,2024-04-19,West,Tier 1,Consumer
+CUST-0376,2023-07-05,West,Tier 1,Consumer
+CUST-0377,2024-02-24,East,Tier 1,Consumer
+CUST-0378,2024-02-28,North,Tier 1,Corporate
+CUST-0379,2023-10-17,North,Tier 2,Consumer
+CUST-0380,2023-09-04,North,Tier 2,Consumer
+CUST-0381,2023-06-02,North,Tier 1,Small Business
+CUST-0382,2024-05-07,South,Tier 1,Corporate
+CUST-0383,2024-05-11,South,Tier 2,Small Business
+CUST-0384,2023-08-27,West,Tier 1,Small Business
+CUST-0385,2023-06-12,East,Tier 1,Consumer
+CUST-0386,2023-07-15,North,Tier 1,Corporate
+CUST-0387,2023-06-25,South,Tier 1,Consumer
+CUST-0388,2024-03-30,South,Tier 2,Consumer
+CUST-0389,2024-04-21,West,Tier 3,Corporate
+CUST-0390,2023-07-26,West,Tier 3,Consumer
+CUST-0391,2024-02-28,West,Tier 3,Consumer
+CUST-0392,2023-08-05,West,Tier 1,Small Business
+CUST-0393,2023-10-13,North,Tier 1,Consumer
+CUST-0394,2024-01-05,South,Tier 1,Consumer
+CUST-0395,2024-02-18,North,Tier 1,Small Business
+CUST-0396,2024-04-15,East,Tier 1,Small Business
+CUST-0397,2023-06-17,West,Tier 1,Small Business
+CUST-0398,2023-08-11,West,Tier 1,Consumer
+CUST-0399,2023-09-11,North,Tier 1,Consumer
+CUST-0400,2023-09-22,West,Tier 1,Small Business
+CUST-0401,2024-05-30,North,Tier 2,Consumer
+CUST-0402,2024-03-10,West,Tier 1,Consumer
+CUST-0403,2023-09-25,East,Tier 3,Consumer
+CUST-0404,2024-05-20,North,Tier 1,Consumer
+CUST-0405,2023-11-30,West,Tier 2,Consumer
+CUST-0406,2023-11-30,West,Tier 1,Small Business
+CUST-0407,2023-11-06,North,Tier 2,Corporate
+CUST-0408,2023-07-23,West,Tier 1,Consumer
+CUST-0409,2024-05-07,South,Tier 1,Small Business
+CUST-0410,2023-06-06,South,Tier 2,Consumer
+CUST-0411,2023-08-03,West,Tier 1,Consumer
+CUST-0412,2023-08-23,East,Tier 1,Small Business
+CUST-0413,2023-09-10,East,Tier 3,Consumer
+CUST-0414,2023-07-19,South,Tier 1,Corporate
+CUST-0415,2023-06-07,North,Tier 2,Consumer
+CUST-0416,2024-02-03,West,Tier 2,Consumer
+CUST-0417,2024-05-19,West,Tier 1,Consumer
+CUST-0418,2023-07-15,South,Tier 1,Consumer
+CUST-0419,2023-09-17,North,Tier 1,Corporate
+CUST-0420,2023-12-02,West,Tier 2,Small Business
+CUST-0421,2024-05-04,West,Tier 1,Consumer
+CUST-0422,2024-02-09,South,Tier 1,Consumer
+CUST-0423,2024-03-06,East,Tier 1,Small Business
+CUST-0424,2023-12-30,West,Tier 3,Small Business
+CUST-0425,2023-10-31,South,Tier 2,Consumer
+CUST-0426,2023-08-12,East,Tier 3,Consumer
+CUST-0427,2024-04-11,South,Tier 2,Consumer
+CUST-0428,2024-03-20,West,Tier 2,Consumer
+CUST-0429,2023-06-10,West,Tier 2,Consumer
+CUST-0430,2024-02-17,South,Tier 3,Consumer
+CUST-0431,2023-07-01,South,Tier 2,Consumer
+CUST-0432,2024-02-25,North,Tier 1,Consumer
+CUST-0433,2024-03-28,East,Tier 2,Consumer
+CUST-0434,2023-07-18,East,Tier 2,Corporate
+CUST-0435,2023-11-06,North,Tier 1,Small Business
+CUST-0436,2023-07-16,South,Tier 1,Consumer
+CUST-0437,2023-12-25,South,Tier 1,Consumer
+CUST-0438,2024-05-04,North,Tier 3,Consumer
+CUST-0439,2023-06-30,West,Tier 1,Corporate
+CUST-0440,2023-10-24,East,Tier 3,Small Business
+CUST-0441,2024-05-21,East,Tier 1,Consumer
+CUST-0442,2023-09-18,West,Tier 2,Corporate
+CUST-0443,2023-07-19,South,Tier 1,Small Business
+CUST-0444,2023-11-26,West,Tier 3,Small Business
+CUST-0445,2023-12-03,West,Tier 2,Consumer
+CUST-0446,2024-01-28,South,Tier 1,Consumer
+CUST-0447,2023-09-23,West,Tier 1,Small Business
+CUST-0448,2024-05-14,East,Tier 1,Consumer
+CUST-0449,2023-12-08,North,Tier 1,Small Business
+CUST-0450,2023-09-13,East,Tier 2,Small Business
+CUST-0451,2024-05-16,West,Tier 3,Consumer
+CUST-0452,2024-05-03,West,Tier 2,Consumer
+CUST-0453,2023-11-30,West,Tier 2,Consumer
+CUST-0454,2023-06-10,West,Tier 1,Consumer
+CUST-0455,2024-01-04,North,Tier 3,Small Business
+CUST-0456,2023-12-20,South,Tier 3,Small Business
+CUST-0457,2023-07-25,West,Tier 1,Consumer
+CUST-0458,2024-01-18,North,Tier 3,Small Business
+CUST-0459,2024-04-02,South,Tier 1,Consumer
+CUST-0460,2023-07-09,West,Tier 3,Small Business
+CUST-0461,2024-02-20,West,Tier 3,Consumer
+CUST-0462,2023-07-22,East,Tier 2,Small Business
+CUST-0463,2024-02-29,East,Tier 1,Small Business
+CUST-0464,2023-10-31,West,Tier 2,Consumer
+CUST-0465,2023-06-03,North,Tier 1,Consumer
+CUST-0466,2024-05-18,North,Tier 2,Corporate
+CUST-0467,2023-07-31,North,Tier 1,Consumer
+CUST-0468,2024-01-04,West,Tier 2,Small Business
+CUST-0469,2023-08-06,West,Tier 3,Corporate
+CUST-0470,2024-05-06,North,Tier 1,Corporate
+CUST-0471,2024-02-25,West,Tier 1,Consumer
+CUST-0472,2024-03-20,East,Tier 2,Small Business
+CUST-0473,2023-11-05,East,Tier 1,Corporate
+CUST-0474,2023-11-18,West,Tier 1,Small Business
+CUST-0475,2024-01-18,East,Tier 1,Consumer
+CUST-0476,2024-03-13,North,Tier 1,Consumer
+CUST-0477,2024-04-05,East,Tier 2,Small Business
+CUST-0478,2023-06-07,South,Tier 2,Consumer
+CUST-0479,2024-01-29,North,Tier 1,Consumer
+CUST-0480,2023-07-10,South,Tier 1,Consumer
+CUST-0481,2023-09-14,East,Tier 1,Small Business
+CUST-0482,2024-03-29,North,Tier 1,Consumer
+CUST-0483,2023-08-31,East,Tier 2,Corporate
+CUST-0484,2024-03-17,West,Tier 1,Small Business
+CUST-0485,2023-11-16,West,Tier 2,Corporate
+CUST-0486,2023-08-24,West,Tier 3,Corporate
+CUST-0487,2023-09-30,South,Tier 2,Consumer
+CUST-0488,2023-12-11,South,Tier 2,Small Business
+CUST-0489,2024-03-06,South,Tier 1,Consumer
+CUST-0490,2024-01-08,South,Tier 1,Corporate
+CUST-0491,2024-05-06,East,Tier 1,Consumer
+CUST-0492,2024-04-12,North,Tier 2,Small Business
+CUST-0493,2024-03-01,West,Tier 3,Corporate
+CUST-0494,2024-01-07,East,Tier 1,Consumer
+CUST-0495,2023-09-14,East,Tier 1,Corporate
+CUST-0496,2023-10-29,South,Tier 1,Consumer
+CUST-0497,2023-07-14,West,Tier 2,Consumer
+CUST-0498,2023-10-15,East,Tier 2,Consumer
+CUST-0499,2024-05-04,North,Tier 2,Consumer
+CUST-0500,2023-11-03,East,Tier 3,Small Business
+CUST-0501,2023-07-12,North,Tier 1,Corporate
+CUST-0502,2024-01-24,North,Tier 2,Consumer
+CUST-0503,2024-05-17,South,Tier 2,Small Business
+CUST-0504,2024-04-12,East,Tier 1,Corporate
+CUST-0505,2023-09-09,South,Tier 3,Small Business
+CUST-0506,2023-11-13,North,Tier 1,Consumer
+CUST-0507,2023-12-11,West,Tier 2,Corporate
+CUST-0508,2023-08-30,South,Tier 2,Consumer
+CUST-0509,2023-09-07,North,Tier 3,Small Business
+CUST-0510,2023-08-26,West,Tier 2,Small Business
+CUST-0511,2024-05-29,East,Tier 1,Small Business
+CUST-0512,2024-02-28,South,Tier 3,Consumer
+CUST-0513,2024-04-02,North,Tier 2,Consumer
+CUST-0514,2024-03-25,North,Tier 2,Small Business
+CUST-0515,2024-05-16,West,Tier 2,Consumer
+CUST-0516,2023-07-09,East,Tier 1,Consumer
+CUST-0517,2024-04-17,South,Tier 2,Small Business
+CUST-0518,2023-06-25,East,Tier 3,Small Business
+CUST-0519,2023-11-21,East,Tier 1,Consumer
+CUST-0520,2024-01-03,North,Tier 2,Consumer
+CUST-0521,2023-10-09,West,Tier 3,Corporate
+CUST-0522,2023-07-24,West,Tier 2,Consumer
+CUST-0523,2023-08-10,East,Tier 3,Consumer
+CUST-0524,2024-03-28,South,Tier 1,Consumer
+CUST-0525,2023-09-25,South,Tier 3,Consumer
+CUST-0526,2023-09-22,West,Tier 1,Corporate
+CUST-0527,2024-05-03,South,Tier 2,Consumer
+CUST-0528,2023-07-23,North,Tier 2,Consumer
+CUST-0529,2024-04-30,West,Tier 2,Consumer
+CUST-0530,2024-05-02,South,Tier 3,Consumer
+CUST-0531,2024-01-05,North,Tier 2,Consumer
+CUST-0532,2023-07-31,West,Tier 2,Corporate
+CUST-0533,2023-07-27,East,Tier 1,Small Business
+CUST-0534,2023-09-12,West,Tier 2,Consumer
+CUST-0535,2023-12-28,North,Tier 2,Consumer
+CUST-0536,2023-07-27,East,Tier 1,Consumer
+CUST-0537,2023-11-14,North,Tier 2,Consumer
+CUST-0538,2023-07-13,West,Tier 3,Small Business
+CUST-0539,2023-12-15,South,Tier 2,Consumer
+CUST-0540,2023-06-08,East,Tier 2,Small Business
+CUST-0541,2024-02-14,West,Tier 1,Corporate
+CUST-0542,2023-06-21,West,Tier 2,Consumer
+CUST-0543,2023-08-11,West,Tier 1,Corporate
+CUST-0544,2023-08-03,North,Tier 1,Consumer
+CUST-0545,2024-03-30,East,Tier 2,Consumer
+CUST-0546,2023-06-20,East,Tier 1,Corporate
+CUST-0547,2023-11-04,East,Tier 1,Consumer
+CUST-0548,2024-01-02,South,Tier 2,Consumer
+CUST-0549,2023-12-06,South,Tier 1,Small Business
+CUST-0550,2024-02-04,South,Tier 1,Consumer
+CUST-0551,2024-03-20,East,Tier 1,Corporate
+CUST-0552,2023-10-22,West,Tier 2,Consumer
+CUST-0553,2024-03-29,North,Tier 1,Small Business
+CUST-0554,2023-09-25,North,Tier 2,Consumer
+CUST-0555,2024-05-25,South,Tier 2,Consumer
+CUST-0556,2023-12-02,South,Tier 1,Consumer
+CUST-0557,2024-02-24,West,Tier 3,Corporate
+CUST-0558,2024-04-15,North,Tier 1,Consumer
+CUST-0559,2024-03-16,North,Tier 1,Corporate
+CUST-0560,2024-04-06,North,Tier 1,Consumer
+CUST-0561,2023-12-13,South,Tier 2,Consumer
+CUST-0562,2023-06-16,West,Tier 1,Consumer
+CUST-0563,2023-11-27,West,Tier 3,Consumer
+CUST-0564,2023-08-06,West,Tier 1,Corporate
+CUST-0565,2024-04-20,West,Tier 2,Consumer
+CUST-0566,2023-08-26,West,Tier 1,Small Business
+CUST-0567,2023-08-23,North,Tier 1,Small Business
+CUST-0568,2023-08-31,West,Tier 1,Consumer
+CUST-0569,2024-01-21,West,Tier 2,Small Business
+CUST-0570,2023-12-26,North,Tier 1,Corporate
+CUST-0571,2024-05-12,South,Tier 3,Small Business
+CUST-0572,2023-10-30,East,Tier 2,Consumer
+CUST-0573,2023-09-12,East,Tier 3,Small Business
+CUST-0574,2023-06-18,North,Tier 1,Small Business
+CUST-0575,2023-06-03,East,Tier 2,Consumer
+CUST-0576,2023-10-15,South,Tier 2,Small Business
+CUST-0577,2024-05-03,East,Tier 2,Consumer
+CUST-0578,2023-12-09,South,Tier 3,Small Business
+CUST-0579,2024-04-22,South,Tier 2,Corporate
+CUST-0580,2023-07-08,South,Tier 3,Corporate
+CUST-0581,2023-07-05,West,Tier 2,Small Business
+CUST-0582,2024-03-31,East,Tier 1,Small Business
+CUST-0583,2023-07-09,West,Tier 2,Small Business
+CUST-0584,2023-06-19,West,Tier 2,Consumer
+CUST-0585,2023-10-26,West,Tier 3,Consumer
+CUST-0586,2024-05-03,North,Tier 3,Consumer
+CUST-0587,2024-02-07,South,Tier 1,Consumer
+CUST-0588,2023-07-07,East,Tier 1,Corporate
+CUST-0589,2024-04-01,North,Tier 1,Corporate
+CUST-0590,2024-04-03,West,Tier 2,Consumer
+CUST-0591,2024-03-19,East,Tier 1,Consumer
+CUST-0592,2024-04-25,West,Tier 2,Small Business
+CUST-0593,2023-08-27,West,Tier 2,Consumer
+CUST-0594,2024-05-23,East,Tier 3,Small Business
+CUST-0595,2023-09-26,North,Tier 1,Corporate
+CUST-0596,2024-03-19,West,Tier 2,Consumer
+CUST-0597,2023-12-29,South,Tier 1,Consumer
+CUST-0598,2024-03-11,West,Tier 3,Consumer
+CUST-0599,2024-01-16,South,Tier 1,Consumer
+CUST-0600,2024-01-21,East,Tier 1,Consumer
+CUST-0601,2024-01-11,East,Tier 1,Consumer
+CUST-0602,2024-03-11,East,Tier 3,Consumer
+CUST-0603,2024-02-25,West,Tier 1,Consumer
+CUST-0604,2023-07-20,East,Tier 2,Consumer
+CUST-0605,2024-03-28,East,Tier 2,Small Business
+CUST-0606,2023-12-13,East,Tier 2,Consumer
+CUST-0607,2023-09-26,West,Tier 1,Corporate
+CUST-0608,2023-12-05,South,Tier 1,Consumer
+CUST-0609,2024-05-18,South,Tier 1,Consumer
+CUST-0610,2024-04-09,West,Tier 1,Consumer
+CUST-0611,2024-03-31,West,Tier 2,Small Business
+CUST-0612,2023-11-16,South,Tier 1,Consumer
+CUST-0613,2024-03-13,East,Tier 1,Consumer
+CUST-0614,2023-10-19,West,Tier 1,Consumer
+CUST-0615,2024-02-06,North,Tier 2,Corporate
+CUST-0616,2024-01-20,South,Tier 1,Consumer
+CUST-0617,2023-08-31,East,Tier 2,Consumer
+CUST-0618,2023-09-06,South,Tier 1,Corporate
+CUST-0619,2023-06-23,South,Tier 3,Consumer
+CUST-0620,2023-07-22,East,Tier 2,Consumer
+CUST-0621,2023-11-06,North,Tier 1,Small Business
+CUST-0622,2023-11-22,South,Tier 1,Consumer
+CUST-0623,2023-07-31,South,Tier 1,Consumer
+CUST-0624,2023-10-31,East,Tier 1,Consumer
+CUST-0625,2024-01-07,East,Tier 1,Consumer
+CUST-0626,2023-08-24,West,Tier 3,Corporate
+CUST-0627,2023-10-02,South,Tier 2,Small Business
+CUST-0628,2023-10-13,South,Tier 1,Small Business
+CUST-0629,2023-12-02,North,Tier 2,Consumer
+CUST-0630,2023-10-12,South,Tier 1,Small Business
+CUST-0631,2024-02-24,South,Tier 3,Small Business
+CUST-0632,2023-09-28,North,Tier 1,Consumer
+CUST-0633,2023-11-06,South,Tier 2,Corporate
+CUST-0634,2023-10-17,West,Tier 2,Small Business
+CUST-0635,2023-08-06,West,Tier 1,Small Business
+CUST-0636,2024-02-06,West,Tier 1,Consumer
+CUST-0637,2023-08-25,West,Tier 1,Consumer
+CUST-0638,2023-09-17,South,Tier 3,Small Business
+CUST-0639,2024-03-16,East,Tier 2,Small Business
+CUST-0640,2024-05-12,East,Tier 2,Consumer
+CUST-0641,2024-01-31,West,Tier 2,Consumer
+CUST-0642,2024-04-30,South,Tier 3,Small Business
+CUST-0643,2024-04-07,West,Tier 2,Consumer
+CUST-0644,2023-11-23,North,Tier 2,Consumer
+CUST-0645,2024-03-08,West,Tier 2,Small Business
+CUST-0646,2023-09-28,East,Tier 1,Consumer
+CUST-0647,2023-11-16,South,Tier 3,Consumer
+CUST-0648,2023-12-13,East,Tier 1,Consumer
+CUST-0649,2024-05-16,South,Tier 1,Corporate
+CUST-0650,2024-04-05,East,Tier 3,Consumer
+CUST-0651,2023-11-26,West,Tier 1,Small Business
+CUST-0652,2024-01-25,North,Tier 1,Corporate
+CUST-0653,2023-08-13,South,Tier 1,Small Business
+CUST-0654,2024-03-20,East,Tier 2,Consumer
+CUST-0655,2023-12-19,North,Tier 3,Consumer
+CUST-0656,2023-12-12,North,Tier 1,Consumer
+CUST-0657,2024-03-06,West,Tier 1,Small Business
+CUST-0658,2024-01-18,West,Tier 2,Corporate
+CUST-0659,2023-06-27,West,Tier 3,Small Business
+CUST-0660,2023-09-14,West,Tier 1,Consumer
+CUST-0661,2023-08-04,South,Tier 3,Consumer
+CUST-0662,2024-02-24,North,Tier 3,Corporate
+CUST-0663,2023-06-13,North,Tier 1,Consumer
+CUST-0664,2023-08-13,South,Tier 3,Corporate
+CUST-0665,2024-01-05,East,Tier 2,Consumer
+CUST-0666,2024-02-09,North,Tier 2,Small Business
+CUST-0667,2023-12-01,North,Tier 1,Small Business
+CUST-0668,2024-04-10,West,Tier 3,Consumer
+CUST-0669,2024-05-01,South,Tier 2,Consumer
+CUST-0670,2023-07-19,North,Tier 2,Corporate
+CUST-0671,2024-05-13,West,Tier 3,Consumer
+CUST-0672,2024-01-11,South,Tier 2,Consumer
+CUST-0673,2024-01-19,North,Tier 3,Consumer
+CUST-0674,2023-07-05,North,Tier 3,Consumer
+CUST-0675,2024-01-13,North,Tier 1,Small Business
+CUST-0676,2024-02-20,East,Tier 1,Consumer
+CUST-0677,2023-12-29,West,Tier 1,Consumer
+CUST-0678,2023-07-01,South,Tier 3,Corporate
+CUST-0679,2023-12-08,South,Tier 1,Consumer
+CUST-0680,2024-05-07,South,Tier 2,Consumer
+CUST-0681,2024-02-20,South,Tier 1,Small Business
+CUST-0682,2023-07-21,East,Tier 1,Corporate
+CUST-0683,2024-05-16,South,Tier 2,Small Business
+CUST-0684,2024-05-15,East,Tier 1,Small Business
+CUST-0685,2023-08-01,South,Tier 3,Consumer
+CUST-0686,2024-03-19,South,Tier 1,Consumer
+CUST-0687,2023-10-27,West,Tier 3,Corporate
+CUST-0688,2024-01-03,West,Tier 1,Corporate
+CUST-0689,2023-11-10,North,Tier 3,Consumer
+CUST-0690,2024-03-12,South,Tier 2,Consumer
+CUST-0691,2024-05-29,West,Tier 1,Consumer
+CUST-0692,2024-03-17,East,Tier 1,Consumer
+CUST-0693,2024-05-05,South,Tier 1,Corporate
+CUST-0694,2024-05-11,West,Tier 2,Small Business
+CUST-0695,2023-07-03,South,Tier 3,Consumer
+CUST-0696,2023-09-01,West,Tier 1,Consumer
+CUST-0697,2024-02-19,East,Tier 1,Consumer
+CUST-0698,2024-01-02,West,Tier 2,Consumer
+CUST-0699,2023-06-19,West,Tier 2,Small Business
+CUST-0700,2023-07-05,West,Tier 2,Consumer
+CUST-0701,2023-12-07,South,Tier 2,Consumer
+CUST-0702,2024-01-11,West,Tier 2,Small Business
+CUST-0703,2023-08-01,North,Tier 3,Corporate
+CUST-0704,2023-08-02,West,Tier 1,Consumer
+CUST-0705,2023-07-18,East,Tier 1,Consumer
+CUST-0706,2023-12-24,South,Tier 1,Consumer
+CUST-0707,2023-06-03,South,Tier 2,Consumer
+CUST-0708,2023-12-26,West,Tier 1,Consumer
+CUST-0709,2023-11-21,East,Tier 3,Small Business
+CUST-0710,2023-11-18,North,Tier 2,Consumer
+CUST-0711,2024-02-03,West,Tier 2,Consumer
+CUST-0712,2023-12-08,West,Tier 2,Corporate
+CUST-0713,2024-02-21,North,Tier 1,Consumer
+CUST-0714,2024-03-05,South,Tier 3,Small Business
+CUST-0715,2024-05-01,West,Tier 1,Small Business
+CUST-0716,2024-03-18,West,Tier 2,Small Business
+CUST-0717,2023-12-06,East,Tier 3,Small Business
+CUST-0718,2023-11-27,East,Tier 2,Corporate
+CUST-0719,2023-08-26,East,Tier 3,Small Business
+CUST-0720,2024-01-05,North,Tier 1,Consumer
+CUST-0721,2023-07-21,South,Tier 3,Consumer
+CUST-0722,2024-05-05,West,Tier 2,Consumer
+CUST-0723,2024-04-04,South,Tier 2,Consumer
+CUST-0724,2023-07-14,South,Tier 1,Consumer
+CUST-0725,2024-03-13,West,Tier 1,Consumer
+CUST-0726,2023-07-13,West,Tier 2,Consumer
+CUST-0727,2024-02-19,South,Tier 1,Consumer
+CUST-0728,2023-07-03,East,Tier 2,Consumer
+CUST-0729,2023-11-26,West,Tier 3,Small Business
+CUST-0730,2024-01-27,South,Tier 3,Small Business
+CUST-0731,2024-02-22,East,Tier 1,Small Business
+CUST-0732,2023-10-31,East,Tier 3,Consumer
+CUST-0733,2024-05-02,East,Tier 1,Corporate
+CUST-0734,2024-03-09,North,Tier 2,Small Business
+CUST-0735,2023-08-16,East,Tier 3,Consumer
+CUST-0736,2024-01-31,West,Tier 1,Corporate
+CUST-0737,2024-02-22,South,Tier 1,Consumer
+CUST-0738,2023-09-30,East,Tier 1,Small Business
+CUST-0739,2024-02-25,West,Tier 2,Small Business
+CUST-0740,2024-04-23,West,Tier 3,Consumer
+CUST-0741,2024-03-25,West,Tier 1,Small Business
+CUST-0742,2024-03-05,South,Tier 1,Consumer
+CUST-0743,2024-01-18,South,Tier 2,Consumer
+CUST-0744,2023-09-07,West,Tier 1,Consumer
+CUST-0745,2024-03-17,North,Tier 2,Consumer
+CUST-0746,2023-10-11,North,Tier 3,Consumer
+CUST-0747,2023-12-12,West,Tier 2,Small Business
+CUST-0748,2023-09-23,North,Tier 3,Consumer
+CUST-0749,2023-09-23,West,Tier 2,Consumer
+CUST-0750,2023-07-28,North,Tier 3,Small Business
+CUST-0751,2024-05-16,North,Tier 1,Consumer
+CUST-0752,2023-07-24,West,Tier 1,Consumer
+CUST-0753,2023-07-02,East,Tier 2,Small Business
+CUST-0754,2024-05-07,North,Tier 1,Corporate
+CUST-0755,2023-12-20,North,Tier 3,Consumer
+CUST-0756,2023-11-07,North,Tier 2,Consumer
+CUST-0757,2024-02-25,South,Tier 3,Small Business
+CUST-0758,2023-10-18,West,Tier 1,Corporate
+CUST-0759,2023-07-17,North,Tier 2,Consumer
+CUST-0760,2024-02-22,East,Tier 2,Consumer
+CUST-0761,2023-08-04,East,Tier 1,Consumer
+CUST-0762,2023-12-19,South,Tier 2,Small Business
+CUST-0763,2024-05-12,South,Tier 2,Corporate
+CUST-0764,2024-05-07,West,Tier 3,Small Business
+CUST-0765,2023-10-10,East,Tier 2,Consumer
+CUST-0766,2024-03-11,West,Tier 1,Small Business
+CUST-0767,2024-01-10,East,Tier 2,Small Business
+CUST-0768,2023-11-22,North,Tier 2,Consumer
+CUST-0769,2023-07-22,South,Tier 1,Small Business
+CUST-0770,2023-10-16,South,Tier 1,Consumer
+CUST-0771,2024-01-24,South,Tier 1,Consumer
+CUST-0772,2024-05-26,North,Tier 1,Small Business
+CUST-0773,2023-06-02,East,Tier 2,Consumer
+CUST-0774,2024-02-17,South,Tier 1,Corporate
+CUST-0775,2024-04-04,West,Tier 2,Consumer
+CUST-0776,2024-05-13,West,Tier 1,Consumer
+CUST-0777,2023-11-02,South,Tier 2,Consumer
+CUST-0778,2023-07-14,North,Tier 1,Consumer
+CUST-0779,2023-09-07,East,Tier 3,Consumer
+CUST-0780,2024-04-06,West,Tier 1,Small Business
+CUST-0781,2024-04-16,North,Tier 2,Consumer
+CUST-0782,2024-01-19,South,Tier 1,Consumer
+CUST-0783,2023-07-15,North,Tier 1,Small Business
+CUST-0784,2023-07-15,West,Tier 2,Consumer
+CUST-0785,2023-11-22,East,Tier 3,Small Business
+CUST-0786,2024-01-01,North,Tier 3,Consumer
+CUST-0787,2023-06-12,West,Tier 1,Consumer
+CUST-0788,2024-02-06,East,Tier 1,Small Business
+CUST-0789,2023-12-16,North,Tier 2,Small Business
+CUST-0790,2023-06-05,West,Tier 2,Corporate
+CUST-0791,2023-07-05,West,Tier 1,Consumer
+CUST-0792,2023-11-13,East,Tier 2,Consumer
+CUST-0793,2024-02-19,South,Tier 2,Small Business
+CUST-0794,2024-03-28,West,Tier 2,Small Business
+CUST-0795,2023-11-05,South,Tier 1,Small Business
+CUST-0796,2023-09-16,East,Tier 1,Consumer
+CUST-0797,2024-05-19,West,Tier 1,Small Business
+CUST-0798,2023-11-15,South,Tier 2,Consumer
+CUST-0799,2023-09-24,North,Tier 1,Consumer
+CUST-0800,2023-11-09,South,Tier 2,Consumer
+CUST-0801,2023-06-05,North,Tier 2,Consumer
+CUST-0802,2023-09-19,South,Tier 2,Small Business
+CUST-0803,2023-12-06,North,Tier 1,Consumer
+CUST-0804,2024-05-01,East,Tier 1,Consumer
+CUST-0805,2024-02-25,West,Tier 2,Corporate
+CUST-0806,2024-03-12,North,Tier 2,Small Business
+CUST-0807,2023-12-16,South,Tier 3,Consumer
+CUST-0808,2023-07-11,West,Tier 1,Corporate
+CUST-0809,2023-10-21,West,Tier 3,Consumer
+CUST-0810,2024-05-29,East,Tier 1,Small Business
+CUST-0811,2023-06-17,West,Tier 1,Consumer
+CUST-0812,2024-04-16,West,Tier 1,Consumer
+CUST-0813,2024-02-05,West,Tier 2,Consumer
+CUST-0814,2023-09-12,South,Tier 1,Consumer
+CUST-0815,2024-03-10,South,Tier 1,Consumer
+CUST-0816,2024-04-01,South,Tier 2,Consumer
+CUST-0817,2023-06-16,West,Tier 2,Small Business
+CUST-0818,2023-07-09,West,Tier 1,Consumer
+CUST-0819,2024-01-29,East,Tier 1,Consumer
+CUST-0820,2024-05-30,South,Tier 2,Corporate
+CUST-0821,2023-06-09,East,Tier 1,Small Business
+CUST-0822,2024-01-29,West,Tier 1,Corporate
+CUST-0823,2023-07-20,West,Tier 2,Consumer
+CUST-0824,2024-01-24,West,Tier 1,Consumer
+CUST-0825,2024-01-14,South,Tier 2,Small Business
+CUST-0826,2023-07-04,South,Tier 1,Consumer
+CUST-0827,2024-02-04,North,Tier 1,Consumer
+CUST-0828,2024-04-23,South,Tier 1,Corporate
+CUST-0829,2024-04-11,South,Tier 1,Small Business
+CUST-0830,2023-06-11,East,Tier 1,Small Business
+CUST-0831,2023-08-29,West,Tier 1,Consumer
+CUST-0832,2023-08-27,South,Tier 3,Small Business
+CUST-0833,2023-11-13,South,Tier 3,Consumer
+CUST-0834,2023-07-23,South,Tier 1,Corporate
+CUST-0835,2024-04-07,West,Tier 2,Consumer
+CUST-0836,2024-03-10,East,Tier 2,Consumer
+CUST-0837,2024-03-22,North,Tier 3,Consumer
+CUST-0838,2023-08-12,West,Tier 1,Small Business
+CUST-0839,2023-06-06,East,Tier 1,Corporate
+CUST-0840,2024-04-28,East,Tier 1,Corporate
+CUST-0841,2023-09-14,West,Tier 1,Small Business
+CUST-0842,2024-01-26,East,Tier 1,Corporate
+CUST-0843,2024-04-27,East,Tier 3,Small Business
+CUST-0844,2023-06-14,North,Tier 3,Consumer
+CUST-0845,2023-06-02,North,Tier 1,Small Business
+CUST-0846,2023-06-02,West,Tier 1,Consumer
+CUST-0847,2023-07-28,South,Tier 1,Consumer
+CUST-0848,2023-06-19,South,Tier 2,Consumer
+CUST-0849,2024-03-26,West,Tier 2,Consumer
+CUST-0850,2024-01-08,South,Tier 1,Corporate
+CUST-0851,2024-05-23,North,Tier 3,Corporate
+CUST-0852,2024-03-19,West,Tier 3,Consumer
+CUST-0853,2024-05-17,South,Tier 2,Small Business
+CUST-0854,2023-08-27,North,Tier 2,Consumer
+CUST-0855,2023-09-14,South,Tier 2,Consumer
+CUST-0856,2024-04-06,South,Tier 1,Consumer
+CUST-0857,2023-08-29,North,Tier 1,Consumer
+CUST-0858,2023-06-21,South,Tier 2,Consumer
+CUST-0859,2024-01-31,West,Tier 1,Consumer
+CUST-0860,2024-03-19,West,Tier 3,Consumer
+CUST-0861,2024-05-19,North,Tier 1,Consumer
+CUST-0862,2024-05-04,West,Tier 1,Corporate
+CUST-0863,2023-07-14,South,Tier 1,Consumer
+CUST-0864,2024-03-08,West,Tier 3,Consumer
+CUST-0865,2024-04-04,South,Tier 1,Consumer
+CUST-0866,2024-02-10,North,Tier 1,Consumer
+CUST-0867,2024-03-26,South,Tier 1,Consumer
+CUST-0868,2024-04-01,North,Tier 2,Consumer
+CUST-0869,2023-11-10,West,Tier 3,Small Business
+CUST-0870,2023-06-15,South,Tier 1,Small Business
+CUST-0871,2023-11-14,North,Tier 3,Small Business
+CUST-0872,2023-08-13,South,Tier 1,Small Business
+CUST-0873,2023-07-12,West,Tier 2,Consumer
+CUST-0874,2023-07-16,North,Tier 1,Consumer
+CUST-0875,2024-02-10,South,Tier 2,Consumer
+CUST-0876,2023-12-02,South,Tier 2,Consumer
+CUST-0877,2023-12-15,North,Tier 2,Consumer
+CUST-0878,2024-02-27,West,Tier 1,Consumer
+CUST-0879,2023-12-18,West,Tier 3,Small Business
+CUST-0880,2024-01-16,West,Tier 3,Consumer
+CUST-0881,2023-07-02,South,Tier 1,Consumer
+CUST-0882,2024-04-06,West,Tier 2,Small Business
+CUST-0883,2023-11-11,East,Tier 2,Consumer
+CUST-0884,2023-07-27,West,Tier 1,Small Business
+CUST-0885,2024-03-23,East,Tier 3,Corporate
+CUST-0886,2024-02-24,West,Tier 1,Corporate
+CUST-0887,2023-06-20,South,Tier 2,Consumer
+CUST-0888,2023-08-10,South,Tier 1,Consumer
+CUST-0889,2023-06-06,East,Tier 1,Small Business
+CUST-0890,2023-09-07,South,Tier 2,Small Business
+CUST-0891,2023-07-07,South,Tier 2,Small Business
+CUST-0892,2024-02-15,North,Tier 3,Consumer
+CUST-0893,2023-12-08,South,Tier 3,Consumer
+CUST-0894,2024-05-23,West,Tier 1,Consumer
+CUST-0895,2024-02-29,North,Tier 1,Consumer
+CUST-0896,2024-01-10,South,Tier 1,Consumer
+CUST-0897,2023-12-03,West,Tier 2,Corporate
+CUST-0898,2023-06-20,South,Tier 2,Consumer
+CUST-0899,2023-06-26,West,Tier 3,Small Business
+CUST-0900,2024-01-11,West,Tier 2,Corporate
+CUST-0901,2023-06-02,East,Tier 1,Consumer
+CUST-0902,2023-06-16,West,Tier 1,Consumer
+CUST-0903,2023-08-19,East,Tier 2,Small Business
+CUST-0904,2024-04-18,North,Tier 2,Consumer
+CUST-0905,2023-11-15,East,Tier 1,Consumer
+CUST-0906,2024-02-14,East,Tier 1,Small Business
+CUST-0907,2023-10-29,East,Tier 1,Small Business
+CUST-0908,2023-08-03,North,Tier 1,Small Business
+CUST-0909,2023-10-14,South,Tier 2,Corporate
+CUST-0910,2023-07-04,West,Tier 1,Consumer
+CUST-0911,2024-03-08,South,Tier 2,Small Business
+CUST-0912,2023-08-06,South,Tier 2,Small Business
+CUST-0913,2023-10-16,West,Tier 3,Small Business
+CUST-0914,2024-05-23,East,Tier 1,Small Business
+CUST-0915,2024-01-03,West,Tier 1,Small Business
+CUST-0916,2023-11-15,North,Tier 1,Corporate
+CUST-0917,2023-12-16,West,Tier 1,Consumer
+CUST-0918,2024-03-13,West,Tier 1,Small Business
+CUST-0919,2023-09-01,West,Tier 2,Consumer
+CUST-0920,2024-01-19,West,Tier 1,Small Business
+CUST-0921,2024-04-14,West,Tier 1,Small Business
+CUST-0922,2023-12-26,West,Tier 1,Small Business
+CUST-0923,2023-11-10,West,Tier 2,Consumer
+CUST-0924,2023-07-23,West,Tier 3,Consumer
+CUST-0925,2023-08-30,South,Tier 2,Consumer
+CUST-0926,2024-05-11,South,Tier 2,Consumer
+CUST-0927,2023-12-15,South,Tier 2,Consumer
+CUST-0928,2023-09-18,South,Tier 2,Corporate
+CUST-0929,2023-10-31,West,Tier 1,Consumer
+CUST-0930,2023-12-28,West,Tier 2,Corporate
+CUST-0931,2023-12-14,West,Tier 2,Consumer
+CUST-0932,2024-02-11,East,Tier 1,Small Business
+CUST-0933,2023-09-02,North,Tier 2,Small Business
+CUST-0934,2024-01-23,North,Tier 2,Small Business
+CUST-0935,2023-11-09,South,Tier 2,Small Business
+CUST-0936,2024-05-09,South,Tier 1,Small Business
+CUST-0937,2023-07-28,South,Tier 2,Corporate
+CUST-0938,2023-07-25,East,Tier 3,Small Business
+CUST-0939,2023-11-16,East,Tier 1,Consumer
+CUST-0940,2023-12-03,North,Tier 1,Consumer
+CUST-0941,2024-02-08,North,Tier 1,Small Business
+CUST-0942,2023-10-26,South,Tier 1,Consumer
+CUST-0943,2024-04-29,East,Tier 3,Consumer
+CUST-0944,2023-11-21,East,Tier 2,Small Business
+CUST-0945,2023-07-18,West,Tier 1,Consumer
+CUST-0946,2023-07-14,North,Tier 1,Small Business
+CUST-0947,2024-05-21,West,Tier 3,Small Business
+CUST-0948,2023-07-19,North,Tier 1,Small Business
+CUST-0949,2024-05-11,East,Tier 2,Small Business
+CUST-0950,2023-09-10,West,Tier 1,Corporate
+CUST-0951,2023-07-05,East,Tier 1,Small Business
+CUST-0952,2023-09-20,West,Tier 2,Corporate
+CUST-0953,2024-01-11,East,Tier 1,Consumer
+CUST-0954,2023-11-04,East,Tier 2,Small Business
+CUST-0955,2024-03-13,East,Tier 1,Small Business
+CUST-0956,2024-01-10,North,Tier 2,Consumer
+CUST-0957,2023-10-25,West,Tier 2,Consumer
+CUST-0958,2024-01-18,West,Tier 2,Consumer
+CUST-0959,2024-05-20,South,Tier 1,Consumer
+CUST-0960,2023-10-29,West,Tier 2,Corporate
+CUST-0961,2023-07-27,South,Tier 3,Consumer
+CUST-0962,2023-10-28,West,Tier 1,Consumer
+CUST-0963,2024-04-02,South,Tier 1,Small Business
+CUST-0964,2023-08-19,South,Tier 3,Consumer
+CUST-0965,2024-05-12,North,Tier 1,Consumer
+CUST-0966,2024-01-01,West,Tier 2,Small Business
+CUST-0967,2024-01-06,North,Tier 2,Consumer
+CUST-0968,2023-09-24,South,Tier 1,Consumer
+CUST-0969,2024-05-01,South,Tier 2,Small Business
+CUST-0970,2023-06-14,South,Tier 2,Small Business
+CUST-0971,2023-09-18,South,Tier 1,Small Business
+CUST-0972,2023-10-31,West,Tier 3,Consumer
+CUST-0973,2023-11-22,South,Tier 1,Consumer
+CUST-0974,2023-11-21,West,Tier 1,Corporate
+CUST-0975,2023-07-24,South,Tier 3,Small Business
+CUST-0976,2023-08-22,South,Tier 1,Consumer
+CUST-0977,2023-07-05,South,Tier 3,Small Business
+CUST-0978,2023-12-26,North,Tier 1,Consumer
+CUST-0979,2023-10-07,West,Tier 2,Small Business
+CUST-0980,2023-12-24,North,Tier 1,Small Business
+CUST-0981,2024-01-02,East,Tier 2,Corporate
+CUST-0982,2024-02-12,North,Tier 2,Corporate
+CUST-0983,2023-12-17,North,Tier 3,Consumer
+CUST-0984,2024-01-23,West,Tier 3,Small Business
+CUST-0985,2024-01-01,South,Tier 2,Consumer
+CUST-0986,2024-01-25,West,Tier 2,Small Business
+CUST-0987,2024-01-12,North,Tier 2,Small Business
+CUST-0988,2023-09-24,South,Tier 3,Consumer
+CUST-0989,2023-08-29,West,Tier 2,Consumer
+CUST-0990,2024-03-14,North,Tier 3,Consumer
+CUST-0991,2023-10-04,West,Tier 1,Consumer
+CUST-0992,2023-12-18,South,Tier 2,Consumer
+CUST-0993,2023-08-11,East,Tier 2,Corporate
+CUST-0994,2023-11-05,West,Tier 1,Consumer
+CUST-0995,2023-12-11,East,Tier 1,Small Business
+CUST-0996,2024-01-15,North,Tier 3,Small Business
+CUST-0997,2023-12-10,West,Tier 1,Small Business
+CUST-0998,2023-10-10,South,Tier 1,Consumer
+CUST-0999,2024-05-17,West,Tier 1,Corporate
+CUST-1000,2023-12-05,East,Tier 1,Small Business
+CUST-1001,2024-03-22,West,Tier 2,Small Business
+CUST-1002,2024-02-24,North,Tier 3,Corporate
+CUST-1003,2023-12-21,North,Tier 3,Small Business
+CUST-1004,2024-04-19,West,Tier 2,Consumer
+CUST-1005,2023-07-17,South,Tier 2,Corporate
+CUST-1006,2024-05-02,South,Tier 1,Consumer
+CUST-1007,2024-04-06,East,Tier 3,Small Business
+CUST-1008,2023-12-01,South,Tier 1,Consumer
+CUST-1009,2024-02-23,West,Tier 1,Consumer
+CUST-1010,2023-12-07,West,Tier 3,Consumer
+CUST-1011,2023-09-07,North,Tier 3,Consumer
+CUST-1012,2024-03-18,South,Tier 1,Corporate
+CUST-1013,2023-08-29,North,Tier 2,Consumer
+CUST-1014,2023-09-23,South,Tier 2,Small Business
+CUST-1015,2023-12-07,North,Tier 1,Consumer
+CUST-1016,2024-04-01,West,Tier 1,Corporate
+CUST-1017,2023-10-19,West,Tier 1,Consumer
+CUST-1018,2023-11-28,North,Tier 2,Consumer
+CUST-1019,2023-06-16,North,Tier 1,Consumer
+CUST-1020,2023-07-13,South,Tier 2,Consumer
+CUST-1021,2023-06-21,South,Tier 1,Corporate
+CUST-1022,2023-06-27,South,Tier 3,Corporate
+CUST-1023,2024-04-13,South,Tier 2,Consumer
+CUST-1024,2024-04-03,West,Tier 3,Consumer
+CUST-1025,2024-03-26,North,Tier 1,Consumer
+CUST-1026,2023-06-21,West,Tier 2,Consumer
+CUST-1027,2023-06-29,East,Tier 3,Small Business
+CUST-1028,2023-09-11,West,Tier 1,Consumer
+CUST-1029,2023-12-24,West,Tier 1,Small Business
+CUST-1030,2023-09-30,East,Tier 1,Corporate
+CUST-1031,2023-11-25,South,Tier 1,Consumer
+CUST-1032,2023-08-03,East,Tier 1,Consumer
+CUST-1033,2024-02-22,West,Tier 1,Consumer
+CUST-1034,2023-09-23,North,Tier 1,Consumer
+CUST-1035,2023-06-25,East,Tier 2,Consumer
+CUST-1036,2024-02-27,North,Tier 1,Small Business
+CUST-1037,2024-04-25,West,Tier 1,Consumer
+CUST-1038,2023-06-06,South,Tier 2,Small Business
+CUST-1039,2023-11-07,South,Tier 1,Corporate
+CUST-1040,2024-03-28,South,Tier 1,Corporate
+CUST-1041,2024-02-13,West,Tier 1,Small Business
+CUST-1042,2024-04-08,West,Tier 1,Consumer
+CUST-1043,2023-10-30,South,Tier 2,Consumer
+CUST-1044,2023-10-14,West,Tier 1,Consumer
+CUST-1045,2024-02-14,South,Tier 1,Corporate
+CUST-1046,2023-07-27,West,Tier 3,Corporate
+CUST-1047,2023-08-27,West,Tier 3,Consumer
+CUST-1048,2024-01-06,East,Tier 1,Consumer
+CUST-1049,2024-01-30,South,Tier 1,Consumer
+CUST-1050,2023-07-14,South,Tier 2,Consumer
+CUST-1051,2023-12-03,South,Tier 3,Corporate
+CUST-1052,2023-10-12,East,Tier 3,Consumer
+CUST-1053,2023-12-01,South,Tier 1,Consumer
+CUST-1054,2024-05-15,South,Tier 1,Consumer
+CUST-1055,2023-06-28,North,Tier 1,Consumer
+CUST-1056,2024-05-29,South,Tier 3,Consumer
+CUST-1057,2023-11-12,North,Tier 3,Corporate
+CUST-1058,2024-03-08,East,Tier 1,Consumer
+CUST-1059,2023-11-02,West,Tier 2,Small Business
+CUST-1060,2023-09-22,South,Tier 1,Consumer
+CUST-1061,2024-03-08,East,Tier 2,Consumer
+CUST-1062,2024-02-06,North,Tier 3,Consumer
+CUST-1063,2023-07-23,South,Tier 1,Consumer
+CUST-1064,2024-02-13,West,Tier 1,Consumer
+CUST-1065,2024-03-01,South,Tier 2,Consumer
+CUST-1066,2023-10-20,West,Tier 1,Small Business
+CUST-1067,2024-05-03,East,Tier 3,Small Business
+CUST-1068,2024-01-20,South,Tier 1,Corporate
+CUST-1069,2023-09-30,East,Tier 3,Consumer
+CUST-1070,2023-06-04,North,Tier 1,Small Business
+CUST-1071,2024-02-02,East,Tier 1,Small Business
+CUST-1072,2023-08-16,East,Tier 1,Consumer
+CUST-1073,2024-03-03,East,Tier 1,Consumer
+CUST-1074,2023-12-09,North,Tier 1,Consumer
+CUST-1075,2023-11-18,North,Tier 2,Small Business
+CUST-1076,2023-07-30,West,Tier 1,Consumer
+CUST-1077,2024-02-15,South,Tier 1,Consumer
+CUST-1078,2023-07-31,West,Tier 1,Corporate
+CUST-1079,2023-10-31,North,Tier 1,Consumer
+CUST-1080,2024-04-01,East,Tier 3,Corporate
+CUST-1081,2024-05-01,South,Tier 3,Small Business
+CUST-1082,2024-05-27,West,Tier 1,Small Business
+CUST-1083,2024-05-15,South,Tier 2,Small Business
+CUST-1084,2023-12-20,East,Tier 2,Consumer
+CUST-1085,2023-08-13,West,Tier 3,Small Business
+CUST-1086,2024-04-02,West,Tier 1,Small Business
+CUST-1087,2024-03-19,North,Tier 1,Small Business
+CUST-1088,2024-05-27,East,Tier 1,Consumer
+CUST-1089,2024-01-24,West,Tier 3,Consumer
+CUST-1090,2023-07-22,West,Tier 2,Consumer
+CUST-1091,2023-12-01,North,Tier 2,Consumer
+CUST-1092,2023-11-11,East,Tier 1,Small Business
+CUST-1093,2024-04-03,East,Tier 2,Small Business
+CUST-1094,2023-10-22,West,Tier 3,Small Business
+CUST-1095,2023-09-28,West,Tier 1,Small Business
+CUST-1096,2023-06-30,West,Tier 2,Consumer
+CUST-1097,2024-03-31,East,Tier 1,Consumer
+CUST-1098,2024-03-02,West,Tier 2,Consumer
+CUST-1099,2023-06-16,West,Tier 2,Consumer
+CUST-1100,2023-11-06,East,Tier 2,Consumer
+CUST-1101,2023-11-23,North,Tier 3,Consumer
+CUST-1102,2023-11-19,East,Tier 1,Consumer
+CUST-1103,2024-05-01,South,Tier 1,Small Business
+CUST-1104,2023-07-25,South,Tier 1,Consumer
+CUST-1105,2023-09-20,South,Tier 1,Consumer
+CUST-1106,2023-08-06,South,Tier 1,Consumer
+CUST-1107,2023-08-29,South,Tier 1,Small Business
+CUST-1108,2024-04-27,South,Tier 1,Small Business
+CUST-1109,2024-05-09,East,Tier 1,Consumer
+CUST-1110,2023-06-17,North,Tier 1,Consumer
+CUST-1111,2024-01-17,North,Tier 2,Corporate
+CUST-1112,2023-08-24,West,Tier 1,Small Business
+CUST-1113,2023-08-10,South,Tier 2,Small Business
+CUST-1114,2023-09-15,West,Tier 3,Consumer
+CUST-1115,2023-08-10,South,Tier 2,Small Business
+CUST-1116,2023-11-26,West,Tier 1,Corporate
+CUST-1117,2024-05-29,West,Tier 1,Consumer
+CUST-1118,2024-01-01,East,Tier 2,Small Business
+CUST-1119,2024-02-19,South,Tier 2,Consumer
+CUST-1120,2023-11-28,North,Tier 1,Small Business
+CUST-1121,2023-06-06,West,Tier 1,Consumer
+CUST-1122,2023-07-01,West,Tier 2,Consumer
+CUST-1123,2023-09-07,South,Tier 1,Corporate
+CUST-1124,2023-08-28,West,Tier 2,Corporate
+CUST-1125,2024-04-02,West,Tier 1,Consumer
+CUST-1126,2024-04-03,North,Tier 1,Corporate
+CUST-1127,2024-04-07,West,Tier 3,Consumer
+CUST-1128,2024-01-19,West,Tier 1,Consumer
+CUST-1129,2023-12-21,South,Tier 2,Corporate
+CUST-1130,2024-01-23,South,Tier 1,Consumer
+CUST-1131,2023-10-27,South,Tier 1,Consumer
+CUST-1132,2024-01-31,South,Tier 3,Small Business
+CUST-1133,2024-03-16,North,Tier 1,Consumer
+CUST-1134,2024-03-05,West,Tier 1,Consumer
+CUST-1135,2024-01-11,South,Tier 3,Consumer
+CUST-1136,2023-06-22,East,Tier 2,Small Business
+CUST-1137,2024-02-20,North,Tier 2,Consumer
+CUST-1138,2023-10-12,South,Tier 1,Consumer
+CUST-1139,2024-02-27,South,Tier 1,Small Business
+CUST-1140,2023-12-14,West,Tier 2,Consumer
+CUST-1141,2024-04-17,West,Tier 1,Consumer
+CUST-1142,2023-10-02,West,Tier 1,Small Business
+CUST-1143,2024-05-05,East,Tier 2,Small Business
+CUST-1144,2024-04-04,West,Tier 1,Consumer
+CUST-1145,2023-09-29,East,Tier 1,Corporate
+CUST-1146,2023-11-24,West,Tier 1,Small Business
+CUST-1147,2023-12-11,North,Tier 1,Consumer
+CUST-1148,2024-03-07,North,Tier 2,Small Business
+CUST-1149,2024-02-07,West,Tier 3,Small Business
+CUST-1150,2024-04-06,West,Tier 1,Small Business
+CUST-1151,2023-10-14,West,Tier 1,Consumer
+CUST-1152,2023-12-02,North,Tier 2,Small Business
+CUST-1153,2023-11-05,West,Tier 1,Corporate
+CUST-1154,2024-04-27,South,Tier 2,Small Business
+CUST-1155,2023-09-20,South,Tier 3,Small Business
+CUST-1156,2024-01-01,East,Tier 2,Small Business
+CUST-1157,2023-07-14,South,Tier 1,Corporate
+CUST-1158,2024-04-06,South,Tier 3,Corporate
+CUST-1159,2023-10-19,North,Tier 1,Consumer
+CUST-1160,2023-10-03,West,Tier 3,Consumer
+CUST-1161,2023-12-30,North,Tier 2,Small Business
+CUST-1162,2023-11-30,West,Tier 2,Consumer
+CUST-1163,2024-04-05,South,Tier 3,Small Business
+CUST-1164,2023-12-11,North,Tier 2,Small Business
+CUST-1165,2023-12-06,East,Tier 1,Corporate
+CUST-1166,2023-07-09,East,Tier 1,Consumer
+CUST-1167,2023-06-09,West,Tier 2,Small Business
+CUST-1168,2023-10-24,South,Tier 2,Consumer
+CUST-1169,2024-05-30,South,Tier 1,Consumer
+CUST-1170,2024-04-30,South,Tier 2,Consumer
+CUST-1171,2024-01-16,South,Tier 2,Consumer
+CUST-1172,2024-01-17,South,Tier 1,Consumer
+CUST-1173,2023-10-21,West,Tier 1,Small Business
+CUST-1174,2023-08-04,West,Tier 1,Small Business
+CUST-1175,2023-06-04,South,Tier 1,Consumer
+CUST-1176,2023-10-02,West,Tier 1,Consumer
+CUST-1177,2023-09-24,North,Tier 1,Consumer
+CUST-1178,2023-08-09,East,Tier 1,Corporate
+CUST-1179,2023-09-03,West,Tier 1,Corporate
+CUST-1180,2023-06-10,East,Tier 2,Consumer
+CUST-1181,2024-01-08,North,Tier 1,Consumer
+CUST-1182,2024-05-04,West,Tier 3,Consumer
+CUST-1183,2024-02-08,West,Tier 3,Small Business
+CUST-1184,2023-11-11,West,Tier 2,Consumer
+CUST-1185,2023-11-01,West,Tier 3,Consumer
+CUST-1186,2023-09-21,East,Tier 3,Consumer
+CUST-1187,2023-07-22,North,Tier 1,Consumer
+CUST-1188,2024-01-05,West,Tier 2,Consumer
+CUST-1189,2023-12-24,East,Tier 1,Consumer
+CUST-1190,2023-06-03,West,Tier 2,Small Business
+CUST-1191,2023-10-30,East,Tier 2,Consumer
+CUST-1192,2023-09-10,East,Tier 1,Consumer
+CUST-1193,2023-08-02,South,Tier 1,Consumer
+CUST-1194,2024-02-12,West,Tier 3,Consumer
+CUST-1195,2023-12-09,East,Tier 1,Small Business
+CUST-1196,2024-01-18,North,Tier 1,Corporate
+CUST-1197,2024-02-16,West,Tier 1,Consumer
+CUST-1198,2024-05-24,West,Tier 2,Corporate
+CUST-1199,2024-03-20,West,Tier 3,Small Business
+CUST-1200,2024-01-13,South,Tier 2,Small Business
+CUST-1201,2024-04-16,East,Tier 1,Consumer
+CUST-1202,2023-11-22,East,Tier 1,Consumer
+CUST-1203,2024-05-25,East,Tier 1,Consumer
+CUST-1204,2024-03-04,North,Tier 2,Corporate
+CUST-1205,2024-01-24,East,Tier 3,Small Business
+CUST-1206,2024-04-25,West,Tier 2,Consumer
+CUST-1207,2023-12-06,South,Tier 1,Consumer
+CUST-1208,2024-02-19,West,Tier 2,Consumer
+CUST-1209,2023-09-12,South,Tier 1,Consumer
+CUST-1210,2024-05-17,North,Tier 2,Small Business
+CUST-1211,2024-01-14,East,Tier 2,Consumer
+CUST-1212,2024-03-12,North,Tier 2,Small Business
+CUST-1213,2023-11-16,South,Tier 2,Small Business
+CUST-1214,2024-04-12,South,Tier 3,Small Business
+CUST-1215,2023-06-28,South,Tier 1,Small Business
+CUST-1216,2023-07-12,West,Tier 1,Consumer
+CUST-1217,2023-12-03,West,Tier 1,Small Business
+CUST-1218,2024-02-23,South,Tier 2,Small Business
+CUST-1219,2024-03-22,West,Tier 2,Consumer
+CUST-1220,2023-11-08,North,Tier 2,Consumer
+CUST-1221,2024-01-24,West,Tier 2,Consumer
+CUST-1222,2023-12-19,West,Tier 1,Consumer
+CUST-1223,2024-05-16,East,Tier 2,Consumer
+CUST-1224,2024-01-25,West,Tier 2,Consumer
+CUST-1225,2023-10-31,North,Tier 1,Small Business
+CUST-1226,2024-05-19,East,Tier 1,Consumer
+CUST-1227,2023-07-10,West,Tier 1,Consumer
+CUST-1228,2024-05-25,East,Tier 1,Consumer
+CUST-1229,2023-07-27,East,Tier 2,Consumer
+CUST-1230,2023-09-14,East,Tier 3,Corporate
+CUST-1231,2024-03-26,North,Tier 2,Consumer
+CUST-1232,2024-02-23,East,Tier 1,Consumer
+CUST-1233,2024-05-20,South,Tier 2,Consumer
+CUST-1234,2024-02-29,South,Tier 2,Consumer
+CUST-1235,2024-01-19,East,Tier 1,Small Business
+CUST-1236,2023-10-05,North,Tier 3,Small Business
+CUST-1237,2023-06-02,South,Tier 1,Consumer
+CUST-1238,2023-07-16,East,Tier 1,Small Business
+CUST-1239,2023-09-17,South,Tier 1,Consumer
+CUST-1240,2023-06-15,East,Tier 1,Corporate
+CUST-1241,2023-12-03,North,Tier 3,Small Business
+CUST-1242,2024-03-10,West,Tier 1,Consumer
+CUST-1243,2024-05-17,West,Tier 1,Small Business
+CUST-1244,2023-11-26,South,Tier 1,Small Business
+CUST-1245,2024-04-15,South,Tier 1,Consumer
+CUST-1246,2024-05-25,South,Tier 1,Corporate
+CUST-1247,2024-04-09,West,Tier 1,Corporate
+CUST-1248,2023-11-17,South,Tier 2,Consumer
+CUST-1249,2023-09-27,South,Tier 1,Small Business
+CUST-1250,2024-05-22,South,Tier 2,Small Business
+CUST-1251,2023-08-28,East,Tier 1,Consumer
+CUST-1252,2023-10-29,East,Tier 2,Consumer
+CUST-1253,2023-06-28,East,Tier 3,Corporate
+CUST-1254,2024-03-16,East,Tier 1,Small Business
+CUST-1255,2024-01-24,East,Tier 1,Consumer
+CUST-1256,2023-07-01,South,Tier 3,Consumer
+CUST-1257,2023-08-21,East,Tier 2,Consumer
+CUST-1258,2023-12-20,West,Tier 2,Corporate
+CUST-1259,2023-12-15,West,Tier 1,Small Business
+CUST-1260,2024-03-19,South,Tier 1,Consumer
+CUST-1261,2023-09-06,North,Tier 2,Corporate
+CUST-1262,2024-05-03,East,Tier 3,Small Business
+CUST-1263,2023-11-10,West,Tier 1,Consumer
+CUST-1264,2024-03-27,East,Tier 2,Consumer
+CUST-1265,2023-08-27,West,Tier 2,Small Business
+CUST-1266,2023-06-14,East,Tier 1,Consumer
+CUST-1267,2023-06-21,North,Tier 1,Consumer
+CUST-1268,2023-10-15,East,Tier 1,Small Business
+CUST-1269,2024-05-13,East,Tier 1,Corporate
+CUST-1270,2023-06-18,South,Tier 2,Consumer
+CUST-1271,2023-10-13,South,Tier 1,Corporate
+CUST-1272,2023-07-10,North,Tier 1,Corporate
+CUST-1273,2024-05-06,East,Tier 2,Consumer
+CUST-1274,2024-02-02,South,Tier 2,Consumer
+CUST-1275,2024-03-05,South,Tier 2,Small Business
+CUST-1276,2024-02-16,West,Tier 2,Small Business
+CUST-1277,2024-01-26,West,Tier 1,Consumer
+CUST-1278,2024-03-09,West,Tier 2,Small Business
+CUST-1279,2023-06-03,South,Tier 1,Small Business
+CUST-1280,2024-04-11,North,Tier 1,Small Business
+CUST-1281,2024-02-26,South,Tier 1,Small Business
+CUST-1282,2024-02-25,West,Tier 2,Consumer
+CUST-1283,2023-10-22,West,Tier 2,Consumer
+CUST-1284,2024-03-19,South,Tier 1,Consumer
+CUST-1285,2023-10-18,North,Tier 3,Corporate
+CUST-1286,2023-06-18,South,Tier 3,Corporate
+CUST-1287,2024-04-27,East,Tier 1,Small Business
+CUST-1288,2023-08-25,East,Tier 2,Consumer
+CUST-1289,2023-07-08,West,Tier 1,Small Business
+CUST-1290,2024-01-13,East,Tier 3,Consumer
+CUST-1291,2023-08-25,North,Tier 1,Consumer
+CUST-1292,2024-04-09,South,Tier 1,Consumer
+CUST-1293,2023-11-09,West,Tier 1,Small Business
+CUST-1294,2023-06-02,North,Tier 1,Consumer
+CUST-1295,2024-05-13,North,Tier 2,Small Business
+CUST-1296,2023-12-05,South,Tier 2,Corporate
+CUST-1297,2023-09-04,South,Tier 1,Small Business
+CUST-1298,2024-02-03,West,Tier 2,Consumer
+CUST-1299,2023-12-11,North,Tier 3,Corporate
+CUST-1300,2023-06-11,South,Tier 2,Small Business
+CUST-1301,2024-03-04,West,Tier 2,Consumer
+CUST-1302,2023-10-25,East,Tier 1,Small Business
+CUST-1303,2024-02-11,North,Tier 1,Corporate
+CUST-1304,2024-04-22,North,Tier 3,Consumer
+CUST-1305,2024-01-09,West,Tier 2,Consumer
+CUST-1306,2024-02-01,West,Tier 2,Consumer
+CUST-1307,2023-09-01,North,Tier 3,Consumer
+CUST-1308,2023-08-26,North,Tier 1,Small Business
+CUST-1309,2023-10-30,South,Tier 2,Consumer
+CUST-1310,2024-04-07,East,Tier 1,Consumer
+CUST-1311,2023-12-09,South,Tier 1,Consumer
+CUST-1312,2023-10-06,South,Tier 2,Consumer
+CUST-1313,2024-03-11,West,Tier 1,Consumer
+CUST-1314,2024-04-07,West,Tier 3,Small Business
+CUST-1315,2024-04-25,West,Tier 1,Consumer
+CUST-1316,2023-09-18,North,Tier 3,Consumer
+CUST-1317,2024-02-15,West,Tier 2,Corporate
+CUST-1318,2024-01-02,West,Tier 2,Corporate
+CUST-1319,2023-11-11,South,Tier 3,Consumer
+CUST-1320,2023-10-23,West,Tier 1,Consumer
+CUST-1321,2023-07-12,West,Tier 1,Consumer
+CUST-1322,2023-09-09,South,Tier 1,Consumer
+CUST-1323,2023-12-18,South,Tier 1,Consumer
+CUST-1324,2024-04-19,East,Tier 3,Corporate
+CUST-1325,2024-04-12,North,Tier 2,Small Business
+CUST-1326,2023-08-08,West,Tier 1,Consumer
+CUST-1327,2024-02-03,North,Tier 1,Corporate
+CUST-1328,2023-07-01,North,Tier 2,Consumer
+CUST-1329,2024-02-02,North,Tier 2,Consumer
+CUST-1330,2023-10-03,East,Tier 1,Consumer
+CUST-1331,2023-11-12,East,Tier 2,Consumer
+CUST-1332,2024-02-17,East,Tier 2,Corporate
+CUST-1333,2023-11-03,East,Tier 2,Consumer
+CUST-1334,2024-03-21,West,Tier 1,Small Business
+CUST-1335,2023-12-12,North,Tier 2,Consumer
+CUST-1336,2024-05-30,South,Tier 1,Corporate
+CUST-1337,2024-01-19,East,Tier 1,Small Business
+CUST-1338,2023-09-17,South,Tier 2,Consumer
+CUST-1339,2024-03-09,West,Tier 2,Consumer
+CUST-1340,2023-10-27,South,Tier 1,Corporate
+CUST-1341,2023-12-12,South,Tier 3,Consumer
+CUST-1342,2023-07-20,South,Tier 1,Consumer
+CUST-1343,2023-07-14,South,Tier 2,Corporate
+CUST-1344,2023-12-27,West,Tier 3,Consumer
+CUST-1345,2023-08-08,South,Tier 2,Consumer
+CUST-1346,2024-05-30,South,Tier 3,Consumer
+CUST-1347,2024-04-08,North,Tier 2,Consumer
+CUST-1348,2024-02-11,West,Tier 2,Consumer
+CUST-1349,2024-02-24,South,Tier 2,Consumer
+CUST-1350,2024-01-04,West,Tier 2,Consumer
+CUST-1351,2023-06-23,South,Tier 1,Consumer
+CUST-1352,2023-10-22,South,Tier 2,Consumer
+CUST-1353,2023-11-28,East,Tier 1,Corporate
+CUST-1354,2024-04-30,North,Tier 3,Small Business
+CUST-1355,2023-08-20,West,Tier 1,Consumer
+CUST-1356,2023-11-29,East,Tier 1,Consumer
+CUST-1357,2023-10-04,West,Tier 3,Small Business
+CUST-1358,2023-07-20,West,Tier 1,Consumer
+CUST-1359,2023-07-08,South,Tier 1,Consumer
+CUST-1360,2023-10-12,West,Tier 2,Small Business
+CUST-1361,2023-07-01,East,Tier 1,Consumer
+CUST-1362,2023-06-25,East,Tier 1,Small Business
+CUST-1363,2023-10-07,East,Tier 2,Corporate
+CUST-1364,2023-08-13,South,Tier 1,Small Business
+CUST-1365,2023-12-20,East,Tier 1,Consumer
+CUST-1366,2023-06-07,South,Tier 1,Consumer
+CUST-1367,2023-09-19,West,Tier 1,Consumer
+CUST-1368,2023-11-13,West,Tier 1,Small Business
+CUST-1369,2024-05-17,East,Tier 1,Corporate
+CUST-1370,2024-01-18,North,Tier 2,Corporate
+CUST-1371,2024-04-17,West,Tier 2,Consumer
+CUST-1372,2023-10-04,South,Tier 1,Corporate
+CUST-1373,2023-11-12,East,Tier 1,Consumer
+CUST-1374,2023-11-01,North,Tier 3,Small Business
+CUST-1375,2024-04-19,South,Tier 2,Consumer
+CUST-1376,2024-05-16,East,Tier 1,Consumer
+CUST-1377,2024-05-17,East,Tier 2,Consumer
+CUST-1378,2024-03-01,North,Tier 1,Corporate
+CUST-1379,2023-12-01,West,Tier 3,Consumer
+CUST-1380,2023-12-15,North,Tier 3,Consumer
+CUST-1381,2024-05-23,West,Tier 3,Consumer
+CUST-1382,2023-09-12,North,Tier 1,Consumer
+CUST-1383,2023-10-05,West,Tier 1,Corporate
+CUST-1384,2024-04-23,West,Tier 1,Consumer
+CUST-1385,2023-10-20,West,Tier 1,Consumer
+CUST-1386,2023-08-25,South,Tier 1,Small Business
+CUST-1387,2023-12-22,South,Tier 2,Consumer
+CUST-1388,2023-09-27,West,Tier 1,Consumer
+CUST-1389,2024-04-21,South,Tier 3,Consumer
+CUST-1390,2024-04-27,South,Tier 1,Consumer
+CUST-1391,2023-09-20,East,Tier 1,Consumer
+CUST-1392,2023-12-11,North,Tier 3,Consumer
+CUST-1393,2024-05-25,East,Tier 2,Consumer
+CUST-1394,2024-02-26,West,Tier 1,Small Business
+CUST-1395,2023-08-18,West,Tier 2,Corporate
+CUST-1396,2024-01-02,North,Tier 1,Corporate
+CUST-1397,2024-01-13,West,Tier 1,Consumer
+CUST-1398,2024-01-25,South,Tier 2,Consumer
+CUST-1399,2023-06-10,North,Tier 1,Corporate
+CUST-1400,2023-09-18,North,Tier 2,Small Business
+CUST-1401,2024-04-07,South,Tier 1,Consumer
+CUST-1402,2023-08-28,East,Tier 2,Consumer
+CUST-1403,2023-09-18,South,Tier 2,Consumer
+CUST-1404,2023-09-26,East,Tier 1,Consumer
+CUST-1405,2023-08-04,West,Tier 1,Consumer
+CUST-1406,2023-07-27,West,Tier 1,Consumer
+CUST-1407,2023-10-05,East,Tier 2,Corporate
+CUST-1408,2024-04-15,West,Tier 2,Small Business
+CUST-1409,2023-06-01,East,Tier 2,Small Business
+CUST-1410,2023-09-12,South,Tier 1,Consumer
+CUST-1411,2023-06-23,North,Tier 1,Small Business
+CUST-1412,2023-12-22,North,Tier 2,Small Business
+CUST-1413,2023-08-31,South,Tier 1,Consumer
+CUST-1414,2024-03-16,East,Tier 2,Small Business
+CUST-1415,2023-12-31,West,Tier 1,Small Business
+CUST-1416,2024-03-13,South,Tier 1,Small Business
+CUST-1417,2024-01-18,West,Tier 2,Consumer
+CUST-1418,2023-11-08,North,Tier 2,Corporate
+CUST-1419,2024-04-10,North,Tier 2,Consumer
+CUST-1420,2023-11-21,North,Tier 1,Consumer
+CUST-1421,2024-05-12,North,Tier 3,Consumer
+CUST-1422,2024-05-29,North,Tier 3,Consumer
+CUST-1423,2024-01-01,West,Tier 3,Consumer
+CUST-1424,2024-02-02,North,Tier 2,Consumer
+CUST-1425,2023-09-02,South,Tier 2,Small Business
+CUST-1426,2024-03-24,South,Tier 2,Consumer
+CUST-1427,2024-02-01,South,Tier 1,Corporate
+CUST-1428,2024-04-25,South,Tier 1,Consumer
+CUST-1429,2023-09-06,West,Tier 2,Small Business
+CUST-1430,2024-03-14,West,Tier 1,Corporate
+CUST-1431,2023-11-19,West,Tier 1,Small Business
+CUST-1432,2023-08-07,South,Tier 3,Small Business
+CUST-1433,2023-08-02,North,Tier 1,Small Business
+CUST-1434,2023-12-23,East,Tier 2,Consumer
+CUST-1435,2023-09-25,South,Tier 2,Consumer
+CUST-1436,2023-07-08,South,Tier 1,Consumer
+CUST-1437,2023-11-03,South,Tier 3,Consumer
+CUST-1438,2024-01-25,West,Tier 1,Consumer
+CUST-1439,2023-09-25,North,Tier 3,Consumer
+CUST-1440,2024-05-14,West,Tier 2,Corporate
+CUST-1441,2024-03-11,East,Tier 1,Corporate
+CUST-1442,2023-12-05,East,Tier 1,Small Business
+CUST-1443,2024-05-07,South,Tier 1,Small Business
+CUST-1444,2023-11-06,North,Tier 1,Consumer
+CUST-1445,2023-07-21,West,Tier 1,Consumer
+CUST-1446,2023-06-14,North,Tier 3,Small Business
+CUST-1447,2024-05-08,East,Tier 1,Small Business
+CUST-1448,2024-05-16,East,Tier 3,Consumer
+CUST-1449,2024-02-25,East,Tier 1,Consumer
+CUST-1450,2023-07-08,North,Tier 3,Consumer
+CUST-1451,2023-09-16,North,Tier 1,Consumer
+CUST-1452,2023-06-15,South,Tier 1,Consumer
+CUST-1453,2023-06-19,North,Tier 2,Consumer
+CUST-1454,2023-08-29,East,Tier 1,Small Business
+CUST-1455,2023-12-26,South,Tier 3,Corporate
+CUST-1456,2023-06-24,North,Tier 1,Consumer
+CUST-1457,2024-05-25,South,Tier 2,Small Business
+CUST-1458,2023-11-14,South,Tier 2,Small Business
+CUST-1459,2023-09-05,West,Tier 2,Consumer
+CUST-1460,2023-12-06,West,Tier 1,Small Business
+CUST-1461,2024-03-15,North,Tier 1,Consumer
+CUST-1462,2023-09-23,South,Tier 1,Small Business
+CUST-1463,2023-06-18,South,Tier 1,Consumer
+CUST-1464,2023-06-19,West,Tier 1,Corporate
+CUST-1465,2024-04-06,South,Tier 3,Corporate
+CUST-1466,2023-07-11,East,Tier 2,Consumer
+CUST-1467,2024-01-18,North,Tier 2,Consumer
+CUST-1468,2023-10-19,West,Tier 1,Consumer
+CUST-1469,2024-03-10,South,Tier 1,Small Business
+CUST-1470,2023-06-23,South,Tier 2,Small Business
+CUST-1471,2024-04-23,East,Tier 1,Consumer
+CUST-1472,2024-02-10,South,Tier 1,Small Business
+CUST-1473,2023-11-11,South,Tier 1,Consumer
+CUST-1474,2023-08-15,South,Tier 2,Consumer
+CUST-1475,2024-05-22,South,Tier 3,Consumer
+CUST-1476,2023-09-19,South,Tier 1,Consumer
+CUST-1477,2023-11-27,South,Tier 2,Consumer
+CUST-1478,2023-10-22,North,Tier 1,Consumer
+CUST-1479,2023-08-24,East,Tier 1,Consumer
+CUST-1480,2023-10-31,South,Tier 2,Corporate
+CUST-1481,2023-07-26,East,Tier 1,Consumer
+CUST-1482,2023-06-01,North,Tier 2,Corporate
+CUST-1483,2023-09-14,West,Tier 1,Consumer
+CUST-1484,2023-07-11,South,Tier 1,Small Business
+CUST-1485,2023-10-30,West,Tier 3,Consumer
+CUST-1486,2024-04-10,East,Tier 1,Small Business
+CUST-1487,2023-07-30,West,Tier 2,Consumer
+CUST-1488,2023-06-01,East,Tier 1,Consumer
+CUST-1489,2023-07-11,West,Tier 3,Consumer
+CUST-1490,2023-12-03,South,Tier 1,Consumer
+CUST-1491,2023-09-09,North,Tier 1,Corporate
+CUST-1492,2023-11-26,South,Tier 2,Corporate
+CUST-1493,2023-06-11,North,Tier 1,Small Business
+CUST-1494,2023-09-30,North,Tier 1,Consumer
+CUST-1495,2023-10-28,North,Tier 3,Corporate
+CUST-1496,2023-11-05,West,Tier 2,Small Business
+CUST-1497,2023-12-19,North,Tier 2,Consumer
+CUST-1498,2024-03-11,West,Tier 2,Consumer
+CUST-1499,2023-11-18,South,Tier 3,Small Business
+CUST-1500,2024-04-03,North,Tier 3,Consumer
+CUST-1501,2023-12-11,East,Tier 2,Consumer
+CUST-1502,2023-09-04,South,Tier 1,Small Business
+CUST-1503,2023-08-23,South,Tier 1,Consumer
+CUST-1504,2023-09-26,North,Tier 2,Consumer
+CUST-1505,2024-01-05,East,Tier 3,Consumer
+CUST-1506,2023-08-28,South,Tier 1,Small Business
+CUST-1507,2024-04-29,North,Tier 1,Corporate
+CUST-1508,2023-11-23,West,Tier 1,Corporate
+CUST-1509,2024-04-11,West,Tier 2,Small Business
+CUST-1510,2024-02-05,East,Tier 3,Small Business
+CUST-1511,2023-09-30,North,Tier 1,Small Business
+CUST-1512,2023-08-23,West,Tier 2,Consumer
+CUST-1513,2024-02-27,West,Tier 2,Consumer
+CUST-1514,2023-09-29,West,Tier 3,Small Business
+CUST-1515,2023-08-30,North,Tier 1,Small Business
+CUST-1516,2024-05-05,West,Tier 3,Consumer
+CUST-1517,2023-11-24,South,Tier 2,Corporate
+CUST-1518,2023-06-18,North,Tier 2,Small Business
+CUST-1519,2023-11-28,West,Tier 1,Consumer
+CUST-1520,2023-11-16,South,Tier 2,Consumer
+CUST-1521,2024-04-11,South,Tier 2,Consumer
+CUST-1522,2024-02-15,East,Tier 1,Consumer
+CUST-1523,2023-08-09,South,Tier 1,Consumer
+CUST-1524,2023-07-25,South,Tier 2,Consumer
+CUST-1525,2024-01-07,West,Tier 2,Consumer
+CUST-1526,2023-06-18,East,Tier 1,Consumer
+CUST-1527,2023-09-25,East,Tier 1,Small Business
+CUST-1528,2023-07-21,West,Tier 1,Small Business
+CUST-1529,2023-06-08,South,Tier 3,Consumer
+CUST-1530,2024-05-01,North,Tier 3,Consumer
+CUST-1531,2023-07-03,West,Tier 1,Consumer
+CUST-1532,2023-06-04,West,Tier 1,Consumer
+CUST-1533,2024-05-06,South,Tier 1,Consumer
+CUST-1534,2023-08-08,South,Tier 2,Consumer
+CUST-1535,2024-03-25,West,Tier 3,Consumer
+CUST-1536,2023-06-12,South,Tier 2,Corporate
+CUST-1537,2023-07-27,West,Tier 1,Consumer
+CUST-1538,2023-07-11,South,Tier 1,Small Business
+CUST-1539,2024-02-13,East,Tier 1,Consumer
+CUST-1540,2024-01-13,South,Tier 3,Consumer
+CUST-1541,2023-11-21,West,Tier 2,Corporate
+CUST-1542,2023-08-28,North,Tier 2,Consumer
+CUST-1543,2023-07-03,West,Tier 1,Small Business
+CUST-1544,2023-12-25,East,Tier 3,Corporate
+CUST-1545,2023-08-24,South,Tier 1,Consumer
+CUST-1546,2024-01-02,East,Tier 3,Consumer
+CUST-1547,2024-02-06,West,Tier 3,Consumer
+CUST-1548,2024-04-06,West,Tier 2,Consumer
+CUST-1549,2023-11-28,South,Tier 3,Consumer
+CUST-1550,2023-06-02,West,Tier 1,Consumer
+CUST-1551,2023-09-11,West,Tier 2,Corporate
+CUST-1552,2024-04-07,East,Tier 1,Small Business
+CUST-1553,2023-12-12,North,Tier 2,Consumer
+CUST-1554,2024-01-12,West,Tier 1,Consumer
+CUST-1555,2023-11-15,North,Tier 1,Small Business
+CUST-1556,2023-07-30,East,Tier 1,Corporate
+CUST-1557,2024-04-23,North,Tier 1,Consumer
+CUST-1558,2024-03-09,East,Tier 2,Consumer
+CUST-1559,2024-05-29,East,Tier 1,Corporate
+CUST-1560,2024-04-08,South,Tier 1,Corporate
+CUST-1561,2023-09-15,East,Tier 3,Corporate
+CUST-1562,2023-09-01,North,Tier 3,Consumer
+CUST-1563,2023-08-30,West,Tier 1,Consumer
+CUST-1564,2024-05-01,South,Tier 1,Consumer
+CUST-1565,2023-12-21,West,Tier 2,Consumer
+CUST-1566,2023-11-13,North,Tier 2,Corporate
+CUST-1567,2024-05-19,South,Tier 1,Consumer
+CUST-1568,2024-01-07,East,Tier 2,Small Business
+CUST-1569,2024-04-27,North,Tier 1,Corporate
+CUST-1570,2024-05-25,North,Tier 1,Corporate
+CUST-1571,2023-06-29,West,Tier 2,Small Business
+CUST-1572,2023-10-10,East,Tier 2,Corporate
+CUST-1573,2024-02-23,North,Tier 3,Consumer
+CUST-1574,2024-03-23,West,Tier 1,Consumer
+CUST-1575,2023-07-25,East,Tier 1,Consumer
+CUST-1576,2023-09-25,South,Tier 1,Corporate
+CUST-1577,2023-12-18,East,Tier 1,Corporate
+CUST-1578,2024-03-18,South,Tier 1,Consumer
+CUST-1579,2023-07-12,West,Tier 2,Consumer
+CUST-1580,2024-01-06,West,Tier 2,Consumer
+CUST-1581,2023-09-17,West,Tier 2,Consumer
+CUST-1582,2023-08-18,West,Tier 1,Corporate
+CUST-1583,2023-12-06,East,Tier 1,Consumer
+CUST-1584,2023-10-30,South,Tier 2,Small Business
+CUST-1585,2024-01-19,West,Tier 1,Consumer
+CUST-1586,2023-09-24,East,Tier 3,Consumer
+CUST-1587,2024-03-27,East,Tier 1,Consumer
+CUST-1588,2023-06-29,South,Tier 2,Corporate
+CUST-1589,2024-04-10,North,Tier 3,Small Business
+CUST-1590,2023-06-11,South,Tier 2,Consumer
+CUST-1591,2024-02-24,North,Tier 2,Consumer
+CUST-1592,2023-10-05,West,Tier 2,Corporate
+CUST-1593,2023-10-18,East,Tier 1,Small Business
+CUST-1594,2023-06-07,North,Tier 2,Small Business
+CUST-1595,2024-02-12,North,Tier 3,Small Business
+CUST-1596,2023-07-31,South,Tier 3,Corporate
+CUST-1597,2024-01-27,East,Tier 1,Consumer
+CUST-1598,2024-02-20,South,Tier 1,Small Business
+CUST-1599,2024-04-04,East,Tier 2,Consumer
+CUST-1600,2024-02-14,East,Tier 2,Small Business
+CUST-1601,2023-09-19,North,Tier 1,Corporate
+CUST-1602,2024-02-25,South,Tier 1,Corporate
+CUST-1603,2024-03-28,West,Tier 1,Consumer
+CUST-1604,2023-09-24,East,Tier 1,Small Business
+CUST-1605,2023-07-16,West,Tier 1,Corporate
+CUST-1606,2024-04-20,West,Tier 1,Corporate
+CUST-1607,2023-07-24,South,Tier 1,Small Business
+CUST-1608,2024-01-03,East,Tier 3,Consumer
+CUST-1609,2023-08-26,West,Tier 1,Consumer
+CUST-1610,2023-07-16,West,Tier 1,Corporate
+CUST-1611,2024-03-10,West,Tier 1,Small Business
+CUST-1612,2023-07-23,North,Tier 1,Small Business
+CUST-1613,2024-01-31,East,Tier 3,Small Business
+CUST-1614,2024-02-08,West,Tier 3,Consumer
+CUST-1615,2023-06-22,West,Tier 1,Consumer
+CUST-1616,2023-08-03,South,Tier 1,Small Business
+CUST-1617,2024-03-16,West,Tier 1,Consumer
+CUST-1618,2023-12-03,East,Tier 1,Small Business
+CUST-1619,2023-07-15,South,Tier 1,Small Business
+CUST-1620,2024-05-27,North,Tier 1,Corporate
+CUST-1621,2023-09-05,West,Tier 1,Consumer
+CUST-1622,2023-06-02,East,Tier 2,Small Business
+CUST-1623,2024-05-03,West,Tier 1,Consumer
+CUST-1624,2023-06-07,North,Tier 1,Consumer
+CUST-1625,2023-12-19,North,Tier 2,Consumer
+CUST-1626,2024-05-28,East,Tier 1,Consumer
+CUST-1627,2023-12-28,South,Tier 1,Corporate
+CUST-1628,2023-12-31,West,Tier 1,Corporate
+CUST-1629,2023-10-20,North,Tier 1,Consumer
+CUST-1630,2023-07-17,East,Tier 1,Small Business
+CUST-1631,2023-12-27,West,Tier 3,Consumer
+CUST-1632,2024-04-23,South,Tier 3,Small Business
+CUST-1633,2023-07-04,South,Tier 1,Corporate
+CUST-1634,2024-04-17,North,Tier 1,Small Business
+CUST-1635,2023-10-30,East,Tier 2,Consumer
+CUST-1636,2023-12-13,East,Tier 2,Consumer
+CUST-1637,2023-07-31,East,Tier 1,Consumer
+CUST-1638,2024-01-13,West,Tier 1,Corporate
+CUST-1639,2023-08-06,South,Tier 1,Small Business
+CUST-1640,2023-09-08,West,Tier 2,Consumer
+CUST-1641,2024-02-19,East,Tier 1,Consumer
+CUST-1642,2023-06-19,South,Tier 1,Corporate
+CUST-1643,2023-11-11,South,Tier 1,Consumer
+CUST-1644,2024-01-04,West,Tier 1,Small Business
+CUST-1645,2023-07-19,West,Tier 2,Small Business
+CUST-1646,2023-09-16,South,Tier 2,Consumer
+CUST-1647,2023-10-04,West,Tier 2,Consumer
+CUST-1648,2024-01-29,West,Tier 1,Consumer
+CUST-1649,2024-05-22,East,Tier 1,Consumer
+CUST-1650,2024-04-01,South,Tier 3,Small Business
+CUST-1651,2023-08-09,South,Tier 2,Small Business
+CUST-1652,2023-06-07,South,Tier 1,Consumer
+CUST-1653,2023-06-19,North,Tier 1,Consumer
+CUST-1654,2024-01-04,South,Tier 3,Consumer
+CUST-1655,2023-07-28,East,Tier 2,Consumer
+CUST-1656,2023-08-24,North,Tier 3,Small Business
+CUST-1657,2024-04-05,East,Tier 2,Small Business
+CUST-1658,2024-04-14,South,Tier 1,Small Business
+CUST-1659,2024-04-02,East,Tier 1,Consumer
+CUST-1660,2023-09-01,South,Tier 1,Consumer
+CUST-1661,2024-01-13,South,Tier 2,Consumer
+CUST-1662,2024-01-09,South,Tier 2,Corporate
+CUST-1663,2023-08-07,South,Tier 1,Small Business
+CUST-1664,2023-12-20,West,Tier 3,Corporate
+CUST-1665,2023-12-09,South,Tier 1,Consumer
+CUST-1666,2023-10-23,West,Tier 1,Consumer
+CUST-1667,2024-03-01,South,Tier 1,Small Business
+CUST-1668,2024-02-03,South,Tier 3,Consumer
+CUST-1669,2023-12-12,North,Tier 3,Small Business
+CUST-1670,2024-02-20,West,Tier 2,Consumer
+CUST-1671,2024-03-05,East,Tier 3,Corporate
+CUST-1672,2023-12-24,South,Tier 3,Consumer
+CUST-1673,2023-09-06,West,Tier 3,Corporate
+CUST-1674,2024-03-03,West,Tier 3,Consumer
+CUST-1675,2024-02-17,West,Tier 1,Consumer
+CUST-1676,2024-05-24,West,Tier 2,Consumer
+CUST-1677,2023-07-25,West,Tier 2,Consumer
+CUST-1678,2023-11-01,South,Tier 2,Corporate
+CUST-1679,2024-05-03,South,Tier 1,Corporate
+CUST-1680,2023-12-05,West,Tier 2,Corporate
+CUST-1681,2024-05-10,West,Tier 3,Corporate
+CUST-1682,2023-06-05,West,Tier 1,Small Business
+CUST-1683,2023-06-13,South,Tier 3,Consumer
+CUST-1684,2024-03-17,South,Tier 1,Corporate
+CUST-1685,2023-10-09,South,Tier 1,Consumer
+CUST-1686,2023-12-07,West,Tier 1,Small Business
+CUST-1687,2023-11-04,West,Tier 2,Consumer
+CUST-1688,2023-10-27,North,Tier 2,Small Business
+CUST-1689,2024-05-08,West,Tier 1,Consumer
+CUST-1690,2023-07-05,West,Tier 2,Consumer
+CUST-1691,2024-03-08,West,Tier 1,Consumer
+CUST-1692,2024-04-20,North,Tier 1,Consumer
+CUST-1693,2024-01-26,East,Tier 3,Consumer
+CUST-1694,2023-10-23,East,Tier 2,Consumer
+CUST-1695,2023-07-29,North,Tier 2,Consumer
+CUST-1696,2024-02-05,West,Tier 2,Small Business
+CUST-1697,2023-11-19,North,Tier 3,Consumer
+CUST-1698,2023-07-25,West,Tier 1,Small Business
+CUST-1699,2023-10-10,East,Tier 1,Consumer
+CUST-1700,2024-05-16,South,Tier 1,Small Business
+CUST-1701,2023-09-05,South,Tier 2,Consumer
+CUST-1702,2023-08-05,North,Tier 2,Consumer
+CUST-1703,2024-02-04,West,Tier 2,Consumer
+CUST-1704,2023-08-12,North,Tier 1,Small Business
+CUST-1705,2024-05-01,South,Tier 1,Consumer
+CUST-1706,2024-04-09,East,Tier 2,Consumer
+CUST-1707,2024-05-24,North,Tier 3,Consumer
+CUST-1708,2024-04-29,West,Tier 1,Consumer
+CUST-1709,2023-08-28,North,Tier 1,Consumer
+CUST-1710,2023-08-17,South,Tier 1,Small Business
+CUST-1711,2023-10-04,East,Tier 1,Consumer
+CUST-1712,2023-11-19,West,Tier 1,Small Business
+CUST-1713,2024-04-17,South,Tier 1,Consumer
+CUST-1714,2024-02-23,East,Tier 2,Consumer
+CUST-1715,2024-01-22,South,Tier 1,Consumer
+CUST-1716,2024-04-16,West,Tier 1,Consumer
+CUST-1717,2024-01-22,West,Tier 1,Consumer
+CUST-1718,2023-10-17,North,Tier 3,Small Business
+CUST-1719,2023-10-29,West,Tier 1,Small Business
+CUST-1720,2023-12-06,East,Tier 1,Consumer
+CUST-1721,2023-07-03,North,Tier 1,Consumer
+CUST-1722,2024-02-26,West,Tier 2,Corporate
+CUST-1723,2024-01-25,West,Tier 3,Consumer
+CUST-1724,2024-02-22,East,Tier 1,Consumer
+CUST-1725,2023-12-12,West,Tier 1,Corporate
+CUST-1726,2024-03-12,South,Tier 1,Consumer
+CUST-1727,2024-05-12,East,Tier 2,Consumer
+CUST-1728,2023-12-26,South,Tier 3,Consumer
+CUST-1729,2023-11-10,South,Tier 1,Small Business
+CUST-1730,2023-07-09,East,Tier 1,Consumer
+CUST-1731,2024-03-11,East,Tier 2,Small Business
+CUST-1732,2024-04-25,West,Tier 2,Consumer
+CUST-1733,2024-02-11,South,Tier 1,Consumer
+CUST-1734,2024-04-11,North,Tier 1,Consumer
+CUST-1735,2024-04-10,East,Tier 1,Small Business
+CUST-1736,2024-03-18,South,Tier 2,Consumer
+CUST-1737,2023-12-01,South,Tier 2,Small Business
+CUST-1738,2023-07-07,West,Tier 2,Consumer
+CUST-1739,2023-06-02,West,Tier 3,Consumer
+CUST-1740,2023-08-14,West,Tier 1,Consumer
+CUST-1741,2023-11-05,North,Tier 1,Consumer
+CUST-1742,2024-02-27,West,Tier 1,Consumer
+CUST-1743,2023-11-14,North,Tier 3,Small Business
+CUST-1744,2023-06-09,West,Tier 2,Corporate
+CUST-1745,2023-08-16,West,Tier 1,Small Business
+CUST-1746,2024-05-23,South,Tier 1,Small Business
+CUST-1747,2024-05-26,South,Tier 2,Consumer
+CUST-1748,2023-10-16,East,Tier 2,Small Business
+CUST-1749,2024-03-20,North,Tier 2,Consumer
+CUST-1750,2024-02-18,North,Tier 1,Small Business
+CUST-1751,2024-05-05,West,Tier 3,Corporate
+CUST-1752,2024-04-19,East,Tier 2,Consumer
+CUST-1753,2024-01-16,West,Tier 2,Corporate
+CUST-1754,2023-10-23,North,Tier 2,Corporate
+CUST-1755,2024-01-15,South,Tier 3,Consumer
+CUST-1756,2023-09-25,South,Tier 3,Corporate
+CUST-1757,2023-10-06,West,Tier 2,Consumer
+CUST-1758,2024-01-09,West,Tier 1,Consumer
+CUST-1759,2023-12-26,West,Tier 1,Consumer
+CUST-1760,2023-12-30,North,Tier 3,Small Business
+CUST-1761,2023-10-19,East,Tier 2,Consumer
+CUST-1762,2023-10-28,North,Tier 1,Corporate
+CUST-1763,2023-06-04,West,Tier 1,Consumer
+CUST-1764,2024-01-06,East,Tier 3,Consumer
+CUST-1765,2023-12-28,West,Tier 3,Small Business
+CUST-1766,2024-05-07,South,Tier 3,Consumer
+CUST-1767,2023-12-02,South,Tier 1,Small Business
+CUST-1768,2023-11-18,West,Tier 2,Consumer
+CUST-1769,2023-06-25,South,Tier 3,Corporate
+CUST-1770,2023-08-11,West,Tier 1,Small Business
+CUST-1771,2023-10-02,South,Tier 1,Consumer
+CUST-1772,2023-10-16,East,Tier 3,Consumer
+CUST-1773,2023-10-11,West,Tier 1,Consumer
+CUST-1774,2023-10-22,North,Tier 2,Corporate
+CUST-1775,2024-03-07,South,Tier 2,Small Business
+CUST-1776,2023-07-18,North,Tier 2,Consumer
+CUST-1777,2023-09-30,East,Tier 1,Consumer
+CUST-1778,2023-07-30,East,Tier 2,Corporate
+CUST-1779,2023-09-21,East,Tier 1,Consumer
+CUST-1780,2024-02-05,North,Tier 3,Small Business
+CUST-1781,2023-06-18,East,Tier 1,Small Business
+CUST-1782,2023-10-02,West,Tier 2,Consumer
+CUST-1783,2023-06-09,West,Tier 2,Consumer
+CUST-1784,2024-05-14,East,Tier 1,Consumer
+CUST-1785,2024-02-21,West,Tier 1,Consumer
+CUST-1786,2023-08-28,West,Tier 2,Corporate
+CUST-1787,2023-08-12,West,Tier 1,Small Business
+CUST-1788,2023-07-07,South,Tier 1,Corporate
+CUST-1789,2023-11-20,West,Tier 1,Consumer
+CUST-1790,2024-03-02,East,Tier 3,Consumer
+CUST-1791,2023-12-31,East,Tier 2,Small Business
+CUST-1792,2024-04-17,North,Tier 1,Consumer
+CUST-1793,2023-10-04,West,Tier 3,Consumer
+CUST-1794,2023-09-10,South,Tier 2,Consumer
+CUST-1795,2023-11-22,South,Tier 1,Small Business
+CUST-1796,2023-08-13,South,Tier 1,Small Business
+CUST-1797,2024-05-22,East,Tier 1,Consumer
+CUST-1798,2023-08-07,West,Tier 1,Corporate
+CUST-1799,2023-11-22,North,Tier 2,Consumer
+CUST-1800,2023-12-08,West,Tier 1,Consumer
+CUST-1801,2023-06-21,North,Tier 2,Consumer
+CUST-1802,2023-11-18,East,Tier 1,Small Business
+CUST-1803,2023-11-13,West,Tier 1,Consumer
+CUST-1804,2023-09-03,East,Tier 1,Consumer
+CUST-1805,2023-07-17,West,Tier 2,Consumer
+CUST-1806,2023-06-17,East,Tier 2,Small Business
+CUST-1807,2023-06-04,South,Tier 1,Small Business
+CUST-1808,2023-11-23,West,Tier 1,Consumer
+CUST-1809,2023-07-03,West,Tier 1,Corporate
+CUST-1810,2024-05-16,East,Tier 3,Consumer
+CUST-1811,2023-08-29,West,Tier 1,Consumer
+CUST-1812,2024-01-25,North,Tier 2,Small Business
+CUST-1813,2024-02-01,East,Tier 1,Small Business
+CUST-1814,2023-11-28,East,Tier 1,Consumer
+CUST-1815,2024-04-18,West,Tier 2,Consumer
+CUST-1816,2023-07-11,East,Tier 2,Consumer
+CUST-1817,2023-08-25,North,Tier 1,Consumer
+CUST-1818,2023-09-01,West,Tier 3,Small Business
+CUST-1819,2023-07-20,South,Tier 1,Corporate
+CUST-1820,2023-09-16,West,Tier 1,Consumer
+CUST-1821,2023-09-23,South,Tier 1,Small Business
+CUST-1822,2024-03-06,East,Tier 2,Small Business
+CUST-1823,2023-09-19,South,Tier 2,Consumer
+CUST-1824,2024-04-15,South,Tier 1,Consumer
+CUST-1825,2024-03-09,South,Tier 3,Corporate
+CUST-1826,2024-04-25,West,Tier 2,Consumer
+CUST-1827,2023-07-09,West,Tier 3,Small Business
+CUST-1828,2024-05-25,North,Tier 3,Consumer
+CUST-1829,2024-01-11,East,Tier 3,Small Business
+CUST-1830,2024-05-24,South,Tier 2,Consumer
+CUST-1831,2023-10-08,East,Tier 1,Corporate
+CUST-1832,2024-05-13,West,Tier 1,Small Business
+CUST-1833,2024-01-01,West,Tier 2,Consumer
+CUST-1834,2023-06-27,West,Tier 1,Small Business
+CUST-1835,2023-10-28,North,Tier 2,Small Business
+CUST-1836,2023-07-21,East,Tier 1,Consumer
+CUST-1837,2024-05-09,East,Tier 3,Consumer
+CUST-1838,2023-09-20,West,Tier 1,Small Business
+CUST-1839,2023-08-21,West,Tier 3,Small Business
+CUST-1840,2023-12-19,East,Tier 1,Consumer
+CUST-1841,2023-11-03,South,Tier 1,Corporate
+CUST-1842,2023-07-06,North,Tier 3,Consumer
+CUST-1843,2024-03-25,East,Tier 3,Consumer
+CUST-1844,2024-04-04,South,Tier 2,Small Business
+CUST-1845,2024-02-27,East,Tier 3,Consumer
+CUST-1846,2024-01-12,North,Tier 1,Consumer
+CUST-1847,2023-10-25,South,Tier 3,Consumer
+CUST-1848,2023-12-15,East,Tier 1,Consumer
+CUST-1849,2023-12-08,North,Tier 2,Consumer
+CUST-1850,2023-07-31,West,Tier 1,Small Business
+CUST-1851,2023-06-30,North,Tier 1,Consumer
+CUST-1852,2023-09-01,West,Tier 2,Small Business
+CUST-1853,2023-11-13,East,Tier 2,Small Business
+CUST-1854,2023-07-29,East,Tier 1,Consumer
+CUST-1855,2023-07-09,East,Tier 3,Consumer
+CUST-1856,2024-04-06,South,Tier 2,Small Business
+CUST-1857,2023-10-15,East,Tier 1,Consumer
+CUST-1858,2023-12-31,West,Tier 2,Consumer
+CUST-1859,2023-12-09,West,Tier 1,Corporate
+CUST-1860,2024-02-24,West,Tier 1,Small Business
+CUST-1861,2024-02-26,East,Tier 2,Small Business
+CUST-1862,2023-09-17,South,Tier 1,Consumer
+CUST-1863,2024-04-05,West,Tier 1,Consumer
+CUST-1864,2023-10-14,North,Tier 2,Consumer
+CUST-1865,2024-03-31,South,Tier 1,Small Business
+CUST-1866,2023-10-26,South,Tier 3,Consumer
+CUST-1867,2023-07-11,South,Tier 2,Consumer
+CUST-1868,2024-03-04,West,Tier 1,Consumer
+CUST-1869,2023-06-12,East,Tier 2,Small Business
+CUST-1870,2024-03-08,South,Tier 1,Small Business
+CUST-1871,2023-06-16,West,Tier 2,Consumer
+CUST-1872,2023-08-15,North,Tier 1,Consumer
+CUST-1873,2024-01-07,North,Tier 3,Consumer
+CUST-1874,2024-05-09,East,Tier 1,Consumer
+CUST-1875,2023-10-28,North,Tier 2,Consumer
+CUST-1876,2023-07-15,North,Tier 1,Consumer
+CUST-1877,2023-08-25,South,Tier 1,Small Business
+CUST-1878,2024-04-23,East,Tier 1,Small Business
+CUST-1879,2024-02-21,East,Tier 2,Corporate
+CUST-1880,2023-07-07,West,Tier 3,Corporate
+CUST-1881,2023-10-19,West,Tier 1,Consumer
+CUST-1882,2023-09-05,West,Tier 1,Consumer
+CUST-1883,2023-08-04,East,Tier 1,Consumer
+CUST-1884,2024-04-04,East,Tier 1,Small Business
+CUST-1885,2024-01-12,East,Tier 3,Consumer
+CUST-1886,2023-08-05,South,Tier 3,Consumer
+CUST-1887,2024-01-24,West,Tier 3,Consumer
+CUST-1888,2023-10-29,South,Tier 1,Consumer
+CUST-1889,2023-06-23,South,Tier 1,Small Business
+CUST-1890,2023-11-12,North,Tier 2,Small Business
+CUST-1891,2023-08-07,North,Tier 1,Consumer
+CUST-1892,2023-08-29,North,Tier 2,Corporate
+CUST-1893,2024-04-16,North,Tier 1,Consumer
+CUST-1894,2024-02-15,North,Tier 1,Consumer
+CUST-1895,2023-07-19,South,Tier 3,Consumer
+CUST-1896,2024-04-06,West,Tier 1,Small Business
+CUST-1897,2023-12-27,West,Tier 3,Small Business
+CUST-1898,2024-04-15,South,Tier 1,Consumer
+CUST-1899,2024-02-28,West,Tier 1,Corporate
+CUST-1900,2023-10-02,West,Tier 1,Consumer
+CUST-1901,2023-12-13,North,Tier 1,Consumer
+CUST-1902,2023-12-11,West,Tier 2,Small Business
+CUST-1903,2024-02-18,North,Tier 1,Corporate
+CUST-1904,2023-08-30,East,Tier 2,Small Business
+CUST-1905,2023-09-30,East,Tier 3,Corporate
+CUST-1906,2023-08-29,East,Tier 1,Consumer
+CUST-1907,2023-09-17,South,Tier 1,Small Business
+CUST-1908,2023-07-29,East,Tier 1,Small Business
+CUST-1909,2023-06-14,West,Tier 2,Consumer
+CUST-1910,2024-05-09,North,Tier 2,Consumer
+CUST-1911,2023-06-28,West,Tier 1,Corporate
+CUST-1912,2024-04-20,West,Tier 2,Consumer
+CUST-1913,2023-06-02,East,Tier 2,Consumer
+CUST-1914,2024-03-10,East,Tier 1,Corporate
+CUST-1915,2023-09-28,South,Tier 1,Corporate
+CUST-1916,2023-12-06,East,Tier 3,Corporate
+CUST-1917,2023-09-12,West,Tier 1,Corporate
+CUST-1918,2023-11-27,East,Tier 1,Consumer
+CUST-1919,2023-11-12,West,Tier 1,Corporate
+CUST-1920,2023-12-11,West,Tier 2,Consumer
+CUST-1921,2023-10-22,West,Tier 1,Small Business
+CUST-1922,2023-12-13,South,Tier 1,Consumer
+CUST-1923,2024-03-28,South,Tier 1,Small Business
+CUST-1924,2023-11-06,South,Tier 2,Small Business
+CUST-1925,2023-10-10,West,Tier 1,Corporate
+CUST-1926,2023-07-19,West,Tier 3,Consumer
+CUST-1927,2023-10-10,South,Tier 1,Consumer
+CUST-1928,2023-07-16,West,Tier 1,Consumer
+CUST-1929,2023-08-06,East,Tier 3,Consumer
+CUST-1930,2024-05-13,North,Tier 3,Small Business
+CUST-1931,2023-07-03,South,Tier 1,Consumer
+CUST-1932,2023-11-23,North,Tier 3,Consumer
+CUST-1933,2024-03-31,West,Tier 2,Consumer
+CUST-1934,2024-05-13,West,Tier 1,Consumer
+CUST-1935,2023-07-24,East,Tier 3,Small Business
+CUST-1936,2023-07-30,East,Tier 2,Consumer
+CUST-1937,2023-10-14,North,Tier 1,Consumer
+CUST-1938,2023-12-20,West,Tier 2,Consumer
+CUST-1939,2024-05-16,East,Tier 1,Consumer
+CUST-1940,2023-08-15,South,Tier 1,Small Business
+CUST-1941,2023-07-31,West,Tier 3,Consumer
+CUST-1942,2023-09-01,West,Tier 2,Consumer
+CUST-1943,2024-04-15,North,Tier 2,Small Business
+CUST-1944,2023-06-11,West,Tier 2,Consumer
+CUST-1945,2023-10-17,North,Tier 2,Small Business
+CUST-1946,2023-07-14,East,Tier 1,Consumer
+CUST-1947,2023-07-28,East,Tier 3,Corporate
+CUST-1948,2024-04-30,East,Tier 2,Consumer
+CUST-1949,2023-06-01,North,Tier 2,Consumer
+CUST-1950,2023-09-26,West,Tier 1,Corporate
+CUST-1951,2024-04-30,West,Tier 1,Small Business
+CUST-1952,2024-01-08,East,Tier 1,Small Business
+CUST-1953,2023-06-27,South,Tier 1,Corporate
+CUST-1954,2023-11-17,West,Tier 1,Consumer
+CUST-1955,2024-05-20,West,Tier 2,Small Business
+CUST-1956,2023-10-25,South,Tier 3,Small Business
+CUST-1957,2023-12-10,West,Tier 1,Consumer
+CUST-1958,2023-12-12,West,Tier 1,Consumer
+CUST-1959,2024-01-28,North,Tier 2,Consumer
+CUST-1960,2023-08-08,South,Tier 1,Corporate
+CUST-1961,2024-04-02,North,Tier 3,Consumer
+CUST-1962,2024-05-26,North,Tier 1,Consumer
+CUST-1963,2023-07-23,West,Tier 1,Small Business
+CUST-1964,2024-03-25,East,Tier 1,Small Business
+CUST-1965,2024-03-25,East,Tier 3,Consumer
+CUST-1966,2024-02-26,East,Tier 1,Small Business
+CUST-1967,2023-10-14,West,Tier 2,Consumer
+CUST-1968,2023-11-19,West,Tier 1,Corporate
+CUST-1969,2024-04-02,West,Tier 1,Consumer
+CUST-1970,2023-07-26,East,Tier 3,Consumer
+CUST-1971,2024-03-29,North,Tier 1,Small Business
+CUST-1972,2024-05-02,East,Tier 1,Consumer
+CUST-1973,2024-02-04,East,Tier 2,Consumer
+CUST-1974,2023-10-03,North,Tier 3,Consumer
+CUST-1975,2023-12-22,East,Tier 1,Small Business
+CUST-1976,2023-06-19,West,Tier 1,Corporate
+CUST-1977,2024-05-06,North,Tier 3,Small Business
+CUST-1978,2023-10-03,South,Tier 2,Corporate
+CUST-1979,2023-06-21,West,Tier 3,Corporate
+CUST-1980,2024-03-16,South,Tier 2,Consumer
+CUST-1981,2024-01-27,North,Tier 2,Consumer
+CUST-1982,2024-01-14,West,Tier 1,Corporate
+CUST-1983,2023-06-20,South,Tier 1,Corporate
+CUST-1984,2024-03-01,West,Tier 2,Corporate
+CUST-1985,2024-01-19,West,Tier 2,Small Business
+CUST-1986,2024-03-16,West,Tier 3,Consumer
+CUST-1987,2024-03-28,East,Tier 2,Corporate
+CUST-1988,2023-08-17,North,Tier 1,Corporate
+CUST-1989,2023-08-16,West,Tier 2,Small Business
+CUST-1990,2024-05-03,West,Tier 2,Corporate
+CUST-1991,2023-12-11,West,Tier 1,Small Business
+CUST-1992,2023-11-07,West,Tier 2,Corporate
+CUST-1993,2023-09-13,South,Tier 2,Consumer
+CUST-1994,2024-01-20,East,Tier 1,Corporate
+CUST-1995,2024-03-02,East,Tier 2,Consumer
+CUST-1996,2023-06-01,South,Tier 2,Consumer
+CUST-1997,2023-12-19,South,Tier 3,Consumer
+CUST-1998,2024-05-28,West,Tier 1,Consumer
+CUST-1999,2023-09-11,West,Tier 2,Consumer
+CUST-2000,2023-09-11,North,Tier 2,Corporate
+CUST-2001,2024-04-16,East,Tier 2,Consumer
+CUST-2002,2023-06-23,North,Tier 1,Corporate
+CUST-2003,2023-10-24,North,Tier 3,Consumer
+CUST-2004,2023-11-15,East,Tier 3,Consumer
+CUST-2005,2024-03-18,North,Tier 2,Small Business
+CUST-2006,2023-07-18,South,Tier 2,Small Business
+CUST-2007,2023-11-06,West,Tier 1,Consumer
+CUST-2008,2023-07-26,West,Tier 2,Small Business
+CUST-2009,2024-03-14,West,Tier 1,Corporate
+CUST-2010,2024-01-17,West,Tier 2,Small Business
+CUST-2011,2023-11-29,South,Tier 1,Corporate
+CUST-2012,2023-10-22,East,Tier 2,Small Business
+CUST-2013,2023-07-26,East,Tier 1,Small Business
+CUST-2014,2024-05-02,East,Tier 2,Consumer
+CUST-2015,2024-01-23,West,Tier 2,Consumer
+CUST-2016,2023-09-25,East,Tier 1,Consumer
+CUST-2017,2023-10-30,South,Tier 1,Small Business
+CUST-2018,2024-02-21,West,Tier 3,Small Business
+CUST-2019,2024-02-18,West,Tier 2,Consumer
+CUST-2020,2023-11-16,South,Tier 1,Small Business
+CUST-2021,2023-09-19,West,Tier 1,Consumer
+CUST-2022,2024-01-27,North,Tier 1,Consumer
+CUST-2023,2024-01-27,East,Tier 2,Corporate
+CUST-2024,2024-01-05,East,Tier 2,Consumer
+CUST-2025,2023-06-27,West,Tier 1,Consumer
+CUST-2026,2023-11-20,East,Tier 2,Consumer
+CUST-2027,2024-01-11,East,Tier 2,Consumer
+CUST-2028,2024-05-12,West,Tier 2,Small Business
+CUST-2029,2023-12-09,East,Tier 1,Corporate
+CUST-2030,2023-10-04,South,Tier 1,Small Business
+CUST-2031,2023-12-20,South,Tier 1,Small Business
+CUST-2032,2023-08-04,West,Tier 1,Consumer
+CUST-2033,2023-07-04,South,Tier 1,Small Business
+CUST-2034,2024-02-03,West,Tier 1,Consumer
+CUST-2035,2024-05-25,West,Tier 1,Consumer
+CUST-2036,2024-04-04,West,Tier 2,Corporate
+CUST-2037,2023-12-31,North,Tier 1,Consumer
+CUST-2038,2023-06-15,West,Tier 2,Consumer
+CUST-2039,2024-05-26,South,Tier 1,Consumer
+CUST-2040,2023-11-12,South,Tier 2,Small Business
+CUST-2041,2023-09-14,North,Tier 1,Consumer
+CUST-2042,2024-04-21,South,Tier 2,Consumer
+CUST-2043,2024-02-28,North,Tier 2,Corporate
+CUST-2044,2024-02-29,West,Tier 1,Consumer
+CUST-2045,2023-09-10,West,Tier 2,Corporate
+CUST-2046,2024-05-28,South,Tier 1,Consumer
+CUST-2047,2023-11-13,South,Tier 2,Small Business
+CUST-2048,2023-12-11,East,Tier 1,Corporate
+CUST-2049,2024-03-01,North,Tier 1,Consumer
+CUST-2050,2024-01-27,South,Tier 1,Small Business
+CUST-2051,2023-08-02,North,Tier 3,Consumer
+CUST-2052,2023-09-19,South,Tier 1,Small Business
+CUST-2053,2023-10-10,West,Tier 2,Corporate
+CUST-2054,2024-05-11,South,Tier 1,Small Business
+CUST-2055,2024-02-16,West,Tier 1,Corporate
+CUST-2056,2023-10-12,East,Tier 1,Small Business
+CUST-2057,2024-02-24,West,Tier 3,Small Business
+CUST-2058,2024-02-25,West,Tier 2,Consumer
+CUST-2059,2023-10-22,South,Tier 1,Small Business
+CUST-2060,2023-10-26,West,Tier 2,Corporate
+CUST-2061,2024-04-22,West,Tier 1,Small Business
+CUST-2062,2023-12-23,East,Tier 1,Consumer
+CUST-2063,2023-07-25,West,Tier 2,Consumer
+CUST-2064,2024-02-18,South,Tier 1,Small Business
+CUST-2065,2024-01-02,South,Tier 1,Corporate
+CUST-2066,2023-12-03,West,Tier 2,Consumer
+CUST-2067,2024-02-20,West,Tier 1,Consumer
+CUST-2068,2024-04-27,East,Tier 3,Consumer
+CUST-2069,2023-09-29,North,Tier 2,Consumer
+CUST-2070,2023-11-01,West,Tier 3,Corporate
+CUST-2071,2023-08-09,North,Tier 2,Consumer
+CUST-2072,2024-01-23,East,Tier 3,Consumer
+CUST-2073,2023-10-25,East,Tier 1,Consumer
+CUST-2074,2023-10-03,East,Tier 2,Consumer
+CUST-2075,2024-02-10,East,Tier 2,Corporate
+CUST-2076,2023-10-27,North,Tier 3,Consumer
+CUST-2077,2023-11-17,South,Tier 1,Consumer
+CUST-2078,2023-11-08,South,Tier 2,Consumer
+CUST-2079,2023-09-03,South,Tier 2,Corporate
+CUST-2080,2023-07-16,West,Tier 1,Corporate
+CUST-2081,2024-03-28,East,Tier 3,Consumer
+CUST-2082,2023-07-04,West,Tier 1,Small Business
+CUST-2083,2023-09-27,West,Tier 1,Consumer
+CUST-2084,2024-01-30,West,Tier 2,Small Business
+CUST-2085,2023-07-18,West,Tier 1,Consumer
+CUST-2086,2024-01-26,East,Tier 1,Small Business
+CUST-2087,2024-02-23,East,Tier 1,Corporate
+CUST-2088,2024-01-28,South,Tier 1,Consumer
+CUST-2089,2023-09-20,West,Tier 2,Consumer
+CUST-2090,2023-06-08,South,Tier 3,Consumer
+CUST-2091,2024-04-19,South,Tier 2,Consumer
+CUST-2092,2023-09-28,East,Tier 1,Consumer
+CUST-2093,2024-03-20,South,Tier 2,Consumer
+CUST-2094,2023-08-12,South,Tier 3,Corporate
+CUST-2095,2023-07-30,South,Tier 2,Consumer
+CUST-2096,2024-03-11,North,Tier 1,Corporate
+CUST-2097,2024-05-09,East,Tier 1,Consumer
+CUST-2098,2024-04-10,South,Tier 3,Consumer
+CUST-2099,2024-03-01,South,Tier 3,Consumer
+CUST-2100,2023-08-30,West,Tier 1,Corporate
+CUST-2101,2024-04-29,North,Tier 3,Consumer
+CUST-2102,2024-01-30,South,Tier 1,Consumer
+CUST-2103,2023-08-02,West,Tier 1,Small Business
+CUST-2104,2023-07-18,North,Tier 2,Small Business
+CUST-2105,2024-04-13,East,Tier 2,Small Business
+CUST-2106,2023-09-09,West,Tier 1,Consumer
+CUST-2107,2024-03-06,West,Tier 3,Consumer
+CUST-2108,2023-07-21,West,Tier 3,Small Business
+CUST-2109,2023-09-11,East,Tier 1,Small Business
+CUST-2110,2023-09-12,West,Tier 2,Small Business
+CUST-2111,2023-09-11,North,Tier 2,Consumer
+CUST-2112,2024-02-02,North,Tier 2,Consumer
+CUST-2113,2024-04-29,South,Tier 3,Corporate
+CUST-2114,2024-04-28,East,Tier 2,Small Business
+CUST-2115,2024-02-26,West,Tier 1,Consumer
+CUST-2116,2023-08-13,West,Tier 1,Corporate
+CUST-2117,2024-05-16,East,Tier 3,Small Business
+CUST-2118,2023-12-15,West,Tier 3,Consumer
+CUST-2119,2023-12-17,West,Tier 1,Consumer
+CUST-2120,2024-02-12,South,Tier 1,Small Business
+CUST-2121,2024-03-07,West,Tier 2,Consumer
+CUST-2122,2024-05-13,South,Tier 1,Small Business
+CUST-2123,2023-12-30,East,Tier 1,Small Business
+CUST-2124,2024-01-09,East,Tier 3,Consumer
+CUST-2125,2024-02-28,East,Tier 3,Corporate
+CUST-2126,2023-09-02,North,Tier 3,Consumer
+CUST-2127,2023-09-21,South,Tier 2,Consumer
+CUST-2128,2024-01-15,North,Tier 1,Small Business
+CUST-2129,2023-06-24,South,Tier 3,Small Business
+CUST-2130,2023-09-25,West,Tier 1,Consumer
+CUST-2131,2024-02-18,North,Tier 1,Small Business
+CUST-2132,2024-05-22,West,Tier 3,Corporate
+CUST-2133,2023-12-07,West,Tier 2,Small Business
+CUST-2134,2023-10-24,West,Tier 3,Small Business
+CUST-2135,2023-11-08,South,Tier 1,Consumer
+CUST-2136,2024-02-06,South,Tier 3,Consumer
+CUST-2137,2023-12-16,South,Tier 2,Consumer
+CUST-2138,2023-06-09,North,Tier 2,Consumer
+CUST-2139,2023-12-14,West,Tier 3,Small Business
+CUST-2140,2023-10-25,South,Tier 1,Consumer
+CUST-2141,2024-02-11,South,Tier 2,Consumer
+CUST-2142,2024-04-15,North,Tier 2,Consumer
+CUST-2143,2024-05-17,West,Tier 2,Consumer
+CUST-2144,2024-01-09,West,Tier 3,Consumer
+CUST-2145,2023-10-11,South,Tier 2,Small Business
+CUST-2146,2023-11-10,East,Tier 1,Small Business
+CUST-2147,2023-08-04,East,Tier 1,Consumer
+CUST-2148,2024-05-07,South,Tier 3,Consumer
+CUST-2149,2024-04-05,East,Tier 3,Small Business
+CUST-2150,2024-04-07,South,Tier 3,Consumer
+CUST-2151,2023-09-28,West,Tier 1,Consumer
+CUST-2152,2023-09-26,West,Tier 1,Consumer
+CUST-2153,2024-04-08,West,Tier 2,Small Business
+CUST-2154,2023-12-16,South,Tier 2,Corporate
+CUST-2155,2024-02-13,South,Tier 1,Small Business
+CUST-2156,2023-11-26,South,Tier 2,Corporate
+CUST-2157,2023-11-09,South,Tier 1,Corporate
+CUST-2158,2024-01-17,South,Tier 2,Consumer
+CUST-2159,2024-03-23,East,Tier 1,Consumer
+CUST-2160,2023-09-30,East,Tier 1,Consumer
+CUST-2161,2024-03-22,South,Tier 1,Consumer
+CUST-2162,2023-08-29,South,Tier 3,Consumer
+CUST-2163,2023-10-26,South,Tier 2,Consumer
+CUST-2164,2024-04-29,East,Tier 3,Consumer
+CUST-2165,2024-05-14,South,Tier 2,Consumer
+CUST-2166,2024-05-03,South,Tier 1,Small Business
+CUST-2167,2023-09-24,East,Tier 1,Small Business
+CUST-2168,2024-04-03,East,Tier 2,Corporate
+CUST-2169,2024-05-07,West,Tier 1,Consumer
+CUST-2170,2024-05-23,South,Tier 2,Consumer
+CUST-2171,2023-06-08,North,Tier 3,Corporate
+CUST-2172,2024-02-27,West,Tier 3,Small Business
+CUST-2173,2024-05-29,North,Tier 1,Small Business
+CUST-2174,2024-03-06,West,Tier 2,Consumer
+CUST-2175,2023-08-25,South,Tier 1,Consumer
+CUST-2176,2024-03-05,South,Tier 1,Corporate
+CUST-2177,2023-07-09,West,Tier 2,Small Business
+CUST-2178,2023-11-23,North,Tier 2,Small Business
+CUST-2179,2024-01-15,South,Tier 2,Consumer
+CUST-2180,2023-11-14,North,Tier 1,Consumer
+CUST-2181,2024-02-11,West,Tier 3,Consumer
+CUST-2182,2023-08-27,North,Tier 3,Small Business
+CUST-2183,2024-01-08,North,Tier 2,Consumer
+CUST-2184,2024-01-22,South,Tier 3,Consumer
+CUST-2185,2024-01-18,West,Tier 1,Consumer
+CUST-2186,2023-09-14,East,Tier 2,Corporate
+CUST-2187,2023-09-20,South,Tier 3,Consumer
+CUST-2188,2023-09-03,North,Tier 3,Consumer
+CUST-2189,2023-11-16,South,Tier 3,Small Business
+CUST-2190,2023-12-31,West,Tier 2,Small Business
+CUST-2191,2023-10-11,West,Tier 3,Small Business
+CUST-2192,2023-10-28,East,Tier 2,Corporate
+CUST-2193,2023-09-13,North,Tier 1,Consumer
+CUST-2194,2023-08-19,West,Tier 1,Corporate
+CUST-2195,2024-01-26,East,Tier 2,Corporate
+CUST-2196,2024-03-24,North,Tier 2,Consumer
+CUST-2197,2023-09-15,West,Tier 2,Small Business
+CUST-2198,2024-04-10,West,Tier 3,Consumer
+CUST-2199,2023-12-26,East,Tier 2,Consumer
+CUST-2200,2023-08-01,East,Tier 1,Consumer
+CUST-2201,2023-10-12,West,Tier 1,Consumer
+CUST-2202,2023-06-03,North,Tier 2,Corporate
+CUST-2203,2023-06-15,South,Tier 2,Consumer
+CUST-2204,2023-10-01,North,Tier 2,Small Business
+CUST-2205,2023-11-13,North,Tier 2,Consumer
+CUST-2206,2024-03-18,North,Tier 2,Consumer
+CUST-2207,2023-07-20,South,Tier 2,Consumer
+CUST-2208,2024-04-02,West,Tier 3,Consumer
+CUST-2209,2023-08-25,South,Tier 1,Small Business
+CUST-2210,2023-07-21,West,Tier 2,Corporate
+CUST-2211,2024-02-11,East,Tier 2,Consumer
+CUST-2212,2024-03-09,West,Tier 1,Corporate
+CUST-2213,2024-01-07,South,Tier 2,Small Business
+CUST-2214,2023-07-13,West,Tier 2,Small Business
+CUST-2215,2023-07-13,West,Tier 2,Consumer
+CUST-2216,2023-10-21,West,Tier 2,Consumer
+CUST-2217,2023-11-12,East,Tier 1,Corporate
+CUST-2218,2024-05-30,East,Tier 1,Small Business
+CUST-2219,2023-09-13,West,Tier 1,Consumer
+CUST-2220,2023-08-10,North,Tier 1,Small Business
+CUST-2221,2024-05-11,North,Tier 2,Consumer
+CUST-2222,2023-07-27,South,Tier 3,Small Business
+CUST-2223,2023-06-10,East,Tier 2,Consumer
+CUST-2224,2023-11-02,South,Tier 1,Corporate
+CUST-2225,2023-10-25,West,Tier 1,Consumer
+CUST-2226,2024-01-13,South,Tier 1,Consumer
+CUST-2227,2024-04-16,West,Tier 2,Small Business
+CUST-2228,2024-05-06,North,Tier 1,Consumer
+CUST-2229,2023-09-14,North,Tier 2,Corporate
+CUST-2230,2024-05-23,North,Tier 2,Small Business
+CUST-2231,2024-01-17,South,Tier 2,Consumer
+CUST-2232,2023-06-26,South,Tier 1,Consumer
+CUST-2233,2024-05-08,North,Tier 1,Corporate
+CUST-2234,2023-07-21,West,Tier 2,Small Business
+CUST-2235,2024-01-01,West,Tier 2,Corporate
+CUST-2236,2024-03-15,South,Tier 1,Consumer
+CUST-2237,2023-08-31,South,Tier 3,Corporate
+CUST-2238,2023-09-07,South,Tier 2,Consumer
+CUST-2239,2023-11-21,West,Tier 2,Small Business
+CUST-2240,2024-04-18,East,Tier 1,Consumer
+CUST-2241,2023-08-21,West,Tier 1,Consumer
+CUST-2242,2024-01-29,West,Tier 1,Corporate
+CUST-2243,2023-11-13,West,Tier 1,Corporate
+CUST-2244,2023-07-11,South,Tier 2,Consumer
+CUST-2245,2024-02-15,North,Tier 2,Corporate
+CUST-2246,2024-03-30,South,Tier 3,Consumer
+CUST-2247,2023-12-28,East,Tier 3,Consumer
+CUST-2248,2023-08-04,East,Tier 1,Consumer
+CUST-2249,2023-07-27,South,Tier 1,Consumer
+CUST-2250,2023-11-02,North,Tier 2,Consumer
+CUST-2251,2023-12-02,East,Tier 3,Consumer
+CUST-2252,2023-12-19,South,Tier 3,Consumer
+CUST-2253,2023-08-28,West,Tier 1,Small Business
+CUST-2254,2023-11-30,West,Tier 1,Small Business
+CUST-2255,2023-09-16,North,Tier 1,Small Business
+CUST-2256,2024-02-06,East,Tier 3,Consumer
+CUST-2257,2024-03-17,North,Tier 2,Small Business
+CUST-2258,2024-01-25,North,Tier 2,Consumer
+CUST-2259,2023-06-01,West,Tier 2,Small Business
+CUST-2260,2024-05-28,East,Tier 1,Small Business
+CUST-2261,2023-06-09,South,Tier 2,Consumer
+CUST-2262,2024-05-30,East,Tier 1,Consumer
+CUST-2263,2023-06-12,West,Tier 2,Small Business
+CUST-2264,2023-12-06,West,Tier 2,Corporate
+CUST-2265,2023-07-09,East,Tier 2,Small Business
+CUST-2266,2023-07-05,East,Tier 1,Corporate
+CUST-2267,2024-02-05,East,Tier 3,Corporate
+CUST-2268,2024-02-21,West,Tier 2,Consumer
+CUST-2269,2023-07-14,South,Tier 1,Small Business
+CUST-2270,2024-05-22,North,Tier 1,Consumer
+CUST-2271,2023-09-25,South,Tier 2,Consumer
+CUST-2272,2023-09-25,South,Tier 1,Consumer
+CUST-2273,2023-09-17,South,Tier 1,Corporate
+CUST-2274,2023-11-16,South,Tier 1,Small Business
+CUST-2275,2023-08-04,South,Tier 1,Consumer
+CUST-2276,2023-11-03,South,Tier 2,Consumer
+CUST-2277,2023-08-16,North,Tier 2,Consumer
+CUST-2278,2023-06-19,North,Tier 1,Small Business
+CUST-2279,2023-10-13,North,Tier 2,Corporate
+CUST-2280,2024-02-01,South,Tier 1,Consumer
+CUST-2281,2024-03-05,South,Tier 1,Consumer
+CUST-2282,2023-10-07,East,Tier 1,Small Business
+CUST-2283,2023-09-27,North,Tier 2,Consumer
+CUST-2284,2024-03-14,South,Tier 3,Consumer
+CUST-2285,2024-02-04,East,Tier 2,Consumer
+CUST-2286,2024-03-30,East,Tier 1,Consumer
+CUST-2287,2024-04-26,East,Tier 1,Consumer
+CUST-2288,2024-03-26,East,Tier 1,Corporate
+CUST-2289,2024-05-07,West,Tier 3,Consumer
+CUST-2290,2023-10-31,South,Tier 1,Consumer
+CUST-2291,2023-10-23,South,Tier 3,Small Business
+CUST-2292,2023-09-26,West,Tier 2,Corporate
+CUST-2293,2023-08-25,North,Tier 2,Consumer
+CUST-2294,2024-02-29,East,Tier 3,Consumer
+CUST-2295,2024-02-16,West,Tier 1,Small Business
+CUST-2296,2024-03-19,North,Tier 2,Consumer
+CUST-2297,2023-08-01,East,Tier 1,Small Business
+CUST-2298,2023-11-27,East,Tier 3,Consumer
+CUST-2299,2023-08-21,South,Tier 2,Consumer
+CUST-2300,2024-04-21,North,Tier 1,Consumer
+CUST-2301,2023-09-06,South,Tier 3,Small Business
+CUST-2302,2023-07-23,South,Tier 1,Consumer
+CUST-2303,2023-12-26,West,Tier 1,Consumer
+CUST-2304,2024-04-16,East,Tier 2,Consumer
+CUST-2305,2024-04-30,East,Tier 2,Small Business
+CUST-2306,2023-07-06,South,Tier 3,Consumer
+CUST-2307,2023-09-27,South,Tier 2,Small Business
+CUST-2308,2023-07-27,East,Tier 2,Small Business
+CUST-2309,2023-09-21,East,Tier 1,Consumer
+CUST-2310,2023-12-12,West,Tier 1,Corporate
+CUST-2311,2023-09-11,North,Tier 3,Corporate
+CUST-2312,2023-06-25,East,Tier 1,Consumer
+CUST-2313,2023-12-04,North,Tier 2,Consumer
+CUST-2314,2023-06-20,North,Tier 1,Consumer
+CUST-2315,2023-08-22,North,Tier 1,Consumer
+CUST-2316,2023-06-01,East,Tier 2,Consumer
+CUST-2317,2023-07-02,East,Tier 2,Corporate
+CUST-2318,2023-11-07,West,Tier 2,Corporate
+CUST-2319,2024-04-06,South,Tier 3,Consumer
+CUST-2320,2024-03-09,East,Tier 1,Consumer
+CUST-2321,2023-07-07,South,Tier 2,Consumer
+CUST-2322,2023-06-13,North,Tier 1,Consumer
+CUST-2323,2023-10-02,West,Tier 2,Consumer
+CUST-2324,2024-01-25,South,Tier 1,Corporate
+CUST-2325,2024-02-28,South,Tier 2,Corporate
+CUST-2326,2024-03-27,South,Tier 1,Consumer
+CUST-2327,2023-10-03,West,Tier 3,Small Business
+CUST-2328,2023-08-01,West,Tier 3,Small Business
+CUST-2329,2023-06-10,North,Tier 3,Small Business
+CUST-2330,2023-07-24,South,Tier 1,Consumer
+CUST-2331,2023-06-24,West,Tier 3,Consumer
+CUST-2332,2024-04-10,West,Tier 1,Small Business
+CUST-2333,2023-09-06,South,Tier 1,Consumer
+CUST-2334,2024-03-27,West,Tier 1,Small Business
+CUST-2335,2023-12-19,East,Tier 1,Consumer
+CUST-2336,2023-12-14,East,Tier 2,Small Business
+CUST-2337,2023-11-13,West,Tier 1,Small Business
+CUST-2338,2024-03-26,East,Tier 1,Consumer
+CUST-2339,2023-06-16,West,Tier 2,Consumer
+CUST-2340,2023-07-04,West,Tier 3,Small Business
+CUST-2341,2023-11-02,North,Tier 2,Consumer
+CUST-2342,2023-10-22,South,Tier 2,Small Business
+CUST-2343,2023-12-17,North,Tier 1,Small Business
+CUST-2344,2024-02-25,West,Tier 3,Consumer
+CUST-2345,2024-01-01,South,Tier 1,Small Business
+CUST-2346,2023-09-02,South,Tier 1,Consumer
+CUST-2347,2023-09-28,South,Tier 1,Small Business
+CUST-2348,2024-03-01,North,Tier 2,Consumer
+CUST-2349,2023-08-13,West,Tier 1,Consumer
+CUST-2350,2023-12-02,North,Tier 2,Consumer
+CUST-2351,2023-12-14,North,Tier 1,Corporate
+CUST-2352,2024-02-29,South,Tier 1,Corporate
+CUST-2353,2024-02-16,South,Tier 1,Small Business
+CUST-2354,2023-11-17,South,Tier 1,Consumer
+CUST-2355,2023-09-21,West,Tier 1,Consumer
+CUST-2356,2023-10-13,East,Tier 2,Small Business
+CUST-2357,2023-10-29,South,Tier 2,Small Business
+CUST-2358,2023-08-20,North,Tier 1,Consumer
+CUST-2359,2024-01-15,East,Tier 2,Corporate
+CUST-2360,2023-08-16,South,Tier 1,Consumer
+CUST-2361,2024-01-23,East,Tier 1,Consumer
+CUST-2362,2024-03-01,South,Tier 1,Corporate
+CUST-2363,2024-05-17,North,Tier 2,Consumer
+CUST-2364,2023-07-14,West,Tier 1,Consumer
+CUST-2365,2024-03-04,North,Tier 2,Consumer
+CUST-2366,2023-07-02,North,Tier 1,Corporate
+CUST-2367,2023-10-02,North,Tier 2,Consumer
+CUST-2368,2023-08-04,South,Tier 1,Small Business
+CUST-2369,2023-07-30,North,Tier 2,Consumer
+CUST-2370,2023-08-04,West,Tier 2,Consumer
+CUST-2371,2023-06-17,East,Tier 1,Consumer
+CUST-2372,2024-03-27,West,Tier 1,Consumer
+CUST-2373,2023-06-23,West,Tier 2,Consumer
+CUST-2374,2023-10-24,South,Tier 3,Consumer
+CUST-2375,2024-02-11,South,Tier 3,Small Business
+CUST-2376,2024-05-27,South,Tier 1,Small Business
+CUST-2377,2024-04-07,North,Tier 2,Small Business
+CUST-2378,2023-07-21,West,Tier 1,Small Business
+CUST-2379,2024-05-26,East,Tier 1,Consumer
+CUST-2380,2024-01-25,West,Tier 2,Consumer
+CUST-2381,2023-08-05,East,Tier 2,Consumer
+CUST-2382,2023-11-11,East,Tier 2,Small Business
+CUST-2383,2024-05-01,South,Tier 3,Consumer
+CUST-2384,2023-10-22,East,Tier 1,Consumer
+CUST-2385,2023-08-07,North,Tier 2,Consumer
+CUST-2386,2024-04-15,East,Tier 1,Consumer
+CUST-2387,2024-05-13,South,Tier 1,Corporate
+CUST-2388,2024-05-22,South,Tier 1,Small Business
+CUST-2389,2024-05-14,East,Tier 3,Consumer
+CUST-2390,2024-04-14,West,Tier 2,Small Business
+CUST-2391,2023-11-13,East,Tier 1,Small Business
+CUST-2392,2023-08-10,South,Tier 2,Consumer
+CUST-2393,2024-01-12,East,Tier 3,Consumer
+CUST-2394,2023-08-20,West,Tier 3,Small Business
+CUST-2395,2023-11-20,West,Tier 2,Consumer
+CUST-2396,2024-01-26,North,Tier 1,Consumer
+CUST-2397,2024-05-11,North,Tier 2,Consumer
+CUST-2398,2023-09-14,North,Tier 3,Small Business
+CUST-2399,2023-08-31,North,Tier 3,Corporate
+CUST-2400,2024-02-24,South,Tier 3,Small Business

@@ -25,16 +25,16 @@ function MiniDashboardPreview({ id }: { id: string }) {
 
           <div className="grid grid-cols-3 gap-1.5">
             <div className="rounded-md border border-white/[0.06] bg-obsidian-900/90 px-2 py-1.5">
-              <p className="font-bold text-slate-200">Revenue</p>
-              <p className="truncate text-[9px] text-slate-400">Monthly</p>
+              <p className="font-bold text-white tabular-nums">$1.25M</p>
+              <p className="truncate text-[9px] text-slate-400">Revenue</p>
             </div>
             <div className="rounded-md border border-white/[0.06] bg-obsidian-900/90 px-2 py-1.5">
-              <p className="font-bold text-accent-cyan">Orders</p>
-              <p className="truncate text-[9px] text-slate-400">Segments</p>
+              <p className="font-bold text-accent-cyan tabular-nums">5,816</p>
+              <p className="truncate text-[9px] text-slate-400">Orders</p>
             </div>
             <div className="rounded-md border border-white/[0.06] bg-obsidian-900/90 px-2 py-1.5">
-              <p className="font-bold text-slate-200">AOV</p>
-              <p className="truncate text-[9px] text-slate-400">Profit KPI</p>
+              <p className="font-bold text-white tabular-nums">$214.5</p>
+              <p className="truncate text-[9px] text-slate-400">AOV</p>
             </div>
           </div>
 
@@ -98,16 +98,16 @@ function MiniDashboardPreview({ id }: { id: string }) {
 
           <div className="grid grid-cols-3 gap-1.5">
             <div className="rounded-md border border-white/[0.06] bg-obsidian-900/90 px-2 py-1.5">
-              <p className="font-bold text-slate-200">Churn</p>
-              <p className="truncate text-[9px] text-slate-400">By Plan</p>
+              <p className="font-bold text-rose-400 tabular-nums">41.4%</p>
+              <p className="truncate text-[9px] text-slate-400">Churn</p>
             </div>
             <div className="rounded-md border border-white/[0.06] bg-obsidian-900/90 px-2 py-1.5">
-              <p className="font-bold text-accent-green">Retention</p>
-              <p className="truncate text-[9px] text-slate-400">By Tenure</p>
+              <p className="font-bold text-accent-green tabular-nums">58.6%</p>
+              <p className="truncate text-[9px] text-slate-400">Retention</p>
             </div>
             <div className="rounded-md border border-white/[0.06] bg-obsidian-900/90 px-2 py-1.5">
-              <p className="font-bold text-accent-cyan">Risk</p>
-              <p className="truncate text-[9px] text-slate-400">Segments</p>
+              <p className="font-bold text-accent-cyan tabular-nums">16.1 mo</p>
+              <p className="truncate text-[9px] text-slate-400">Avg Tenure</p>
             </div>
           </div>
 

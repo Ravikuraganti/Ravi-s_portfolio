@@ -2,6 +2,8 @@ import React from "react";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import ProjectDashboardCards from "@/components/ProjectDashboardCards";
+import EcommerceCaseStudy from "@/components/EcommerceCaseStudy";
+import ChurnCaseStudy from "@/components/ChurnCaseStudy";
 import BikeSalesCaseStudy from "@/components/BikeSalesCaseStudy";
 import SuperstoreCaseStudy from "@/components/SuperstoreCaseStudy";
 import CapabilitiesSection from "@/components/CapabilitiesSection";
@@ -36,7 +38,7 @@ export default function HomePage() {
               </div>
 
               <a
-                href="#case-study-bike"
+                href="#case-study-ecommerce"
                 className="group inline-flex items-center gap-1.5 text-sm font-medium text-accent-cyan transition-colors hover:text-white"
               >
                 Explore Interactive Analysis
@@ -58,6 +60,8 @@ export default function HomePage() {
                 <span className="h-px flex-1 bg-white/[0.08]" />
               </div>
 
+              <EcommerceCaseStudy />
+              <ChurnCaseStudy />
               <BikeSalesCaseStudy />
               <SuperstoreCaseStudy />
             </div>

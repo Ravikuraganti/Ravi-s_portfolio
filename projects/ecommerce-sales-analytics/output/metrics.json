@@ -1,0 +1,192 @@
+{
+  "kpis": {
+    "total_orders": 5816,
+    "active_customers": 1825,
+    "total_revenue": 1247532.0,
+    "total_profit": 369874.0,
+    "profit_margin_pct": 29.6,
+    "aov": 214.5,
+    "repeat_customer_pct": 70.5,
+    "total_line_items": 10345
+  },
+  "monthly": [
+    {
+      "month": "Jan",
+      "orders": 391,
+      "revenueK": 85.6,
+      "profitK": 24.7,
+      "marginPct": 28.9
+    },
+    {
+      "month": "Feb",
+      "orders": 361,
+      "revenueK": 75.1,
+      "profitK": 22.9,
+      "marginPct": 30.5
+    },
+    {
+      "month": "Mar",
+      "orders": 452,
+      "revenueK": 94.8,
+      "profitK": 29.5,
+      "marginPct": 31.1
+    },
+    {
+      "month": "Apr",
+      "orders": 450,
+      "revenueK": 95.8,
+      "profitK": 29.0,
+      "marginPct": 30.2
+    },
+    {
+      "month": "May",
+      "orders": 449,
+      "revenueK": 95.2,
+      "profitK": 30.2,
+      "marginPct": 31.7
+    },
+    {
+      "month": "Jun",
+      "orders": 473,
+      "revenueK": 103.9,
+      "profitK": 32.6,
+      "marginPct": 31.3
+    },
+    {
+      "month": "Jul",
+      "orders": 476,
+      "revenueK": 106.6,
+      "profitK": 32.7,
+      "marginPct": 30.7
+    },
+    {
+      "month": "Aug",
+      "orders": 481,
+      "revenueK": 106.5,
+      "profitK": 32.5,
+      "marginPct": 30.5
+    },
+    {
+      "month": "Sep",
+      "orders": 555,
+      "revenueK": 123.9,
+      "profitK": 36.4,
+      "marginPct": 29.4
+    },
+    {
+      "month": "Oct",
+      "orders": 608,
+      "revenueK": 129.3,
+      "profitK": 37.1,
+      "marginPct": 28.7
+    },
+    {
+      "month": "Nov",
+      "orders": 577,
+      "revenueK": 113.7,
+      "profitK": 30.5,
+      "marginPct": 26.8
+    },
+    {
+      "month": "Dec",
+      "orders": 543,
+      "revenueK": 117.1,
+      "profitK": 31.8,
+      "marginPct": 27.1
+    }
+  ],
+  "categories": [
+    {
+      "category": "Electronics",
+      "orders": 2679,
+      "revenueK": 486.3,
+      "profitK": 154.6,
+      "marginPct": 31.8,
+      "avgDiscountPct": 6.1
+    },
+    {
+      "category": "Apparel",
+      "orders": 2138,
+      "revenueK": 244.3,
+      "profitK": 110.0,
+      "marginPct": 45.0,
+      "avgDiscountPct": 6.1
+    },
+    {
+      "category": "Home & Kitchen",
+      "orders": 2084,
+      "revenueK": 305.6,
+      "profitK": 101.2,
+      "marginPct": 33.1,
+      "avgDiscountPct": 6.0
+    },
+    {
+      "category": "Office Supplies",
+      "orders": 1522,
+      "revenueK": 211.3,
+      "profitK": 4.1,
+      "marginPct": 1.9,
+      "avgDiscountPct": 19.4
+    }
+  ],
+  "regions": [
+    {
+      "region": "West",
+      "customers": 589,
+      "orders": 1865,
+      "revenueK": 399.1,
+      "profitK": 119.5,
+      "marginPct": 30.0
+    },
+    {
+      "region": "South",
+      "customers": 514,
+      "orders": 1563,
+      "revenueK": 342.9,
+      "profitK": 99.6,
+      "marginPct": 29.0
+    },
+    {
+      "region": "North",
+      "customers": 356,
+      "orders": 1246,
+      "revenueK": 254.9,
+      "profitK": 76.5,
+      "marginPct": 30.0
+    },
+    {
+      "region": "East",
+      "customers": 366,
+      "orders": 1142,
+      "revenueK": 250.6,
+      "profitK": 74.3,
+      "marginPct": 29.6
+    }
+  ],
+  "segments": [
+    {
+      "segment": "Consumer",
+      "customers": 1018,
+      "orders": 3211,
+      "revenueK": 677.8,
+      "profitK": 201.7,
+      "aov": 211.08
+    },
+    {
+      "segment": "Small Business",
+      "customers": 512,
+      "orders": 1713,
+      "revenueK": 381.9,
+      "profitK": 113.4,
+      "aov": 222.91
+    },
+    {
+      "segment": "Corporate",
+      "customers": 295,
+      "orders": 892,
+      "revenueK": 187.9,
+      "profitK": 54.8,
+      "aov": 210.67
+    }
+  ]
+}

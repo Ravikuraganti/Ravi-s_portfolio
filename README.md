@@ -11,7 +11,7 @@ Once GitHub Actions Pages deployment is enabled:
 ## Features
 
 - **Recruiter-focused Hero** with availability status, circular studio portrait, single `SQL · Power BI · Tableau · Excel` identity panel, direct CTAs, and 4-column qualification proof strip.
-- **Project Showcase & Interactive Case Studies** featuring miniature BI dashboard previews and live Recharts analytics breakdowns with region/view toggles and copyable MySQL queries (`Bike Sales Customer & Revenue Analytics` and `Superstore Profitability & Discount Leakage Analysis`).
+- **Project Showcase & 4 Interactive Case Studies** featuring miniature BI dashboard previews and live Recharts breakdowns with copyable SQL queries and direct links to runnable showcase projects (`projects/ecommerce-sales-analytics/` and `projects/customer-churn-retention-analytics/`, including star-schema CSVs, verified SQL, Python/Pandas scripts, statistical tests, Power BI DAX measures, and formatted Excel workbooks).
 - **Skills, Experience, About & Contact** sections with active scroll-spy navigation, responsive mobile menu, one-click email copy, LinkedIn link, and ATS-ready resume PDF (`public/Ravi_Tej_Kuraganti_Resume.pdf`).
 - **Responsive Design** verified across desktop (`1440px`, `1366px`, `1280px`, `1024px`), tablet (`768px`), and mobile (`390px`).
 

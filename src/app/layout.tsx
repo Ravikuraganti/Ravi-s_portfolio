@@ -23,16 +23,19 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Ravi Tej Kuraganti — Data Analyst & Business Intelligence Portfolio",
   description:
-    "Data Analyst with UK commercial operations and financial reporting experience. Skilled in SQL (MySQL), Power BI, Tableau, and Excel.",
+    "Data Analyst at Madul Tech Software Private Limited (Hyderabad) with prior UK operations experience. Skilled in SQL (MySQL), Python, Pandas, Power BI, Tableau, Excel, and Statistics.",
   keywords: [
     "Ravi Tej Kuraganti",
     "Data Analyst",
     "Business Intelligence",
     "SQL",
     "MySQL",
+    "Python",
+    "Pandas",
     "Power BI",
     "Tableau",
     "Excel",
+    "Statistics",
     "Hyderabad Data Analyst",
   ],
   openGraph: {

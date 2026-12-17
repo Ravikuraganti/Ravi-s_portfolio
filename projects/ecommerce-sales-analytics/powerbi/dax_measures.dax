@@ -1,0 +1,59 @@
+-- Power BI DAX Measures for E-Commerce Sales & Customer Analytics Dashboard
+-- Star schema relationships:
+--   orders[order_id]     1 -> * order_items[order_id]
+--   customers[customer_id] 1 -> * orders[customer_id]
+--   products[product_id] 1 -> * order_items[product_id]
+
+Total Revenue =
+CALCULATE(
+    SUM(order_items[revenue]),
+    orders[order_status] = "Completed"
+)
+
+Total Cost =
+CALCULATE(
+    SUM(order_items[cost]),
+    orders[order_status] = "Completed"
+)
+
+Total Profit =
+[Total Revenue] - [Total Cost]
+
+Profit Margin % =
+DIVIDE([Total Profit], [Total Revenue], 0)
+
+Total Orders =
+CALCULATE(
+    DISTINCTCOUNT(orders[order_id]),
+    orders[order_status] = "Completed"
+)
+
+Active Customers =
+CALCULATE(
+    DISTINCTCOUNT(orders[customer_id]),
+    orders[order_status] = "Completed"
+)
+
+Average Order Value (AOV) =
+DIVIDE([Total Revenue], [Total Orders], 0)
+
+Average Discount % =
+CALCULATE(
+    AVERAGE(order_items[discount_pct]),
+    orders[order_status] = "Completed"
+)
+
+Repeat Customer % =
+VAR CustomersWithMultipleOrders =
+    FILTER(
+        VALUES(customers[customer_id]),
+        CALCULATE([Total Orders]) >= 2
+    )
+RETURN
+    DIVIDE(COUNTROWS(CustomersWithMultipleOrders), [Active Customers], 0)
+
+MoM Revenue Growth % =
+VAR PrevMonthRevenue =
+    CALCULATE([Total Revenue], DATEADD('Calendar'[Date], -1, MONTH))
+RETURN
+    DIVIDE([Total Revenue] - PrevMonthRevenue, PrevMonthRevenue, BLANK())

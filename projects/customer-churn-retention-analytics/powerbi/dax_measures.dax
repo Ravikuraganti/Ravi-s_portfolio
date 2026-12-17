@@ -1,0 +1,38 @@
+-- Power BI DAX Measures for Customer Churn & Retention Analytics
+-- Relationships (1:1 on customer_id):
+--   subscriptions[customer_id] <-> usage_engagement[customer_id]
+--   subscriptions[customer_id] <-> billing_payments[customer_id]
+
+Total Customers =
+DISTINCTCOUNT(subscriptions[customer_id])
+
+Churned Customers =
+CALCULATE([Total Customers], subscriptions[churned] = 1)
+
+Retained Customers =
+CALCULATE([Total Customers], subscriptions[churned] = 0)
+
+Churn Rate % =
+DIVIDE([Churned Customers], [Total Customers], 0)
+
+Retention Rate % =
+1 - [Churn Rate %]
+
+Total MRR =
+SUM(subscriptions[monthly_charge])
+
+Churned MRR =
+CALCULATE([Total MRR], subscriptions[churned] = 1)
+
+Avg Tenure (Months) =
+AVERAGE(subscriptions[tenure_months])
+
+Avg Engagement Score =
+AVERAGE(usage_engagement[engagement_score])
+
+High-Risk Segment Count =
+CALCULATE(
+    [Total Customers],
+    subscriptions[contract_type] = "Month-to-Month",
+    usage_engagement[engagement_score] < 45
+)

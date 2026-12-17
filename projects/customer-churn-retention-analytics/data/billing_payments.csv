@@ -1,0 +1,4201 @@
+customer_id,payment_method,failed_payments_12m
+SUB-00001,Auto-Pay / UPI,0
+SUB-00002,Auto-Pay / UPI,0
+SUB-00003,Credit Card,0
+SUB-00004,Auto-Pay / UPI,0
+SUB-00005,Bank Transfer,0
+SUB-00006,Manual Invoice,1
+SUB-00007,Credit Card,1
+SUB-00008,Bank Transfer,2
+SUB-00009,Manual Invoice,1
+SUB-00010,Bank Transfer,0
+SUB-00011,Auto-Pay / UPI,0
+SUB-00012,Auto-Pay / UPI,0
+SUB-00013,Credit Card,1
+SUB-00014,Auto-Pay / UPI,0
+SUB-00015,Credit Card,1
+SUB-00016,Bank Transfer,0
+SUB-00017,Bank Transfer,0
+SUB-00018,Auto-Pay / UPI,0
+SUB-00019,Auto-Pay / UPI,0
+SUB-00020,Bank Transfer,0
+SUB-00021,Credit Card,0
+SUB-00022,Bank Transfer,2
+SUB-00023,Credit Card,0
+SUB-00024,Credit Card,0
+SUB-00025,Bank Transfer,1
+SUB-00026,Credit Card,0
+SUB-00027,Auto-Pay / UPI,0
+SUB-00028,Bank Transfer,0
+SUB-00029,Manual Invoice,0
+SUB-00030,Bank Transfer,0
+SUB-00031,Auto-Pay / UPI,0
+SUB-00032,Auto-Pay / UPI,0
+SUB-00033,Bank Transfer,0
+SUB-00034,Auto-Pay / UPI,0
+SUB-00035,Auto-Pay / UPI,0
+SUB-00036,Manual Invoice,0
+SUB-00037,Auto-Pay / UPI,1
+SUB-00038,Auto-Pay / UPI,1
+SUB-00039,Bank Transfer,0
+SUB-00040,Bank Transfer,0
+SUB-00041,Credit Card,1
+SUB-00042,Credit Card,0
+SUB-00043,Auto-Pay / UPI,0
+SUB-00044,Auto-Pay / UPI,0
+SUB-00045,Auto-Pay / UPI,0
+SUB-00046,Auto-Pay / UPI,0
+SUB-00047,Credit Card,0
+SUB-00048,Credit Card,0
+SUB-00049,Bank Transfer,0
+SUB-00050,Auto-Pay / UPI,0
+SUB-00051,Manual Invoice,4
+SUB-00052,Credit Card,0
+SUB-00053,Manual Invoice,2
+SUB-00054,Manual Invoice,3
+SUB-00055,Auto-Pay / UPI,0
+SUB-00056,Bank Transfer,1
+SUB-00057,Credit Card,0
+SUB-00058,Manual Invoice,0
+SUB-00059,Credit Card,0
+SUB-00060,Bank Transfer,0
+SUB-00061,Credit Card,1
+SUB-00062,Auto-Pay / UPI,0
+SUB-00063,Manual Invoice,1
+SUB-00064,Manual Invoice,0
+SUB-00065,Auto-Pay / UPI,0
+SUB-00066,Auto-Pay / UPI,0
+SUB-00067,Credit Card,0
+SUB-00068,Manual Invoice,0
+SUB-00069,Auto-Pay / UPI,1
+SUB-00070,Auto-Pay / UPI,0
+SUB-00071,Auto-Pay / UPI,1
+SUB-00072,Bank Transfer,0
+SUB-00073,Credit Card,0
+SUB-00074,Credit Card,1
+SUB-00075,Auto-Pay / UPI,1
+SUB-00076,Auto-Pay / UPI,0
+SUB-00077,Auto-Pay / UPI,1
+SUB-00078,Auto-Pay / UPI,0
+SUB-00079,Auto-Pay / UPI,1
+SUB-00080,Credit Card,1
+SUB-00081,Auto-Pay / UPI,0
+SUB-00082,Bank Transfer,0
+SUB-00083,Credit Card,1
+SUB-00084,Credit Card,1
+SUB-00085,Auto-Pay / UPI,0
+SUB-00086,Auto-Pay / UPI,0
+SUB-00087,Auto-Pay / UPI,0
+SUB-00088,Manual Invoice,0
+SUB-00089,Credit Card,0
+SUB-00090,Auto-Pay / UPI,0
+SUB-00091,Credit Card,0
+SUB-00092,Manual Invoice,0
+SUB-00093,Credit Card,0
+SUB-00094,Bank Transfer,0
+SUB-00095,Auto-Pay / UPI,0
+SUB-00096,Bank Transfer,1
+SUB-00097,Auto-Pay / UPI,0
+SUB-00098,Manual Invoice,0
+SUB-00099,Manual Invoice,1
+SUB-00100,Auto-Pay / UPI,0
+SUB-00101,Auto-Pay / UPI,0
+SUB-00102,Credit Card,0
+SUB-00103,Bank Transfer,0
+SUB-00104,Bank Transfer,0
+SUB-00105,Auto-Pay / UPI,0
+SUB-00106,Auto-Pay / UPI,0
+SUB-00107,Auto-Pay / UPI,1
+SUB-00108,Manual Invoice,1
+SUB-00109,Manual Invoice,1
+SUB-00110,Auto-Pay / UPI,0
+SUB-00111,Credit Card,0
+SUB-00112,Auto-Pay / UPI,0
+SUB-00113,Auto-Pay / UPI,1
+SUB-00114,Credit Card,0
+SUB-00115,Auto-Pay / UPI,0
+SUB-00116,Auto-Pay / UPI,0
+SUB-00117,Credit Card,0
+SUB-00118,Auto-Pay / UPI,0
+SUB-00119,Credit Card,0
+SUB-00120,Bank Transfer,0
+SUB-00121,Bank Transfer,0
+SUB-00122,Auto-Pay / UPI,0
+SUB-00123,Bank Transfer,0
+SUB-00124,Manual Invoice,2
+SUB-00125,Auto-Pay / UPI,0
+SUB-00126,Auto-Pay / UPI,0
+SUB-00127,Bank Transfer,0
+SUB-00128,Auto-Pay / UPI,0
+SUB-00129,Bank Transfer,0
+SUB-00130,Credit Card,2
+SUB-00131,Auto-Pay / UPI,0
+SUB-00132,Credit Card,0
+SUB-00133,Credit Card,0
+SUB-00134,Auto-Pay / UPI,0
+SUB-00135,Auto-Pay / UPI,0
+SUB-00136,Bank Transfer,1
+SUB-00137,Bank Transfer,0
+SUB-00138,Credit Card,2
+SUB-00139,Credit Card,1
+SUB-00140,Auto-Pay / UPI,0
+SUB-00141,Manual Invoice,2
+SUB-00142,Credit Card,0
+SUB-00143,Manual Invoice,0
+SUB-00144,Bank Transfer,0
+SUB-00145,Credit Card,1
+SUB-00146,Auto-Pay / UPI,0
+SUB-00147,Credit Card,1
+SUB-00148,Credit Card,2
+SUB-00149,Bank Transfer,0
+SUB-00150,Auto-Pay / UPI,1
+SUB-00151,Bank Transfer,0
+SUB-00152,Credit Card,0
+SUB-00153,Auto-Pay / UPI,0
+SUB-00154,Credit Card,0
+SUB-00155,Bank Transfer,0
+SUB-00156,Auto-Pay / UPI,0
+SUB-00157,Auto-Pay / UPI,0
+SUB-00158,Credit Card,0
+SUB-00159,Auto-Pay / UPI,1
+SUB-00160,Bank Transfer,0
+SUB-00161,Auto-Pay / UPI,0
+SUB-00162,Manual Invoice,2
+SUB-00163,Bank Transfer,0
+SUB-00164,Bank Transfer,0
+SUB-00165,Auto-Pay / UPI,0
+SUB-00166,Manual Invoice,0
+SUB-00167,Manual Invoice,0
+SUB-00168,Credit Card,0
+SUB-00169,Credit Card,0
+SUB-00170,Bank Transfer,0
+SUB-00171,Auto-Pay / UPI,0
+SUB-00172,Credit Card,0
+SUB-00173,Auto-Pay / UPI,1
+SUB-00174,Credit Card,0
+SUB-00175,Manual Invoice,2
+SUB-00176,Credit Card,0
+SUB-00177,Bank Transfer,1
+SUB-00178,Auto-Pay / UPI,0
+SUB-00179,Auto-Pay / UPI,1
+SUB-00180,Bank Transfer,1
+SUB-00181,Credit Card,0
+SUB-00182,Credit Card,1
+SUB-00183,Manual Invoice,0
+SUB-00184,Credit Card,0
+SUB-00185,Auto-Pay / UPI,0
+SUB-00186,Credit Card,0
+SUB-00187,Credit Card,0
+SUB-00188,Bank Transfer,0
+SUB-00189,Credit Card,0
+SUB-00190,Credit Card,0
+SUB-00191,Credit Card,0
+SUB-00192,Manual Invoice,0
+SUB-00193,Credit Card,0
+SUB-00194,Manual Invoice,3
+SUB-00195,Manual Invoice,2
+SUB-00196,Credit Card,0
+SUB-00197,Auto-Pay / UPI,0
+SUB-00198,Bank Transfer,0
+SUB-00199,Credit Card,0
+SUB-00200,Credit Card,0
+SUB-00201,Credit Card,0
+SUB-00202,Manual Invoice,1
+SUB-00203,Bank Transfer,0
+SUB-00204,Credit Card,1
+SUB-00205,Auto-Pay / UPI,0
+SUB-00206,Manual Invoice,1
+SUB-00207,Auto-Pay / UPI,1
+SUB-00208,Manual Invoice,2
+SUB-00209,Credit Card,1
+SUB-00210,Credit Card,1
+SUB-00211,Auto-Pay / UPI,0
+SUB-00212,Auto-Pay / UPI,0
+SUB-00213,Bank Transfer,1
+SUB-00214,Auto-Pay / UPI,0
+SUB-00215,Auto-Pay / UPI,0
+SUB-00216,Bank Transfer,0
+SUB-00217,Auto-Pay / UPI,0
+SUB-00218,Auto-Pay / UPI,0
+SUB-00219,Manual Invoice,0
+SUB-00220,Auto-Pay / UPI,0
+SUB-00221,Auto-Pay / UPI,0
+SUB-00222,Credit Card,0
+SUB-00223,Credit Card,0
+SUB-00224,Auto-Pay / UPI,0
+SUB-00225,Credit Card,0
+SUB-00226,Auto-Pay / UPI,0
+SUB-00227,Credit Card,0
+SUB-00228,Bank Transfer,1
+SUB-00229,Bank Transfer,0
+SUB-00230,Credit Card,0
+SUB-00231,Bank Transfer,0
+SUB-00232,Manual Invoice,1
+SUB-00233,Credit Card,0
+SUB-00234,Auto-Pay / UPI,0
+SUB-00235,Auto-Pay / UPI,0
+SUB-00236,Credit Card,0
+SUB-00237,Credit Card,0
+SUB-00238,Auto-Pay / UPI,0
+SUB-00239,Bank Transfer,0
+SUB-00240,Auto-Pay / UPI,0
+SUB-00241,Credit Card,0
+SUB-00242,Manual Invoice,2
+SUB-00243,Credit Card,0
+SUB-00244,Auto-Pay / UPI,0
+SUB-00245,Auto-Pay / UPI,0
+SUB-00246,Manual Invoice,1
+SUB-00247,Bank Transfer,1
+SUB-00248,Auto-Pay / UPI,0
+SUB-00249,Auto-Pay / UPI,0
+SUB-00250,Credit Card,0
+SUB-00251,Auto-Pay / UPI,1
+SUB-00252,Auto-Pay / UPI,0
+SUB-00253,Auto-Pay / UPI,0
+SUB-00254,Auto-Pay / UPI,0
+SUB-00255,Credit Card,0
+SUB-00256,Credit Card,0
+SUB-00257,Auto-Pay / UPI,0
+SUB-00258,Manual Invoice,2
+SUB-00259,Auto-Pay / UPI,1
+SUB-00260,Manual Invoice,1
+SUB-00261,Auto-Pay / UPI,0
+SUB-00262,Credit Card,1
+SUB-00263,Credit Card,0
+SUB-00264,Auto-Pay / UPI,0
+SUB-00265,Bank Transfer,0
+SUB-00266,Bank Transfer,0
+SUB-00267,Credit Card,0
+SUB-00268,Bank Transfer,0
+SUB-00269,Credit Card,1
+SUB-00270,Credit Card,1
+SUB-00271,Credit Card,0
+SUB-00272,Auto-Pay / UPI,0
+SUB-00273,Auto-Pay / UPI,1
+SUB-00274,Credit Card,1
+SUB-00275,Auto-Pay / UPI,1
+SUB-00276,Bank Transfer,0
+SUB-00277,Manual Invoice,2
+SUB-00278,Auto-Pay / UPI,0
+SUB-00279,Credit Card,0
+SUB-00280,Bank Transfer,0
+SUB-00281,Auto-Pay / UPI,0
+SUB-00282,Bank Transfer,2
+SUB-00283,Auto-Pay / UPI,0
+SUB-00284,Credit Card,0
+SUB-00285,Credit Card,2
+SUB-00286,Auto-Pay / UPI,0
+SUB-00287,Auto-Pay / UPI,0
+SUB-00288,Auto-Pay / UPI,1
+SUB-00289,Manual Invoice,3
+SUB-00290,Credit Card,0
+SUB-00291,Auto-Pay / UPI,0
+SUB-00292,Bank Transfer,0
+SUB-00293,Bank Transfer,0
+SUB-00294,Credit Card,1
+SUB-00295,Manual Invoice,1
+SUB-00296,Auto-Pay / UPI,0
+SUB-00297,Auto-Pay / UPI,0
+SUB-00298,Manual Invoice,0
+SUB-00299,Credit Card,0
+SUB-00300,Auto-Pay / UPI,0
+SUB-00301,Credit Card,1
+SUB-00302,Bank Transfer,0
+SUB-00303,Credit Card,0
+SUB-00304,Auto-Pay / UPI,1
+SUB-00305,Bank Transfer,1
+SUB-00306,Auto-Pay / UPI,0
+SUB-00307,Bank Transfer,0
+SUB-00308,Auto-Pay / UPI,0
+SUB-00309,Credit Card,0
+SUB-00310,Auto-Pay / UPI,1
+SUB-00311,Credit Card,1
+SUB-00312,Auto-Pay / UPI,0
+SUB-00313,Bank Transfer,1
+SUB-00314,Credit Card,0
+SUB-00315,Manual Invoice,2
+SUB-00316,Credit Card,0
+SUB-00317,Bank Transfer,0
+SUB-00318,Auto-Pay / UPI,2
+SUB-00319,Auto-Pay / UPI,0
+SUB-00320,Credit Card,0
+SUB-00321,Credit Card,1
+SUB-00322,Credit Card,0
+SUB-00323,Auto-Pay / UPI,0
+SUB-00324,Credit Card,0
+SUB-00325,Auto-Pay / UPI,0
+SUB-00326,Auto-Pay / UPI,1
+SUB-00327,Credit Card,0
+SUB-00328,Credit Card,0
+SUB-00329,Manual Invoice,0
+SUB-00330,Auto-Pay / UPI,0
+SUB-00331,Auto-Pay / UPI,0
+SUB-00332,Auto-Pay / UPI,0
+SUB-00333,Auto-Pay / UPI,0
+SUB-00334,Credit Card,0
+SUB-00335,Credit Card,0
+SUB-00336,Auto-Pay / UPI,1
+SUB-00337,Auto-Pay / UPI,1
+SUB-00338,Bank Transfer,1
+SUB-00339,Auto-Pay / UPI,0
+SUB-00340,Credit Card,1
+SUB-00341,Manual Invoice,1
+SUB-00342,Bank Transfer,0
+SUB-00343,Credit Card,0
+SUB-00344,Credit Card,0
+SUB-00345,Auto-Pay / UPI,0
+SUB-00346,Credit Card,0
+SUB-00347,Credit Card,1
+SUB-00348,Bank Transfer,0
+SUB-00349,Credit Card,1
+SUB-00350,Manual Invoice,0
+SUB-00351,Manual Invoice,0
+SUB-00352,Manual Invoice,1
+SUB-00353,Auto-Pay / UPI,0
+SUB-00354,Auto-Pay / UPI,0
+SUB-00355,Bank Transfer,1
+SUB-00356,Auto-Pay / UPI,1
+SUB-00357,Auto-Pay / UPI,1
+SUB-00358,Auto-Pay / UPI,0
+SUB-00359,Auto-Pay / UPI,0
+SUB-00360,Credit Card,0
+SUB-00361,Auto-Pay / UPI,0
+SUB-00362,Auto-Pay / UPI,0
+SUB-00363,Bank Transfer,1
+SUB-00364,Auto-Pay / UPI,1
+SUB-00365,Auto-Pay / UPI,1
+SUB-00366,Credit Card,1
+SUB-00367,Manual Invoice,0
+SUB-00368,Credit Card,0
+SUB-00369,Credit Card,0
+SUB-00370,Credit Card,1
+SUB-00371,Auto-Pay / UPI,1
+SUB-00372,Credit Card,0
+SUB-00373,Credit Card,0
+SUB-00374,Auto-Pay / UPI,1
+SUB-00375,Manual Invoice,1
+SUB-00376,Manual Invoice,2
+SUB-00377,Auto-Pay / UPI,2
+SUB-00378,Bank Transfer,0
+SUB-00379,Credit Card,0
+SUB-00380,Auto-Pay / UPI,0
+SUB-00381,Credit Card,0
+SUB-00382,Auto-Pay / UPI,1
+SUB-00383,Auto-Pay / UPI,1
+SUB-00384,Bank Transfer,0
+SUB-00385,Bank Transfer,0
+SUB-00386,Auto-Pay / UPI,0
+SUB-00387,Auto-Pay / UPI,0
+SUB-00388,Auto-Pay / UPI,0
+SUB-00389,Auto-Pay / UPI,0
+SUB-00390,Credit Card,1
+SUB-00391,Auto-Pay / UPI,0
+SUB-00392,Auto-Pay / UPI,0
+SUB-00393,Bank Transfer,0
+SUB-00394,Manual Invoice,0
+SUB-00395,Bank Transfer,1
+SUB-00396,Credit Card,1
+SUB-00397,Bank Transfer,0
+SUB-00398,Credit Card,0
+SUB-00399,Bank Transfer,0
+SUB-00400,Credit Card,0
+SUB-00401,Auto-Pay / UPI,0
+SUB-00402,Manual Invoice,1
+SUB-00403,Credit Card,1
+SUB-00404,Manual Invoice,2
+SUB-00405,Auto-Pay / UPI,1
+SUB-00406,Bank Transfer,2
+SUB-00407,Auto-Pay / UPI,0
+SUB-00408,Bank Transfer,1
+SUB-00409,Manual Invoice,1
+SUB-00410,Bank Transfer,0
+SUB-00411,Auto-Pay / UPI,0
+SUB-00412,Bank Transfer,0
+SUB-00413,Credit Card,0
+SUB-00414,Credit Card,1
+SUB-00415,Credit Card,1
+SUB-00416,Manual Invoice,2
+SUB-00417,Auto-Pay / UPI,1
+SUB-00418,Credit Card,0
+SUB-00419,Bank Transfer,0
+SUB-00420,Bank Transfer,0
+SUB-00421,Auto-Pay / UPI,0
+SUB-00422,Auto-Pay / UPI,0
+SUB-00423,Bank Transfer,1
+SUB-00424,Auto-Pay / UPI,0
+SUB-00425,Bank Transfer,1
+SUB-00426,Bank Transfer,0
+SUB-00427,Credit Card,0
+SUB-00428,Auto-Pay / UPI,0
+SUB-00429,Bank Transfer,0
+SUB-00430,Bank Transfer,0
+SUB-00431,Manual Invoice,1
+SUB-00432,Credit Card,0
+SUB-00433,Auto-Pay / UPI,0
+SUB-00434,Auto-Pay / UPI,0
+SUB-00435,Auto-Pay / UPI,0
+SUB-00436,Credit Card,0
+SUB-00437,Credit Card,0
+SUB-00438,Credit Card,0
+SUB-00439,Credit Card,0
+SUB-00440,Auto-Pay / UPI,0
+SUB-00441,Bank Transfer,0
+SUB-00442,Credit Card,0
+SUB-00443,Bank Transfer,0
+SUB-00444,Bank Transfer,1
+SUB-00445,Auto-Pay / UPI,0
+SUB-00446,Bank Transfer,2
+SUB-00447,Auto-Pay / UPI,0
+SUB-00448,Credit Card,1
+SUB-00449,Auto-Pay / UPI,0
+SUB-00450,Bank Transfer,0
+SUB-00451,Auto-Pay / UPI,1
+SUB-00452,Bank Transfer,0
+SUB-00453,Auto-Pay / UPI,0
+SUB-00454,Bank Transfer,0
+SUB-00455,Manual Invoice,1
+SUB-00456,Bank Transfer,1
+SUB-00457,Credit Card,0
+SUB-00458,Auto-Pay / UPI,1
+SUB-00459,Credit Card,1
+SUB-00460,Credit Card,1
+SUB-00461,Manual Invoice,2
+SUB-00462,Auto-Pay / UPI,0
+SUB-00463,Auto-Pay / UPI,0
+SUB-00464,Auto-Pay / UPI,0
+SUB-00465,Auto-Pay / UPI,0
+SUB-00466,Auto-Pay / UPI,0
+SUB-00467,Auto-Pay / UPI,0
+SUB-00468,Auto-Pay / UPI,0
+SUB-00469,Credit Card,0
+SUB-00470,Auto-Pay / UPI,0
+SUB-00471,Credit Card,0
+SUB-00472,Credit Card,1
+SUB-00473,Auto-Pay / UPI,0
+SUB-00474,Bank Transfer,0
+SUB-00475,Credit Card,0
+SUB-00476,Credit Card,0
+SUB-00477,Bank Transfer,0
+SUB-00478,Auto-Pay / UPI,0
+SUB-00479,Auto-Pay / UPI,0
+SUB-00480,Bank Transfer,0
+SUB-00481,Manual Invoice,1
+SUB-00482,Auto-Pay / UPI,0
+SUB-00483,Bank Transfer,0
+SUB-00484,Auto-Pay / UPI,0
+SUB-00485,Bank Transfer,0
+SUB-00486,Manual Invoice,1
+SUB-00487,Auto-Pay / UPI,0
+SUB-00488,Bank Transfer,1
+SUB-00489,Auto-Pay / UPI,0
+SUB-00490,Credit Card,0
+SUB-00491,Bank Transfer,0
+SUB-00492,Bank Transfer,0
+SUB-00493,Credit Card,1
+SUB-00494,Credit Card,0
+SUB-00495,Auto-Pay / UPI,0
+SUB-00496,Bank Transfer,0
+SUB-00497,Manual Invoice,1
+SUB-00498,Credit Card,0
+SUB-00499,Auto-Pay / UPI,0
+SUB-00500,Auto-Pay / UPI,0
+SUB-00501,Bank Transfer,1
+SUB-00502,Credit Card,0
+SUB-00503,Auto-Pay / UPI,1
+SUB-00504,Auto-Pay / UPI,1
+SUB-00505,Bank Transfer,0
+SUB-00506,Credit Card,0
+SUB-00507,Credit Card,0
+SUB-00508,Bank Transfer,0
+SUB-00509,Bank Transfer,0
+SUB-00510,Auto-Pay / UPI,0
+SUB-00511,Auto-Pay / UPI,1
+SUB-00512,Credit Card,0
+SUB-00513,Auto-Pay / UPI,0
+SUB-00514,Auto-Pay / UPI,0
+SUB-00515,Credit Card,0
+SUB-00516,Auto-Pay / UPI,0
+SUB-00517,Auto-Pay / UPI,1
+SUB-00518,Credit Card,0
+SUB-00519,Auto-Pay / UPI,0
+SUB-00520,Bank Transfer,0
+SUB-00521,Auto-Pay / UPI,1
+SUB-00522,Auto-Pay / UPI,1
+SUB-00523,Manual Invoice,0
+SUB-00524,Bank Transfer,0
+SUB-00525,Manual Invoice,0
+SUB-00526,Auto-Pay / UPI,0
+SUB-00527,Auto-Pay / UPI,0
+SUB-00528,Auto-Pay / UPI,1
+SUB-00529,Auto-Pay / UPI,0
+SUB-00530,Credit Card,0
+SUB-00531,Auto-Pay / UPI,1
+SUB-00532,Auto-Pay / UPI,0
+SUB-00533,Bank Transfer,0
+SUB-00534,Credit Card,0
+SUB-00535,Credit Card,0
+SUB-00536,Bank Transfer,0
+SUB-00537,Auto-Pay / UPI,0
+SUB-00538,Auto-Pay / UPI,0
+SUB-00539,Credit Card,0
+SUB-00540,Manual Invoice,2
+SUB-00541,Credit Card,1
+SUB-00542,Manual Invoice,3
+SUB-00543,Auto-Pay / UPI,0
+SUB-00544,Auto-Pay / UPI,0
+SUB-00545,Auto-Pay / UPI,0
+SUB-00546,Auto-Pay / UPI,0
+SUB-00547,Manual Invoice,1
+SUB-00548,Auto-Pay / UPI,0
+SUB-00549,Manual Invoice,1
+SUB-00550,Manual Invoice,2
+SUB-00551,Manual Invoice,2
+SUB-00552,Manual Invoice,0
+SUB-00553,Auto-Pay / UPI,0
+SUB-00554,Manual Invoice,1
+SUB-00555,Credit Card,1
+SUB-00556,Bank Transfer,0
+SUB-00557,Bank Transfer,1
+SUB-00558,Auto-Pay / UPI,1
+SUB-00559,Auto-Pay / UPI,0
+SUB-00560,Auto-Pay / UPI,0
+SUB-00561,Auto-Pay / UPI,0
+SUB-00562,Bank Transfer,1
+SUB-00563,Auto-Pay / UPI,0
+SUB-00564,Manual Invoice,0
+SUB-00565,Credit Card,0
+SUB-00566,Manual Invoice,3
+SUB-00567,Auto-Pay / UPI,0
+SUB-00568,Auto-Pay / UPI,0
+SUB-00569,Auto-Pay / UPI,1
+SUB-00570,Credit Card,0
+SUB-00571,Auto-Pay / UPI,0
+SUB-00572,Auto-Pay / UPI,0
+SUB-00573,Auto-Pay / UPI,0
+SUB-00574,Auto-Pay / UPI,0
+SUB-00575,Credit Card,1
+SUB-00576,Auto-Pay / UPI,0
+SUB-00577,Credit Card,0
+SUB-00578,Credit Card,0
+SUB-00579,Bank Transfer,0
+SUB-00580,Auto-Pay / UPI,0
+SUB-00581,Credit Card,0
+SUB-00582,Auto-Pay / UPI,0
+SUB-00583,Credit Card,1
+SUB-00584,Manual Invoice,1
+SUB-00585,Auto-Pay / UPI,0
+SUB-00586,Bank Transfer,0
+SUB-00587,Auto-Pay / UPI,0
+SUB-00588,Bank Transfer,0
+SUB-00589,Credit Card,0
+SUB-00590,Auto-Pay / UPI,0
+SUB-00591,Manual Invoice,2
+SUB-00592,Credit Card,0
+SUB-00593,Manual Invoice,0
+SUB-00594,Auto-Pay / UPI,0
+SUB-00595,Auto-Pay / UPI,0
+SUB-00596,Auto-Pay / UPI,2
+SUB-00597,Bank Transfer,0
+SUB-00598,Manual Invoice,2
+SUB-00599,Auto-Pay / UPI,0
+SUB-00600,Bank Transfer,0
+SUB-00601,Credit Card,0
+SUB-00602,Auto-Pay / UPI,0
+SUB-00603,Manual Invoice,2
+SUB-00604,Credit Card,1
+SUB-00605,Bank Transfer,0
+SUB-00606,Auto-Pay / UPI,0
+SUB-00607,Manual Invoice,1
+SUB-00608,Credit Card,0
+SUB-00609,Bank Transfer,0
+SUB-00610,Bank Transfer,1
+SUB-00611,Credit Card,0
+SUB-00612,Auto-Pay / UPI,1
+SUB-00613,Auto-Pay / UPI,0
+SUB-00614,Credit Card,0
+SUB-00615,Credit Card,0
+SUB-00616,Credit Card,0
+SUB-00617,Auto-Pay / UPI,1
+SUB-00618,Manual Invoice,3
+SUB-00619,Credit Card,0
+SUB-00620,Credit Card,0
+SUB-00621,Credit Card,0
+SUB-00622,Credit Card,0
+SUB-00623,Credit Card,1
+SUB-00624,Credit Card,1
+SUB-00625,Bank Transfer,0
+SUB-00626,Auto-Pay / UPI,0
+SUB-00627,Auto-Pay / UPI,0
+SUB-00628,Manual Invoice,1
+SUB-00629,Credit Card,0
+SUB-00630,Bank Transfer,1
+SUB-00631,Bank Transfer,0
+SUB-00632,Bank Transfer,1
+SUB-00633,Auto-Pay / UPI,0
+SUB-00634,Auto-Pay / UPI,0
+SUB-00635,Manual Invoice,1
+SUB-00636,Credit Card,0
+SUB-00637,Auto-Pay / UPI,0
+SUB-00638,Manual Invoice,2
+SUB-00639,Credit Card,0
+SUB-00640,Manual Invoice,2
+SUB-00641,Manual Invoice,0
+SUB-00642,Auto-Pay / UPI,0
+SUB-00643,Bank Transfer,0
+SUB-00644,Manual Invoice,3
+SUB-00645,Auto-Pay / UPI,0
+SUB-00646,Auto-Pay / UPI,0
+SUB-00647,Credit Card,0
+SUB-00648,Credit Card,0
+SUB-00649,Auto-Pay / UPI,2
+SUB-00650,Auto-Pay / UPI,0
+SUB-00651,Auto-Pay / UPI,0
+SUB-00652,Credit Card,0
+SUB-00653,Bank Transfer,1
+SUB-00654,Manual Invoice,1
+SUB-00655,Manual Invoice,1
+SUB-00656,Bank Transfer,0
+SUB-00657,Bank Transfer,0
+SUB-00658,Auto-Pay / UPI,1
+SUB-00659,Bank Transfer,1
+SUB-00660,Credit Card,2
+SUB-00661,Credit Card,0
+SUB-00662,Manual Invoice,1
+SUB-00663,Credit Card,1
+SUB-00664,Manual Invoice,1
+SUB-00665,Manual Invoice,1
+SUB-00666,Auto-Pay / UPI,0
+SUB-00667,Bank Transfer,0
+SUB-00668,Credit Card,1
+SUB-00669,Credit Card,0
+SUB-00670,Auto-Pay / UPI,0
+SUB-00671,Auto-Pay / UPI,0
+SUB-00672,Auto-Pay / UPI,0
+SUB-00673,Credit Card,0
+SUB-00674,Credit Card,0
+SUB-00675,Auto-Pay / UPI,0
+SUB-00676,Manual Invoice,0
+SUB-00677,Auto-Pay / UPI,0
+SUB-00678,Bank Transfer,0
+SUB-00679,Bank Transfer,0
+SUB-00680,Auto-Pay / UPI,0
+SUB-00681,Credit Card,0
+SUB-00682,Auto-Pay / UPI,0
+SUB-00683,Credit Card,2
+SUB-00684,Bank Transfer,0
+SUB-00685,Credit Card,0
+SUB-00686,Auto-Pay / UPI,0
+SUB-00687,Bank Transfer,0
+SUB-00688,Auto-Pay / UPI,0
+SUB-00689,Credit Card,0
+SUB-00690,Bank Transfer,1
+SUB-00691,Auto-Pay / UPI,2
+SUB-00692,Manual Invoice,1
+SUB-00693,Auto-Pay / UPI,0
+SUB-00694,Auto-Pay / UPI,1
+SUB-00695,Auto-Pay / UPI,0
+SUB-00696,Credit Card,0
+SUB-00697,Auto-Pay / UPI,0
+SUB-00698,Bank Transfer,0
+SUB-00699,Auto-Pay / UPI,0
+SUB-00700,Bank Transfer,0
+SUB-00701,Auto-Pay / UPI,1
+SUB-00702,Credit Card,0
+SUB-00703,Credit Card,0
+SUB-00704,Auto-Pay / UPI,1
+SUB-00705,Credit Card,0
+SUB-00706,Credit Card,0
+SUB-00707,Manual Invoice,0
+SUB-00708,Credit Card,1
+SUB-00709,Credit Card,0
+SUB-00710,Credit Card,0
+SUB-00711,Credit Card,0
+SUB-00712,Auto-Pay / UPI,0
+SUB-00713,Credit Card,2
+SUB-00714,Credit Card,0
+SUB-00715,Bank Transfer,0
+SUB-00716,Manual Invoice,2
+SUB-00717,Credit Card,1
+SUB-00718,Manual Invoice,1
+SUB-00719,Manual Invoice,0
+SUB-00720,Manual Invoice,2
+SUB-00721,Auto-Pay / UPI,0
+SUB-00722,Manual Invoice,2
+SUB-00723,Manual Invoice,2
+SUB-00724,Auto-Pay / UPI,0
+SUB-00725,Credit Card,0
+SUB-00726,Bank Transfer,2
+SUB-00727,Bank Transfer,0
+SUB-00728,Credit Card,0
+SUB-00729,Auto-Pay / UPI,0
+SUB-00730,Manual Invoice,2
+SUB-00731,Auto-Pay / UPI,1
+SUB-00732,Credit Card,0
+SUB-00733,Auto-Pay / UPI,0
+SUB-00734,Auto-Pay / UPI,0
+SUB-00735,Manual Invoice,3
+SUB-00736,Manual Invoice,1
+SUB-00737,Auto-Pay / UPI,0
+SUB-00738,Credit Card,0
+SUB-00739,Auto-Pay / UPI,0
+SUB-00740,Credit Card,0
+SUB-00741,Manual Invoice,3
+SUB-00742,Credit Card,0
+SUB-00743,Auto-Pay / UPI,1
+SUB-00744,Auto-Pay / UPI,0
+SUB-00745,Manual Invoice,0
+SUB-00746,Auto-Pay / UPI,0
+SUB-00747,Bank Transfer,0
+SUB-00748,Manual Invoice,2
+SUB-00749,Credit Card,0
+SUB-00750,Credit Card,0
+SUB-00751,Credit Card,1
+SUB-00752,Credit Card,0
+SUB-00753,Credit Card,1
+SUB-00754,Manual Invoice,0
+SUB-00755,Credit Card,0
+SUB-00756,Manual Invoice,2
+SUB-00757,Credit Card,0
+SUB-00758,Bank Transfer,0
+SUB-00759,Bank Transfer,0
+SUB-00760,Auto-Pay / UPI,0
+SUB-00761,Bank Transfer,0
+SUB-00762,Credit Card,1
+SUB-00763,Auto-Pay / UPI,0
+SUB-00764,Manual Invoice,2
+SUB-00765,Auto-Pay / UPI,0
+SUB-00766,Bank Transfer,1
+SUB-00767,Auto-Pay / UPI,0
+SUB-00768,Auto-Pay / UPI,1
+SUB-00769,Auto-Pay / UPI,0
+SUB-00770,Manual Invoice,1
+SUB-00771,Bank Transfer,0
+SUB-00772,Auto-Pay / UPI,0
+SUB-00773,Credit Card,0
+SUB-00774,Bank Transfer,1
+SUB-00775,Auto-Pay / UPI,0
+SUB-00776,Bank Transfer,1
+SUB-00777,Auto-Pay / UPI,1
+SUB-00778,Auto-Pay / UPI,0
+SUB-00779,Bank Transfer,0
+SUB-00780,Credit Card,0
+SUB-00781,Auto-Pay / UPI,0
+SUB-00782,Auto-Pay / UPI,0
+SUB-00783,Bank Transfer,0
+SUB-00784,Auto-Pay / UPI,1
+SUB-00785,Credit Card,0
+SUB-00786,Bank Transfer,0
+SUB-00787,Bank Transfer,0
+SUB-00788,Manual Invoice,1
+SUB-00789,Credit Card,0
+SUB-00790,Bank Transfer,0
+SUB-00791,Credit Card,0
+SUB-00792,Auto-Pay / UPI,1
+SUB-00793,Manual Invoice,2
+SUB-00794,Bank Transfer,0
+SUB-00795,Credit Card,0
+SUB-00796,Bank Transfer,0
+SUB-00797,Credit Card,0
+SUB-00798,Manual Invoice,1
+SUB-00799,Auto-Pay / UPI,0
+SUB-00800,Credit Card,1
+SUB-00801,Credit Card,0
+SUB-00802,Auto-Pay / UPI,0
+SUB-00803,Manual Invoice,0
+SUB-00804,Credit Card,1
+SUB-00805,Manual Invoice,0
+SUB-00806,Auto-Pay / UPI,0
+SUB-00807,Auto-Pay / UPI,1
+SUB-00808,Manual Invoice,1
+SUB-00809,Bank Transfer,0
+SUB-00810,Auto-Pay / UPI,0
+SUB-00811,Credit Card,0
+SUB-00812,Auto-Pay / UPI,0
+SUB-00813,Bank Transfer,0
+SUB-00814,Auto-Pay / UPI,0
+SUB-00815,Manual Invoice,2
+SUB-00816,Credit Card,0
+SUB-00817,Bank Transfer,0
+SUB-00818,Credit Card,0
+SUB-00819,Auto-Pay / UPI,0
+SUB-00820,Credit Card,0
+SUB-00821,Bank Transfer,0
+SUB-00822,Auto-Pay / UPI,2
+SUB-00823,Credit Card,1
+SUB-00824,Auto-Pay / UPI,0
+SUB-00825,Credit Card,0
+SUB-00826,Bank Transfer,0
+SUB-00827,Credit Card,0
+SUB-00828,Credit Card,0
+SUB-00829,Auto-Pay / UPI,0
+SUB-00830,Auto-Pay / UPI,0
+SUB-00831,Credit Card,0
+SUB-00832,Auto-Pay / UPI,0
+SUB-00833,Auto-Pay / UPI,0
+SUB-00834,Auto-Pay / UPI,0
+SUB-00835,Auto-Pay / UPI,1
+SUB-00836,Credit Card,1
+SUB-00837,Auto-Pay / UPI,0
+SUB-00838,Manual Invoice,0
+SUB-00839,Credit Card,0
+SUB-00840,Bank Transfer,0
+SUB-00841,Auto-Pay / UPI,0
+SUB-00842,Manual Invoice,0
+SUB-00843,Credit Card,0
+SUB-00844,Auto-Pay / UPI,0
+SUB-00845,Auto-Pay / UPI,1
+SUB-00846,Manual Invoice,2
+SUB-00847,Credit Card,0
+SUB-00848,Auto-Pay / UPI,0
+SUB-00849,Auto-Pay / UPI,0
+SUB-00850,Credit Card,1
+SUB-00851,Auto-Pay / UPI,0
+SUB-00852,Credit Card,0
+SUB-00853,Auto-Pay / UPI,0
+SUB-00854,Auto-Pay / UPI,0
+SUB-00855,Auto-Pay / UPI,0
+SUB-00856,Bank Transfer,0
+SUB-00857,Credit Card,0
+SUB-00858,Bank Transfer,2
+SUB-00859,Bank Transfer,1
+SUB-00860,Credit Card,0
+SUB-00861,Manual Invoice,2
+SUB-00862,Auto-Pay / UPI,0
+SUB-00863,Manual Invoice,1
+SUB-00864,Manual Invoice,0
+SUB-00865,Manual Invoice,0
+SUB-00866,Bank Transfer,1
+SUB-00867,Manual Invoice,2
+SUB-00868,Bank Transfer,0
+SUB-00869,Credit Card,0
+SUB-00870,Credit Card,1
+SUB-00871,Manual Invoice,4
+SUB-00872,Credit Card,1
+SUB-00873,Credit Card,0
+SUB-00874,Auto-Pay / UPI,0
+SUB-00875,Auto-Pay / UPI,0
+SUB-00876,Bank Transfer,1
+SUB-00877,Auto-Pay / UPI,0
+SUB-00878,Auto-Pay / UPI,1
+SUB-00879,Auto-Pay / UPI,0
+SUB-00880,Credit Card,0
+SUB-00881,Auto-Pay / UPI,0
+SUB-00882,Auto-Pay / UPI,0
+SUB-00883,Credit Card,0
+SUB-00884,Manual Invoice,1
+SUB-00885,Credit Card,0
+SUB-00886,Credit Card,1
+SUB-00887,Auto-Pay / UPI,0
+SUB-00888,Manual Invoice,1
+SUB-00889,Auto-Pay / UPI,0
+SUB-00890,Bank Transfer,0
+SUB-00891,Auto-Pay / UPI,0
+SUB-00892,Manual Invoice,2
+SUB-00893,Bank Transfer,1
+SUB-00894,Bank Transfer,0
+SUB-00895,Credit Card,1
+SUB-00896,Bank Transfer,0
+SUB-00897,Auto-Pay / UPI,1
+SUB-00898,Auto-Pay / UPI,0
+SUB-00899,Credit Card,3
+SUB-00900,Bank Transfer,1
+SUB-00901,Bank Transfer,0
+SUB-00902,Credit Card,0
+SUB-00903,Bank Transfer,0
+SUB-00904,Auto-Pay / UPI,1
+SUB-00905,Bank Transfer,1
+SUB-00906,Auto-Pay / UPI,0
+SUB-00907,Auto-Pay / UPI,0
+SUB-00908,Auto-Pay / UPI,0
+SUB-00909,Credit Card,0
+SUB-00910,Bank Transfer,1
+SUB-00911,Auto-Pay / UPI,0
+SUB-00912,Manual Invoice,0
+SUB-00913,Credit Card,0
+SUB-00914,Manual Invoice,0
+SUB-00915,Auto-Pay / UPI,1
+SUB-00916,Bank Transfer,1
+SUB-00917,Bank Transfer,0
+SUB-00918,Bank Transfer,0
+SUB-00919,Auto-Pay / UPI,0
+SUB-00920,Bank Transfer,1
+SUB-00921,Credit Card,0
+SUB-00922,Auto-Pay / UPI,1
+SUB-00923,Auto-Pay / UPI,1
+SUB-00924,Bank Transfer,0
+SUB-00925,Bank Transfer,1
+SUB-00926,Auto-Pay / UPI,0
+SUB-00927,Auto-Pay / UPI,0
+SUB-00928,Credit Card,0
+SUB-00929,Manual Invoice,0
+SUB-00930,Bank Transfer,0
+SUB-00931,Credit Card,0
+SUB-00932,Manual Invoice,0
+SUB-00933,Credit Card,0
+SUB-00934,Manual Invoice,2
+SUB-00935,Auto-Pay / UPI,0
+SUB-00936,Auto-Pay / UPI,0
+SUB-00937,Auto-Pay / UPI,0
+SUB-00938,Bank Transfer,0
+SUB-00939,Auto-Pay / UPI,0
+SUB-00940,Manual Invoice,2
+SUB-00941,Auto-Pay / UPI,0
+SUB-00942,Credit Card,0
+SUB-00943,Manual Invoice,1
+SUB-00944,Auto-Pay / UPI,0
+SUB-00945,Manual Invoice,0
+SUB-00946,Credit Card,1
+SUB-00947,Auto-Pay / UPI,0
+SUB-00948,Credit Card,0
+SUB-00949,Manual Invoice,0
+SUB-00950,Credit Card,0
+SUB-00951,Bank Transfer,0
+SUB-00952,Auto-Pay / UPI,0
+SUB-00953,Auto-Pay / UPI,1
+SUB-00954,Credit Card,0
+SUB-00955,Credit Card,0
+SUB-00956,Bank Transfer,0
+SUB-00957,Bank Transfer,0
+SUB-00958,Credit Card,0
+SUB-00959,Bank Transfer,0
+SUB-00960,Bank Transfer,1
+SUB-00961,Bank Transfer,0
+SUB-00962,Bank Transfer,0
+SUB-00963,Manual Invoice,1
+SUB-00964,Auto-Pay / UPI,0
+SUB-00965,Manual Invoice,0
+SUB-00966,Credit Card,2
+SUB-00967,Credit Card,0
+SUB-00968,Bank Transfer,0
+SUB-00969,Credit Card,0
+SUB-00970,Auto-Pay / UPI,0
+SUB-00971,Auto-Pay / UPI,0
+SUB-00972,Credit Card,1
+SUB-00973,Credit Card,0
+SUB-00974,Manual Invoice,1
+SUB-00975,Bank Transfer,0
+SUB-00976,Bank Transfer,0
+SUB-00977,Credit Card,0
+SUB-00978,Auto-Pay / UPI,1
+SUB-00979,Bank Transfer,0
+SUB-00980,Auto-Pay / UPI,0
+SUB-00981,Credit Card,0
+SUB-00982,Credit Card,1
+SUB-00983,Manual Invoice,4
+SUB-00984,Auto-Pay / UPI,0
+SUB-00985,Manual Invoice,3
+SUB-00986,Bank Transfer,0
+SUB-00987,Bank Transfer,0
+SUB-00988,Credit Card,2
+SUB-00989,Auto-Pay / UPI,1
+SUB-00990,Manual Invoice,2
+SUB-00991,Manual Invoice,1
+SUB-00992,Credit Card,0
+SUB-00993,Credit Card,0
+SUB-00994,Auto-Pay / UPI,0
+SUB-00995,Manual Invoice,3
+SUB-00996,Credit Card,0
+SUB-00997,Bank Transfer,1
+SUB-00998,Auto-Pay / UPI,0
+SUB-00999,Bank Transfer,1
+SUB-01000,Credit Card,1
+SUB-01001,Auto-Pay / UPI,1
+SUB-01002,Auto-Pay / UPI,0
+SUB-01003,Auto-Pay / UPI,2
+SUB-01004,Credit Card,0
+SUB-01005,Credit Card,1
+SUB-01006,Credit Card,0
+SUB-01007,Credit Card,0
+SUB-01008,Credit Card,0
+SUB-01009,Credit Card,0
+SUB-01010,Bank Transfer,1
+SUB-01011,Bank Transfer,0
+SUB-01012,Bank Transfer,0
+SUB-01013,Credit Card,1
+SUB-01014,Auto-Pay / UPI,0
+SUB-01015,Credit Card,1
+SUB-01016,Manual Invoice,0
+SUB-01017,Auto-Pay / UPI,1
+SUB-01018,Credit Card,0
+SUB-01019,Auto-Pay / UPI,0
+SUB-01020,Credit Card,3
+SUB-01021,Credit Card,0
+SUB-01022,Auto-Pay / UPI,0
+SUB-01023,Auto-Pay / UPI,0
+SUB-01024,Auto-Pay / UPI,0
+SUB-01025,Auto-Pay / UPI,1
+SUB-01026,Auto-Pay / UPI,0
+SUB-01027,Credit Card,0
+SUB-01028,Credit Card,0
+SUB-01029,Auto-Pay / UPI,1
+SUB-01030,Credit Card,0
+SUB-01031,Bank Transfer,0
+SUB-01032,Auto-Pay / UPI,0
+SUB-01033,Manual Invoice,2
+SUB-01034,Bank Transfer,1
+SUB-01035,Manual Invoice,3
+SUB-01036,Auto-Pay / UPI,0
+SUB-01037,Credit Card,0
+SUB-01038,Auto-Pay / UPI,1
+SUB-01039,Credit Card,1
+SUB-01040,Auto-Pay / UPI,0
+SUB-01041,Auto-Pay / UPI,0
+SUB-01042,Credit Card,0
+SUB-01043,Auto-Pay / UPI,0
+SUB-01044,Bank Transfer,1
+SUB-01045,Manual Invoice,3
+SUB-01046,Credit Card,0
+SUB-01047,Credit Card,1
+SUB-01048,Bank Transfer,0
+SUB-01049,Auto-Pay / UPI,0
+SUB-01050,Auto-Pay / UPI,1
+SUB-01051,Auto-Pay / UPI,1
+SUB-01052,Bank Transfer,0
+SUB-01053,Bank Transfer,0
+SUB-01054,Auto-Pay / UPI,0
+SUB-01055,Manual Invoice,2
+SUB-01056,Bank Transfer,0
+SUB-01057,Auto-Pay / UPI,0
+SUB-01058,Auto-Pay / UPI,0
+SUB-01059,Credit Card,0
+SUB-01060,Bank Transfer,0
+SUB-01061,Credit Card,0
+SUB-01062,Manual Invoice,0
+SUB-01063,Auto-Pay / UPI,0
+SUB-01064,Credit Card,1
+SUB-01065,Auto-Pay / UPI,0
+SUB-01066,Auto-Pay / UPI,0
+SUB-01067,Credit Card,0
+SUB-01068,Bank Transfer,0
+SUB-01069,Credit Card,0
+SUB-01070,Credit Card,0
+SUB-01071,Credit Card,0
+SUB-01072,Auto-Pay / UPI,1
+SUB-01073,Manual Invoice,3
+SUB-01074,Bank Transfer,3
+SUB-01075,Auto-Pay / UPI,0
+SUB-01076,Manual Invoice,0
+SUB-01077,Auto-Pay / UPI,0
+SUB-01078,Credit Card,0
+SUB-01079,Manual Invoice,0
+SUB-01080,Credit Card,0
+SUB-01081,Bank Transfer,0
+SUB-01082,Auto-Pay / UPI,0
+SUB-01083,Bank Transfer,0
+SUB-01084,Credit Card,0
+SUB-01085,Auto-Pay / UPI,0
+SUB-01086,Bank Transfer,0
+SUB-01087,Manual Invoice,0
+SUB-01088,Bank Transfer,0
+SUB-01089,Credit Card,0
+SUB-01090,Credit Card,0
+SUB-01091,Credit Card,0
+SUB-01092,Manual Invoice,0
+SUB-01093,Manual Invoice,2
+SUB-01094,Auto-Pay / UPI,0
+SUB-01095,Auto-Pay / UPI,0
+SUB-01096,Bank Transfer,0
+SUB-01097,Bank Transfer,0
+SUB-01098,Credit Card,0
+SUB-01099,Auto-Pay / UPI,1
+SUB-01100,Auto-Pay / UPI,1
+SUB-01101,Credit Card,0
+SUB-01102,Bank Transfer,0
+SUB-01103,Auto-Pay / UPI,0
+SUB-01104,Auto-Pay / UPI,0
+SUB-01105,Credit Card,0
+SUB-01106,Auto-Pay / UPI,2
+SUB-01107,Manual Invoice,2
+SUB-01108,Credit Card,1
+SUB-01109,Manual Invoice,1
+SUB-01110,Credit Card,0
+SUB-01111,Auto-Pay / UPI,0
+SUB-01112,Manual Invoice,1
+SUB-01113,Credit Card,0
+SUB-01114,Auto-Pay / UPI,0
+SUB-01115,Credit Card,0
+SUB-01116,Auto-Pay / UPI,0
+SUB-01117,Auto-Pay / UPI,0
+SUB-01118,Manual Invoice,1
+SUB-01119,Bank Transfer,1
+SUB-01120,Auto-Pay / UPI,0
+SUB-01121,Auto-Pay / UPI,0
+SUB-01122,Credit Card,2
+SUB-01123,Auto-Pay / UPI,0
+SUB-01124,Credit Card,1
+SUB-01125,Credit Card,1
+SUB-01126,Auto-Pay / UPI,0
+SUB-01127,Auto-Pay / UPI,0
+SUB-01128,Bank Transfer,0
+SUB-01129,Auto-Pay / UPI,0
+SUB-01130,Bank Transfer,0
+SUB-01131,Bank Transfer,0
+SUB-01132,Bank Transfer,0
+SUB-01133,Bank Transfer,0
+SUB-01134,Credit Card,0
+SUB-01135,Manual Invoice,0
+SUB-01136,Credit Card,0
+SUB-01137,Manual Invoice,1
+SUB-01138,Auto-Pay / UPI,0
+SUB-01139,Credit Card,0
+SUB-01140,Credit Card,0
+SUB-01141,Auto-Pay / UPI,0
+SUB-01142,Credit Card,0
+SUB-01143,Bank Transfer,0
+SUB-01144,Credit Card,0
+SUB-01145,Manual Invoice,2
+SUB-01146,Credit Card,0
+SUB-01147,Credit Card,0
+SUB-01148,Auto-Pay / UPI,1
+SUB-01149,Credit Card,1
+SUB-01150,Credit Card,1
+SUB-01151,Auto-Pay / UPI,0
+SUB-01152,Auto-Pay / UPI,0
+SUB-01153,Auto-Pay / UPI,0
+SUB-01154,Auto-Pay / UPI,0
+SUB-01155,Auto-Pay / UPI,0
+SUB-01156,Credit Card,1
+SUB-01157,Credit Card,2
+SUB-01158,Bank Transfer,0
+SUB-01159,Bank Transfer,2
+SUB-01160,Auto-Pay / UPI,1
+SUB-01161,Bank Transfer,0
+SUB-01162,Manual Invoice,0
+SUB-01163,Credit Card,1
+SUB-01164,Auto-Pay / UPI,0
+SUB-01165,Auto-Pay / UPI,0
+SUB-01166,Credit Card,1
+SUB-01167,Auto-Pay / UPI,1
+SUB-01168,Auto-Pay / UPI,0
+SUB-01169,Manual Invoice,1
+SUB-01170,Auto-Pay / UPI,2
+SUB-01171,Manual Invoice,3
+SUB-01172,Bank Transfer,0
+SUB-01173,Credit Card,0
+SUB-01174,Credit Card,1
+SUB-01175,Credit Card,1
+SUB-01176,Credit Card,0
+SUB-01177,Credit Card,0
+SUB-01178,Credit Card,1
+SUB-01179,Manual Invoice,1
+SUB-01180,Bank Transfer,0
+SUB-01181,Auto-Pay / UPI,0
+SUB-01182,Auto-Pay / UPI,0
+SUB-01183,Auto-Pay / UPI,1
+SUB-01184,Auto-Pay / UPI,0
+SUB-01185,Auto-Pay / UPI,0
+SUB-01186,Credit Card,1
+SUB-01187,Bank Transfer,0
+SUB-01188,Bank Transfer,0
+SUB-01189,Auto-Pay / UPI,1
+SUB-01190,Bank Transfer,1
+SUB-01191,Auto-Pay / UPI,0
+SUB-01192,Credit Card,0
+SUB-01193,Bank Transfer,0
+SUB-01194,Credit Card,0
+SUB-01195,Credit Card,0
+SUB-01196,Credit Card,0
+SUB-01197,Bank Transfer,1
+SUB-01198,Bank Transfer,0
+SUB-01199,Manual Invoice,2
+SUB-01200,Auto-Pay / UPI,0
+SUB-01201,Bank Transfer,1
+SUB-01202,Auto-Pay / UPI,0
+SUB-01203,Auto-Pay / UPI,0
+SUB-01204,Auto-Pay / UPI,0
+SUB-01205,Auto-Pay / UPI,0
+SUB-01206,Bank Transfer,0
+SUB-01207,Credit Card,0
+SUB-01208,Auto-Pay / UPI,0
+SUB-01209,Auto-Pay / UPI,0
+SUB-01210,Bank Transfer,1
+SUB-01211,Manual Invoice,2
+SUB-01212,Auto-Pay / UPI,0
+SUB-01213,Bank Transfer,0
+SUB-01214,Auto-Pay / UPI,0
+SUB-01215,Auto-Pay / UPI,1
+SUB-01216,Auto-Pay / UPI,1
+SUB-01217,Manual Invoice,1
+SUB-01218,Manual Invoice,1
+SUB-01219,Credit Card,1
+SUB-01220,Credit Card,0
+SUB-01221,Auto-Pay / UPI,0
+SUB-01222,Bank Transfer,0
+SUB-01223,Credit Card,0
+SUB-01224,Auto-Pay / UPI,0
+SUB-01225,Bank Transfer,0
+SUB-01226,Auto-Pay / UPI,0
+SUB-01227,Manual Invoice,1
+SUB-01228,Bank Transfer,0
+SUB-01229,Bank Transfer,0
+SUB-01230,Credit Card,0
+SUB-01231,Bank Transfer,0
+SUB-01232,Credit Card,0
+SUB-01233,Auto-Pay / UPI,0
+SUB-01234,Credit Card,0
+SUB-01235,Credit Card,0
+SUB-01236,Bank Transfer,0
+SUB-01237,Credit Card,0
+SUB-01238,Credit Card,0
+SUB-01239,Manual Invoice,2
+SUB-01240,Auto-Pay / UPI,1
+SUB-01241,Bank Transfer,0
+SUB-01242,Credit Card,0
+SUB-01243,Auto-Pay / UPI,0
+SUB-01244,Credit Card,0
+SUB-01245,Bank Transfer,1
+SUB-01246,Credit Card,1
+SUB-01247,Auto-Pay / UPI,0
+SUB-01248,Auto-Pay / UPI,1
+SUB-01249,Bank Transfer,1
+SUB-01250,Auto-Pay / UPI,0
+SUB-01251,Auto-Pay / UPI,1
+SUB-01252,Credit Card,0
+SUB-01253,Manual Invoice,3
+SUB-01254,Auto-Pay / UPI,0
+SUB-01255,Auto-Pay / UPI,0
+SUB-01256,Credit Card,0
+SUB-01257,Auto-Pay / UPI,1
+SUB-01258,Bank Transfer,1
+SUB-01259,Credit Card,0
+SUB-01260,Credit Card,1
+SUB-01261,Bank Transfer,0
+SUB-01262,Manual Invoice,1
+SUB-01263,Credit Card,0
+SUB-01264,Bank Transfer,0
+SUB-01265,Auto-Pay / UPI,0
+SUB-01266,Manual Invoice,1
+SUB-01267,Manual Invoice,2
+SUB-01268,Credit Card,1
+SUB-01269,Credit Card,0
+SUB-01270,Credit Card,0
+SUB-01271,Manual Invoice,3
+SUB-01272,Auto-Pay / UPI,1
+SUB-01273,Auto-Pay / UPI,0
+SUB-01274,Manual Invoice,3
+SUB-01275,Credit Card,1
+SUB-01276,Credit Card,0
+SUB-01277,Credit Card,0
+SUB-01278,Auto-Pay / UPI,1
+SUB-01279,Auto-Pay / UPI,0
+SUB-01280,Manual Invoice,1
+SUB-01281,Credit Card,1
+SUB-01282,Manual Invoice,1
+SUB-01283,Auto-Pay / UPI,0
+SUB-01284,Credit Card,0
+SUB-01285,Credit Card,0
+SUB-01286,Auto-Pay / UPI,1
+SUB-01287,Auto-Pay / UPI,0
+SUB-01288,Manual Invoice,0
+SUB-01289,Bank Transfer,1
+SUB-01290,Credit Card,0
+SUB-01291,Auto-Pay / UPI,0
+SUB-01292,Auto-Pay / UPI,0
+SUB-01293,Auto-Pay / UPI,0
+SUB-01294,Bank Transfer,0
+SUB-01295,Bank Transfer,0
+SUB-01296,Manual Invoice,1
+SUB-01297,Bank Transfer,0
+SUB-01298,Bank Transfer,0
+SUB-01299,Credit Card,0
+SUB-01300,Credit Card,0
+SUB-01301,Credit Card,1
+SUB-01302,Credit Card,0
+SUB-01303,Bank Transfer,0
+SUB-01304,Manual Invoice,2
+SUB-01305,Bank Transfer,0
+SUB-01306,Bank Transfer,0
+SUB-01307,Auto-Pay / UPI,0
+SUB-01308,Auto-Pay / UPI,0
+SUB-01309,Auto-Pay / UPI,1
+SUB-01310,Manual Invoice,2
+SUB-01311,Manual Invoice,1
+SUB-01312,Auto-Pay / UPI,1
+SUB-01313,Auto-Pay / UPI,0
+SUB-01314,Credit Card,0
+SUB-01315,Auto-Pay / UPI,0
+SUB-01316,Bank Transfer,1
+SUB-01317,Auto-Pay / UPI,2
+SUB-01318,Auto-Pay / UPI,1
+SUB-01319,Manual Invoice,2
+SUB-01320,Auto-Pay / UPI,0
+SUB-01321,Auto-Pay / UPI,0
+SUB-01322,Auto-Pay / UPI,0
+SUB-01323,Credit Card,1
+SUB-01324,Auto-Pay / UPI,0
+SUB-01325,Auto-Pay / UPI,0
+SUB-01326,Auto-Pay / UPI,1
+SUB-01327,Credit Card,0
+SUB-01328,Credit Card,0
+SUB-01329,Bank Transfer,1
+SUB-01330,Auto-Pay / UPI,0
+SUB-01331,Credit Card,0
+SUB-01332,Auto-Pay / UPI,0
+SUB-01333,Credit Card,1
+SUB-01334,Credit Card,0
+SUB-01335,Auto-Pay / UPI,0
+SUB-01336,Bank Transfer,0
+SUB-01337,Bank Transfer,0
+SUB-01338,Credit Card,0
+SUB-01339,Auto-Pay / UPI,0
+SUB-01340,Auto-Pay / UPI,0
+SUB-01341,Credit Card,0
+SUB-01342,Credit Card,0
+SUB-01343,Manual Invoice,2
+SUB-01344,Credit Card,1
+SUB-01345,Credit Card,1
+SUB-01346,Credit Card,0
+SUB-01347,Bank Transfer,0
+SUB-01348,Bank Transfer,2
+SUB-01349,Bank Transfer,0
+SUB-01350,Auto-Pay / UPI,0
+SUB-01351,Credit Card,0
+SUB-01352,Auto-Pay / UPI,0
+SUB-01353,Credit Card,0
+SUB-01354,Auto-Pay / UPI,0
+SUB-01355,Manual Invoice,2
+SUB-01356,Credit Card,0
+SUB-01357,Auto-Pay / UPI,0
+SUB-01358,Credit Card,0
+SUB-01359,Manual Invoice,2
+SUB-01360,Auto-Pay / UPI,0
+SUB-01361,Credit Card,1
+SUB-01362,Bank Transfer,0
+SUB-01363,Manual Invoice,2
+SUB-01364,Credit Card,0
+SUB-01365,Bank Transfer,0
+SUB-01366,Auto-Pay / UPI,0
+SUB-01367,Credit Card,0
+SUB-01368,Credit Card,0
+SUB-01369,Bank Transfer,0
+SUB-01370,Auto-Pay / UPI,0
+SUB-01371,Manual Invoice,0
+SUB-01372,Auto-Pay / UPI,0
+SUB-01373,Manual Invoice,1
+SUB-01374,Credit Card,0
+SUB-01375,Credit Card,0
+SUB-01376,Bank Transfer,0
+SUB-01377,Auto-Pay / UPI,0
+SUB-01378,Credit Card,0
+SUB-01379,Manual Invoice,2
+SUB-01380,Credit Card,0
+SUB-01381,Auto-Pay / UPI,1
+SUB-01382,Manual Invoice,0
+SUB-01383,Auto-Pay / UPI,0
+SUB-01384,Auto-Pay / UPI,1
+SUB-01385,Manual Invoice,1
+SUB-01386,Manual Invoice,1
+SUB-01387,Credit Card,0
+SUB-01388,Bank Transfer,0
+SUB-01389,Bank Transfer,0
+SUB-01390,Auto-Pay / UPI,0
+SUB-01391,Auto-Pay / UPI,0
+SUB-01392,Auto-Pay / UPI,1
+SUB-01393,Auto-Pay / UPI,0
+SUB-01394,Credit Card,0
+SUB-01395,Auto-Pay / UPI,0
+SUB-01396,Credit Card,1
+SUB-01397,Auto-Pay / UPI,0
+SUB-01398,Auto-Pay / UPI,0
+SUB-01399,Bank Transfer,0
+SUB-01400,Bank Transfer,0
+SUB-01401,Auto-Pay / UPI,0
+SUB-01402,Credit Card,0
+SUB-01403,Auto-Pay / UPI,0
+SUB-01404,Auto-Pay / UPI,0
+SUB-01405,Manual Invoice,3
+SUB-01406,Credit Card,1
+SUB-01407,Auto-Pay / UPI,0
+SUB-01408,Auto-Pay / UPI,0
+SUB-01409,Auto-Pay / UPI,1
+SUB-01410,Credit Card,0
+SUB-01411,Manual Invoice,1
+SUB-01412,Auto-Pay / UPI,2
+SUB-01413,Manual Invoice,3
+SUB-01414,Bank Transfer,0
+SUB-01415,Credit Card,0
+SUB-01416,Manual Invoice,1
+SUB-01417,Credit Card,0
+SUB-01418,Auto-Pay / UPI,0
+SUB-01419,Credit Card,1
+SUB-01420,Auto-Pay / UPI,1
+SUB-01421,Bank Transfer,0
+SUB-01422,Auto-Pay / UPI,0
+SUB-01423,Bank Transfer,0
+SUB-01424,Auto-Pay / UPI,0
+SUB-01425,Credit Card,0
+SUB-01426,Auto-Pay / UPI,0
+SUB-01427,Credit Card,0
+SUB-01428,Auto-Pay / UPI,0
+SUB-01429,Bank Transfer,1
+SUB-01430,Bank Transfer,1
+SUB-01431,Auto-Pay / UPI,0
+SUB-01432,Auto-Pay / UPI,0
+SUB-01433,Auto-Pay / UPI,0
+SUB-01434,Auto-Pay / UPI,0
+SUB-01435,Auto-Pay / UPI,0
+SUB-01436,Credit Card,1
+SUB-01437,Auto-Pay / UPI,0
+SUB-01438,Auto-Pay / UPI,0
+SUB-01439,Auto-Pay / UPI,1
+SUB-01440,Auto-Pay / UPI,0
+SUB-01441,Auto-Pay / UPI,1
+SUB-01442,Manual Invoice,2
+SUB-01443,Credit Card,0
+SUB-01444,Auto-Pay / UPI,0
+SUB-01445,Credit Card,1
+SUB-01446,Auto-Pay / UPI,0
+SUB-01447,Bank Transfer,0
+SUB-01448,Bank Transfer,0
+SUB-01449,Auto-Pay / UPI,1
+SUB-01450,Auto-Pay / UPI,0
+SUB-01451,Auto-Pay / UPI,0
+SUB-01452,Credit Card,0
+SUB-01453,Bank Transfer,0
+SUB-01454,Auto-Pay / UPI,0
+SUB-01455,Bank Transfer,0
+SUB-01456,Auto-Pay / UPI,0
+SUB-01457,Auto-Pay / UPI,0
+SUB-01458,Auto-Pay / UPI,0
+SUB-01459,Credit Card,0
+SUB-01460,Auto-Pay / UPI,0
+SUB-01461,Auto-Pay / UPI,0
+SUB-01462,Manual Invoice,1
+SUB-01463,Auto-Pay / UPI,0
+SUB-01464,Auto-Pay / UPI,0
+SUB-01465,Credit Card,0
+SUB-01466,Bank Transfer,0
+SUB-01467,Bank Transfer,0
+SUB-01468,Credit Card,0
+SUB-01469,Bank Transfer,0
+SUB-01470,Auto-Pay / UPI,1
+SUB-01471,Credit Card,0
+SUB-01472,Credit Card,1
+SUB-01473,Auto-Pay / UPI,0
+SUB-01474,Manual Invoice,1
+SUB-01475,Credit Card,1
+SUB-01476,Auto-Pay / UPI,1
+SUB-01477,Auto-Pay / UPI,1
+SUB-01478,Auto-Pay / UPI,0
+SUB-01479,Bank Transfer,0
+SUB-01480,Auto-Pay / UPI,0
+SUB-01481,Auto-Pay / UPI,0
+SUB-01482,Bank Transfer,0
+SUB-01483,Bank Transfer,0
+SUB-01484,Auto-Pay / UPI,0
+SUB-01485,Bank Transfer,0
+SUB-01486,Credit Card,0
+SUB-01487,Bank Transfer,1
+SUB-01488,Auto-Pay / UPI,1
+SUB-01489,Manual Invoice,3
+SUB-01490,Bank Transfer,1
+SUB-01491,Credit Card,0
+SUB-01492,Auto-Pay / UPI,0
+SUB-01493,Credit Card,0
+SUB-01494,Bank Transfer,1
+SUB-01495,Auto-Pay / UPI,0
+SUB-01496,Auto-Pay / UPI,0
+SUB-01497,Credit Card,0
+SUB-01498,Bank Transfer,0
+SUB-01499,Manual Invoice,2
+SUB-01500,Credit Card,1
+SUB-01501,Manual Invoice,2
+SUB-01502,Auto-Pay / UPI,0
+SUB-01503,Auto-Pay / UPI,1
+SUB-01504,Auto-Pay / UPI,0
+SUB-01505,Credit Card,0
+SUB-01506,Manual Invoice,0
+SUB-01507,Credit Card,0
+SUB-01508,Auto-Pay / UPI,0
+SUB-01509,Bank Transfer,0
+SUB-01510,Credit Card,1
+SUB-01511,Auto-Pay / UPI,0
+SUB-01512,Manual Invoice,0
+SUB-01513,Auto-Pay / UPI,1
+SUB-01514,Credit Card,0
+SUB-01515,Auto-Pay / UPI,0
+SUB-01516,Auto-Pay / UPI,1
+SUB-01517,Credit Card,1
+SUB-01518,Bank Transfer,0
+SUB-01519,Credit Card,0
+SUB-01520,Credit Card,0
+SUB-01521,Auto-Pay / UPI,0
+SUB-01522,Manual Invoice,0
+SUB-01523,Credit Card,0
+SUB-01524,Credit Card,1
+SUB-01525,Manual Invoice,1
+SUB-01526,Credit Card,0
+SUB-01527,Manual Invoice,0
+SUB-01528,Bank Transfer,0
+SUB-01529,Auto-Pay / UPI,1
+SUB-01530,Auto-Pay / UPI,1
+SUB-01531,Auto-Pay / UPI,0
+SUB-01532,Bank Transfer,1
+SUB-01533,Bank Transfer,1
+SUB-01534,Bank Transfer,0
+SUB-01535,Manual Invoice,1
+SUB-01536,Credit Card,0
+SUB-01537,Auto-Pay / UPI,1
+SUB-01538,Bank Transfer,0
+SUB-01539,Manual Invoice,2
+SUB-01540,Manual Invoice,1
+SUB-01541,Credit Card,0
+SUB-01542,Credit Card,0
+SUB-01543,Auto-Pay / UPI,0
+SUB-01544,Auto-Pay / UPI,1
+SUB-01545,Credit Card,1
+SUB-01546,Credit Card,1
+SUB-01547,Credit Card,1
+SUB-01548,Auto-Pay / UPI,1
+SUB-01549,Credit Card,0
+SUB-01550,Auto-Pay / UPI,0
+SUB-01551,Credit Card,0
+SUB-01552,Auto-Pay / UPI,0
+SUB-01553,Bank Transfer,2
+SUB-01554,Manual Invoice,0
+SUB-01555,Auto-Pay / UPI,0
+SUB-01556,Auto-Pay / UPI,0
+SUB-01557,Credit Card,0
+SUB-01558,Credit Card,0
+SUB-01559,Credit Card,0
+SUB-01560,Credit Card,1
+SUB-01561,Auto-Pay / UPI,0
+SUB-01562,Credit Card,0
+SUB-01563,Auto-Pay / UPI,0
+SUB-01564,Credit Card,0
+SUB-01565,Bank Transfer,0
+SUB-01566,Auto-Pay / UPI,0
+SUB-01567,Auto-Pay / UPI,0
+SUB-01568,Credit Card,0
+SUB-01569,Credit Card,0
+SUB-01570,Auto-Pay / UPI,1
+SUB-01571,Bank Transfer,0
+SUB-01572,Auto-Pay / UPI,1
+SUB-01573,Credit Card,0
+SUB-01574,Credit Card,2
+SUB-01575,Manual Invoice,5
+SUB-01576,Bank Transfer,0
+SUB-01577,Credit Card,0
+SUB-01578,Credit Card,0
+SUB-01579,Manual Invoice,0
+SUB-01580,Auto-Pay / UPI,0
+SUB-01581,Credit Card,0
+SUB-01582,Credit Card,0
+SUB-01583,Manual Invoice,3
+SUB-01584,Credit Card,0
+SUB-01585,Bank Transfer,1
+SUB-01586,Auto-Pay / UPI,0
+SUB-01587,Auto-Pay / UPI,0
+SUB-01588,Auto-Pay / UPI,0
+SUB-01589,Auto-Pay / UPI,0
+SUB-01590,Credit Card,0
+SUB-01591,Bank Transfer,0
+SUB-01592,Auto-Pay / UPI,1
+SUB-01593,Credit Card,0
+SUB-01594,Credit Card,0
+SUB-01595,Bank Transfer,0
+SUB-01596,Auto-Pay / UPI,0
+SUB-01597,Auto-Pay / UPI,0
+SUB-01598,Credit Card,0
+SUB-01599,Auto-Pay / UPI,0
+SUB-01600,Bank Transfer,0
+SUB-01601,Credit Card,0
+SUB-01602,Credit Card,0
+SUB-01603,Credit Card,0
+SUB-01604,Auto-Pay / UPI,1
+SUB-01605,Bank Transfer,0
+SUB-01606,Credit Card,0
+SUB-01607,Auto-Pay / UPI,0
+SUB-01608,Credit Card,1
+SUB-01609,Auto-Pay / UPI,0
+SUB-01610,Credit Card,0
+SUB-01611,Credit Card,2
+SUB-01612,Credit Card,0
+SUB-01613,Manual Invoice,0
+SUB-01614,Auto-Pay / UPI,1
+SUB-01615,Auto-Pay / UPI,1
+SUB-01616,Credit Card,0
+SUB-01617,Auto-Pay / UPI,1
+SUB-01618,Auto-Pay / UPI,1
+SUB-01619,Auto-Pay / UPI,0
+SUB-01620,Auto-Pay / UPI,0
+SUB-01621,Auto-Pay / UPI,1
+SUB-01622,Bank Transfer,0
+SUB-01623,Auto-Pay / UPI,0
+SUB-01624,Credit Card,0
+SUB-01625,Bank Transfer,1
+SUB-01626,Bank Transfer,0
+SUB-01627,Auto-Pay / UPI,0
+SUB-01628,Credit Card,2
+SUB-01629,Bank Transfer,1
+SUB-01630,Bank Transfer,0
+SUB-01631,Manual Invoice,0
+SUB-01632,Bank Transfer,0
+SUB-01633,Auto-Pay / UPI,0
+SUB-01634,Auto-Pay / UPI,1
+SUB-01635,Credit Card,0
+SUB-01636,Credit Card,0
+SUB-01637,Auto-Pay / UPI,0
+SUB-01638,Credit Card,0
+SUB-01639,Credit Card,0
+SUB-01640,Credit Card,0
+SUB-01641,Auto-Pay / UPI,0
+SUB-01642,Credit Card,0
+SUB-01643,Credit Card,0
+SUB-01644,Auto-Pay / UPI,0
+SUB-01645,Auto-Pay / UPI,1
+SUB-01646,Manual Invoice,1
+SUB-01647,Credit Card,0
+SUB-01648,Credit Card,1
+SUB-01649,Bank Transfer,0
+SUB-01650,Auto-Pay / UPI,0
+SUB-01651,Credit Card,1
+SUB-01652,Bank Transfer,0
+SUB-01653,Auto-Pay / UPI,0
+SUB-01654,Auto-Pay / UPI,0
+SUB-01655,Auto-Pay / UPI,1
+SUB-01656,Auto-Pay / UPI,1
+SUB-01657,Auto-Pay / UPI,0
+SUB-01658,Auto-Pay / UPI,0
+SUB-01659,Manual Invoice,0
+SUB-01660,Credit Card,0
+SUB-01661,Manual Invoice,2
+SUB-01662,Auto-Pay / UPI,0
+SUB-01663,Auto-Pay / UPI,1
+SUB-01664,Auto-Pay / UPI,1
+SUB-01665,Auto-Pay / UPI,1
+SUB-01666,Auto-Pay / UPI,0
+SUB-01667,Auto-Pay / UPI,0
+SUB-01668,Credit Card,2
+SUB-01669,Credit Card,1
+SUB-01670,Manual Invoice,4
+SUB-01671,Bank Transfer,0
+SUB-01672,Auto-Pay / UPI,0
+SUB-01673,Auto-Pay / UPI,1
+SUB-01674,Credit Card,0
+SUB-01675,Bank Transfer,0
+SUB-01676,Auto-Pay / UPI,0
+SUB-01677,Bank Transfer,0
+SUB-01678,Credit Card,0
+SUB-01679,Bank Transfer,0
+SUB-01680,Manual Invoice,2
+SUB-01681,Bank Transfer,0
+SUB-01682,Auto-Pay / UPI,0
+SUB-01683,Auto-Pay / UPI,1
+SUB-01684,Credit Card,0
+SUB-01685,Credit Card,1
+SUB-01686,Auto-Pay / UPI,0
+SUB-01687,Credit Card,0
+SUB-01688,Manual Invoice,2
+SUB-01689,Bank Transfer,0
+SUB-01690,Bank Transfer,1
+SUB-01691,Bank Transfer,1
+SUB-01692,Manual Invoice,0
+SUB-01693,Auto-Pay / UPI,0
+SUB-01694,Credit Card,2
+SUB-01695,Auto-Pay / UPI,0
+SUB-01696,Manual Invoice,3
+SUB-01697,Bank Transfer,0
+SUB-01698,Credit Card,0
+SUB-01699,Manual Invoice,1
+SUB-01700,Auto-Pay / UPI,0
+SUB-01701,Auto-Pay / UPI,0
+SUB-01702,Auto-Pay / UPI,1
+SUB-01703,Credit Card,0
+SUB-01704,Auto-Pay / UPI,0
+SUB-01705,Bank Transfer,0
+SUB-01706,Manual Invoice,1
+SUB-01707,Manual Invoice,0
+SUB-01708,Credit Card,0
+SUB-01709,Auto-Pay / UPI,0
+SUB-01710,Credit Card,0
+SUB-01711,Manual Invoice,2
+SUB-01712,Credit Card,0
+SUB-01713,Credit Card,0
+SUB-01714,Credit Card,0
+SUB-01715,Auto-Pay / UPI,0
+SUB-01716,Bank Transfer,0
+SUB-01717,Auto-Pay / UPI,0
+SUB-01718,Manual Invoice,1
+SUB-01719,Credit Card,1
+SUB-01720,Manual Invoice,0
+SUB-01721,Auto-Pay / UPI,0
+SUB-01722,Auto-Pay / UPI,0
+SUB-01723,Bank Transfer,0
+SUB-01724,Bank Transfer,0
+SUB-01725,Auto-Pay / UPI,1
+SUB-01726,Auto-Pay / UPI,0
+SUB-01727,Manual Invoice,2
+SUB-01728,Bank Transfer,1
+SUB-01729,Bank Transfer,0
+SUB-01730,Bank Transfer,1
+SUB-01731,Manual Invoice,0
+SUB-01732,Auto-Pay / UPI,0
+SUB-01733,Bank Transfer,1
+SUB-01734,Credit Card,0
+SUB-01735,Credit Card,0
+SUB-01736,Auto-Pay / UPI,0
+SUB-01737,Credit Card,0
+SUB-01738,Manual Invoice,5
+SUB-01739,Bank Transfer,0
+SUB-01740,Auto-Pay / UPI,2
+SUB-01741,Bank Transfer,0
+SUB-01742,Bank Transfer,0
+SUB-01743,Credit Card,1
+SUB-01744,Auto-Pay / UPI,2
+SUB-01745,Auto-Pay / UPI,1
+SUB-01746,Manual Invoice,0
+SUB-01747,Manual Invoice,2
+SUB-01748,Auto-Pay / UPI,0
+SUB-01749,Bank Transfer,0
+SUB-01750,Credit Card,0
+SUB-01751,Bank Transfer,1
+SUB-01752,Credit Card,0
+SUB-01753,Credit Card,0
+SUB-01754,Bank Transfer,2
+SUB-01755,Auto-Pay / UPI,0
+SUB-01756,Auto-Pay / UPI,0
+SUB-01757,Bank Transfer,0
+SUB-01758,Auto-Pay / UPI,1
+SUB-01759,Auto-Pay / UPI,1
+SUB-01760,Bank Transfer,1
+SUB-01761,Bank Transfer,0
+SUB-01762,Auto-Pay / UPI,0
+SUB-01763,Bank Transfer,0
+SUB-01764,Auto-Pay / UPI,0
+SUB-01765,Auto-Pay / UPI,0
+SUB-01766,Credit Card,0
+SUB-01767,Auto-Pay / UPI,0
+SUB-01768,Auto-Pay / UPI,0
+SUB-01769,Credit Card,0
+SUB-01770,Auto-Pay / UPI,1
+SUB-01771,Credit Card,0
+SUB-01772,Bank Transfer,0
+SUB-01773,Auto-Pay / UPI,0
+SUB-01774,Auto-Pay / UPI,0
+SUB-01775,Auto-Pay / UPI,0
+SUB-01776,Credit Card,0
+SUB-01777,Credit Card,0
+SUB-01778,Credit Card,1
+SUB-01779,Bank Transfer,1
+SUB-01780,Bank Transfer,0
+SUB-01781,Credit Card,0
+SUB-01782,Auto-Pay / UPI,0
+SUB-01783,Auto-Pay / UPI,1
+SUB-01784,Auto-Pay / UPI,0
+SUB-01785,Credit Card,0
+SUB-01786,Credit Card,0
+SUB-01787,Auto-Pay / UPI,0
+SUB-01788,Auto-Pay / UPI,1
+SUB-01789,Credit Card,0
+SUB-01790,Auto-Pay / UPI,0
+SUB-01791,Credit Card,0
+SUB-01792,Auto-Pay / UPI,0
+SUB-01793,Credit Card,0
+SUB-01794,Auto-Pay / UPI,0
+SUB-01795,Manual Invoice,1
+SUB-01796,Credit Card,0
+SUB-01797,Auto-Pay / UPI,0
+SUB-01798,Auto-Pay / UPI,1
+SUB-01799,Auto-Pay / UPI,0
+SUB-01800,Bank Transfer,0
+SUB-01801,Bank Transfer,1
+SUB-01802,Manual Invoice,1
+SUB-01803,Credit Card,0
+SUB-01804,Credit Card,1
+SUB-01805,Credit Card,1
+SUB-01806,Manual Invoice,2
+SUB-01807,Credit Card,1
+SUB-01808,Manual Invoice,2
+SUB-01809,Manual Invoice,2
+SUB-01810,Credit Card,1
+SUB-01811,Auto-Pay / UPI,1
+SUB-01812,Bank Transfer,0
+SUB-01813,Bank Transfer,1
+SUB-01814,Auto-Pay / UPI,0
+SUB-01815,Manual Invoice,1
+SUB-01816,Credit Card,0
+SUB-01817,Manual Invoice,0
+SUB-01818,Credit Card,0
+SUB-01819,Credit Card,1
+SUB-01820,Credit Card,0
+SUB-01821,Credit Card,0
+SUB-01822,Bank Transfer,1
+SUB-01823,Credit Card,1
+SUB-01824,Auto-Pay / UPI,1
+SUB-01825,Manual Invoice,0
+SUB-01826,Auto-Pay / UPI,1
+SUB-01827,Manual Invoice,1
+SUB-01828,Credit Card,0
+SUB-01829,Manual Invoice,0
+SUB-01830,Credit Card,0
+SUB-01831,Credit Card,0
+SUB-01832,Credit Card,2
+SUB-01833,Auto-Pay / UPI,0
+SUB-01834,Credit Card,1
+SUB-01835,Auto-Pay / UPI,0
+SUB-01836,Manual Invoice,1
+SUB-01837,Credit Card,0
+SUB-01838,Auto-Pay / UPI,0
+SUB-01839,Auto-Pay / UPI,0
+SUB-01840,Auto-Pay / UPI,0
+SUB-01841,Manual Invoice,0
+SUB-01842,Credit Card,0
+SUB-01843,Auto-Pay / UPI,1
+SUB-01844,Auto-Pay / UPI,0
+SUB-01845,Auto-Pay / UPI,0
+SUB-01846,Auto-Pay / UPI,0
+SUB-01847,Credit Card,0
+SUB-01848,Bank Transfer,0
+SUB-01849,Auto-Pay / UPI,0
+SUB-01850,Manual Invoice,1
+SUB-01851,Credit Card,1
+SUB-01852,Auto-Pay / UPI,0
+SUB-01853,Auto-Pay / UPI,0
+SUB-01854,Auto-Pay / UPI,0
+SUB-01855,Credit Card,0
+SUB-01856,Manual Invoice,3
+SUB-01857,Auto-Pay / UPI,0
+SUB-01858,Credit Card,1
+SUB-01859,Manual Invoice,3
+SUB-01860,Bank Transfer,1
+SUB-01861,Auto-Pay / UPI,0
+SUB-01862,Credit Card,0
+SUB-01863,Auto-Pay / UPI,1
+SUB-01864,Auto-Pay / UPI,1
+SUB-01865,Credit Card,1
+SUB-01866,Auto-Pay / UPI,0
+SUB-01867,Auto-Pay / UPI,0
+SUB-01868,Manual Invoice,1
+SUB-01869,Auto-Pay / UPI,0
+SUB-01870,Credit Card,0
+SUB-01871,Credit Card,0
+SUB-01872,Bank Transfer,1
+SUB-01873,Manual Invoice,1
+SUB-01874,Auto-Pay / UPI,0
+SUB-01875,Manual Invoice,2
+SUB-01876,Auto-Pay / UPI,0
+SUB-01877,Auto-Pay / UPI,1
+SUB-01878,Credit Card,0
+SUB-01879,Bank Transfer,0
+SUB-01880,Auto-Pay / UPI,0
+SUB-01881,Auto-Pay / UPI,1
+SUB-01882,Auto-Pay / UPI,1
+SUB-01883,Credit Card,0
+SUB-01884,Auto-Pay / UPI,0
+SUB-01885,Auto-Pay / UPI,2
+SUB-01886,Auto-Pay / UPI,0
+SUB-01887,Auto-Pay / UPI,0
+SUB-01888,Credit Card,1
+SUB-01889,Credit Card,0
+SUB-01890,Auto-Pay / UPI,0
+SUB-01891,Auto-Pay / UPI,0
+SUB-01892,Bank Transfer,0
+SUB-01893,Auto-Pay / UPI,0
+SUB-01894,Credit Card,0
+SUB-01895,Auto-Pay / UPI,0
+SUB-01896,Manual Invoice,1
+SUB-01897,Bank Transfer,0
+SUB-01898,Manual Invoice,2
+SUB-01899,Bank Transfer,0
+SUB-01900,Credit Card,1
+SUB-01901,Bank Transfer,1
+SUB-01902,Auto-Pay / UPI,0
+SUB-01903,Credit Card,0
+SUB-01904,Manual Invoice,0
+SUB-01905,Credit Card,0
+SUB-01906,Auto-Pay / UPI,0
+SUB-01907,Auto-Pay / UPI,0
+SUB-01908,Bank Transfer,1
+SUB-01909,Bank Transfer,1
+SUB-01910,Auto-Pay / UPI,0
+SUB-01911,Auto-Pay / UPI,0
+SUB-01912,Auto-Pay / UPI,1
+SUB-01913,Bank Transfer,1
+SUB-01914,Manual Invoice,1
+SUB-01915,Manual Invoice,0
+SUB-01916,Credit Card,0
+SUB-01917,Credit Card,0
+SUB-01918,Bank Transfer,0
+SUB-01919,Bank Transfer,0
+SUB-01920,Auto-Pay / UPI,0
+SUB-01921,Credit Card,0
+SUB-01922,Bank Transfer,0
+SUB-01923,Auto-Pay / UPI,0
+SUB-01924,Bank Transfer,0
+SUB-01925,Auto-Pay / UPI,0
+SUB-01926,Auto-Pay / UPI,1
+SUB-01927,Credit Card,0
+SUB-01928,Auto-Pay / UPI,0
+SUB-01929,Credit Card,0
+SUB-01930,Manual Invoice,1
+SUB-01931,Credit Card,0
+SUB-01932,Auto-Pay / UPI,1
+SUB-01933,Auto-Pay / UPI,1
+SUB-01934,Auto-Pay / UPI,0
+SUB-01935,Bank Transfer,2
+SUB-01936,Credit Card,0
+SUB-01937,Manual Invoice,2
+SUB-01938,Bank Transfer,0
+SUB-01939,Credit Card,0
+SUB-01940,Auto-Pay / UPI,0
+SUB-01941,Auto-Pay / UPI,2
+SUB-01942,Bank Transfer,0
+SUB-01943,Manual Invoice,1
+SUB-01944,Auto-Pay / UPI,0
+SUB-01945,Credit Card,0
+SUB-01946,Manual Invoice,2
+SUB-01947,Bank Transfer,0
+SUB-01948,Auto-Pay / UPI,0
+SUB-01949,Auto-Pay / UPI,0
+SUB-01950,Auto-Pay / UPI,0
+SUB-01951,Credit Card,0
+SUB-01952,Manual Invoice,3
+SUB-01953,Manual Invoice,1
+SUB-01954,Credit Card,1
+SUB-01955,Auto-Pay / UPI,0
+SUB-01956,Auto-Pay / UPI,0
+SUB-01957,Bank Transfer,0
+SUB-01958,Bank Transfer,0
+SUB-01959,Credit Card,0
+SUB-01960,Credit Card,0
+SUB-01961,Bank Transfer,0
+SUB-01962,Manual Invoice,1
+SUB-01963,Auto-Pay / UPI,1
+SUB-01964,Auto-Pay / UPI,0
+SUB-01965,Auto-Pay / UPI,0
+SUB-01966,Auto-Pay / UPI,0
+SUB-01967,Credit Card,0
+SUB-01968,Manual Invoice,0
+SUB-01969,Auto-Pay / UPI,0
+SUB-01970,Manual Invoice,0
+SUB-01971,Credit Card,0
+SUB-01972,Credit Card,0
+SUB-01973,Auto-Pay / UPI,2
+SUB-01974,Credit Card,0
+SUB-01975,Manual Invoice,5
+SUB-01976,Bank Transfer,0
+SUB-01977,Manual Invoice,0
+SUB-01978,Credit Card,0
+SUB-01979,Auto-Pay / UPI,0
+SUB-01980,Auto-Pay / UPI,0
+SUB-01981,Credit Card,0
+SUB-01982,Auto-Pay / UPI,1
+SUB-01983,Auto-Pay / UPI,0
+SUB-01984,Credit Card,0
+SUB-01985,Credit Card,0
+SUB-01986,Bank Transfer,0
+SUB-01987,Bank Transfer,2
+SUB-01988,Auto-Pay / UPI,2
+SUB-01989,Auto-Pay / UPI,0
+SUB-01990,Credit Card,0
+SUB-01991,Credit Card,0
+SUB-01992,Auto-Pay / UPI,0
+SUB-01993,Credit Card,0
+SUB-01994,Bank Transfer,0
+SUB-01995,Auto-Pay / UPI,0
+SUB-01996,Bank Transfer,0
+SUB-01997,Credit Card,0
+SUB-01998,Credit Card,1
+SUB-01999,Credit Card,0
+SUB-02000,Bank Transfer,0
+SUB-02001,Credit Card,0
+SUB-02002,Bank Transfer,0
+SUB-02003,Credit Card,0
+SUB-02004,Bank Transfer,0
+SUB-02005,Credit Card,0
+SUB-02006,Manual Invoice,1
+SUB-02007,Manual Invoice,0
+SUB-02008,Bank Transfer,1
+SUB-02009,Auto-Pay / UPI,0
+SUB-02010,Bank Transfer,1
+SUB-02011,Bank Transfer,0
+SUB-02012,Credit Card,0
+SUB-02013,Auto-Pay / UPI,0
+SUB-02014,Auto-Pay / UPI,0
+SUB-02015,Auto-Pay / UPI,0
+SUB-02016,Auto-Pay / UPI,0
+SUB-02017,Credit Card,0
+SUB-02018,Auto-Pay / UPI,1
+SUB-02019,Auto-Pay / UPI,0
+SUB-02020,Bank Transfer,0
+SUB-02021,Credit Card,0
+SUB-02022,Bank Transfer,0
+SUB-02023,Manual Invoice,1
+SUB-02024,Credit Card,0
+SUB-02025,Auto-Pay / UPI,1
+SUB-02026,Credit Card,0
+SUB-02027,Auto-Pay / UPI,0
+SUB-02028,Bank Transfer,0
+SUB-02029,Manual Invoice,1
+SUB-02030,Bank Transfer,1
+SUB-02031,Manual Invoice,1
+SUB-02032,Auto-Pay / UPI,0
+SUB-02033,Bank Transfer,1
+SUB-02034,Auto-Pay / UPI,0
+SUB-02035,Bank Transfer,0
+SUB-02036,Auto-Pay / UPI,0
+SUB-02037,Credit Card,0
+SUB-02038,Credit Card,0
+SUB-02039,Credit Card,0
+SUB-02040,Auto-Pay / UPI,0
+SUB-02041,Manual Invoice,0
+SUB-02042,Auto-Pay / UPI,0
+SUB-02043,Credit Card,1
+SUB-02044,Manual Invoice,0
+SUB-02045,Bank Transfer,0
+SUB-02046,Auto-Pay / UPI,0
+SUB-02047,Auto-Pay / UPI,1
+SUB-02048,Manual Invoice,1
+SUB-02049,Auto-Pay / UPI,0
+SUB-02050,Auto-Pay / UPI,0
+SUB-02051,Auto-Pay / UPI,0
+SUB-02052,Credit Card,0
+SUB-02053,Credit Card,0
+SUB-02054,Credit Card,0
+SUB-02055,Auto-Pay / UPI,0
+SUB-02056,Manual Invoice,1
+SUB-02057,Credit Card,0
+SUB-02058,Credit Card,0
+SUB-02059,Bank Transfer,0
+SUB-02060,Bank Transfer,2
+SUB-02061,Credit Card,0
+SUB-02062,Bank Transfer,0
+SUB-02063,Auto-Pay / UPI,1
+SUB-02064,Credit Card,1
+SUB-02065,Auto-Pay / UPI,0
+SUB-02066,Auto-Pay / UPI,0
+SUB-02067,Auto-Pay / UPI,0
+SUB-02068,Bank Transfer,0
+SUB-02069,Manual Invoice,2
+SUB-02070,Auto-Pay / UPI,1
+SUB-02071,Manual Invoice,0
+SUB-02072,Credit Card,0
+SUB-02073,Credit Card,0
+SUB-02074,Auto-Pay / UPI,0
+SUB-02075,Credit Card,0
+SUB-02076,Auto-Pay / UPI,0
+SUB-02077,Credit Card,0
+SUB-02078,Auto-Pay / UPI,0
+SUB-02079,Manual Invoice,1
+SUB-02080,Auto-Pay / UPI,0
+SUB-02081,Credit Card,0
+SUB-02082,Bank Transfer,0
+SUB-02083,Auto-Pay / UPI,0
+SUB-02084,Auto-Pay / UPI,0
+SUB-02085,Bank Transfer,0
+SUB-02086,Credit Card,0
+SUB-02087,Auto-Pay / UPI,0
+SUB-02088,Bank Transfer,1
+SUB-02089,Auto-Pay / UPI,0
+SUB-02090,Manual Invoice,1
+SUB-02091,Auto-Pay / UPI,0
+SUB-02092,Credit Card,0
+SUB-02093,Credit Card,1
+SUB-02094,Auto-Pay / UPI,0
+SUB-02095,Credit Card,1
+SUB-02096,Bank Transfer,0
+SUB-02097,Credit Card,0
+SUB-02098,Auto-Pay / UPI,1
+SUB-02099,Auto-Pay / UPI,0
+SUB-02100,Manual Invoice,1
+SUB-02101,Credit Card,1
+SUB-02102,Credit Card,0
+SUB-02103,Auto-Pay / UPI,0
+SUB-02104,Manual Invoice,3
+SUB-02105,Bank Transfer,0
+SUB-02106,Auto-Pay / UPI,0
+SUB-02107,Auto-Pay / UPI,0
+SUB-02108,Auto-Pay / UPI,0
+SUB-02109,Auto-Pay / UPI,0
+SUB-02110,Auto-Pay / UPI,0
+SUB-02111,Auto-Pay / UPI,0
+SUB-02112,Auto-Pay / UPI,0
+SUB-02113,Auto-Pay / UPI,0
+SUB-02114,Auto-Pay / UPI,0
+SUB-02115,Auto-Pay / UPI,0
+SUB-02116,Auto-Pay / UPI,0
+SUB-02117,Auto-Pay / UPI,1
+SUB-02118,Credit Card,1
+SUB-02119,Credit Card,0
+SUB-02120,Credit Card,0
+SUB-02121,Auto-Pay / UPI,0
+SUB-02122,Manual Invoice,0
+SUB-02123,Credit Card,0
+SUB-02124,Auto-Pay / UPI,1
+SUB-02125,Bank Transfer,0
+SUB-02126,Manual Invoice,0
+SUB-02127,Credit Card,0
+SUB-02128,Manual Invoice,1
+SUB-02129,Auto-Pay / UPI,0
+SUB-02130,Auto-Pay / UPI,2
+SUB-02131,Auto-Pay / UPI,0
+SUB-02132,Credit Card,0
+SUB-02133,Bank Transfer,0
+SUB-02134,Credit Card,0
+SUB-02135,Auto-Pay / UPI,0
+SUB-02136,Credit Card,0
+SUB-02137,Credit Card,0
+SUB-02138,Manual Invoice,2
+SUB-02139,Manual Invoice,1
+SUB-02140,Auto-Pay / UPI,0
+SUB-02141,Manual Invoice,0
+SUB-02142,Manual Invoice,0
+SUB-02143,Auto-Pay / UPI,0
+SUB-02144,Manual Invoice,3
+SUB-02145,Credit Card,1
+SUB-02146,Manual Invoice,2
+SUB-02147,Credit Card,0
+SUB-02148,Bank Transfer,3
+SUB-02149,Bank Transfer,1
+SUB-02150,Bank Transfer,0
+SUB-02151,Bank Transfer,0
+SUB-02152,Auto-Pay / UPI,0
+SUB-02153,Bank Transfer,0
+SUB-02154,Auto-Pay / UPI,0
+SUB-02155,Auto-Pay / UPI,0
+SUB-02156,Bank Transfer,1
+SUB-02157,Credit Card,0
+SUB-02158,Auto-Pay / UPI,0
+SUB-02159,Credit Card,0
+SUB-02160,Auto-Pay / UPI,0
+SUB-02161,Bank Transfer,0
+SUB-02162,Manual Invoice,0
+SUB-02163,Bank Transfer,1
+SUB-02164,Credit Card,0
+SUB-02165,Credit Card,0
+SUB-02166,Manual Invoice,1
+SUB-02167,Bank Transfer,1
+SUB-02168,Credit Card,0
+SUB-02169,Auto-Pay / UPI,2
+SUB-02170,Auto-Pay / UPI,0
+SUB-02171,Auto-Pay / UPI,0
+SUB-02172,Auto-Pay / UPI,0
+SUB-02173,Credit Card,2
+SUB-02174,Manual Invoice,0
+SUB-02175,Manual Invoice,4
+SUB-02176,Manual Invoice,2
+SUB-02177,Bank Transfer,0
+SUB-02178,Bank Transfer,0
+SUB-02179,Auto-Pay / UPI,0
+SUB-02180,Credit Card,0
+SUB-02181,Bank Transfer,0
+SUB-02182,Auto-Pay / UPI,0
+SUB-02183,Auto-Pay / UPI,0
+SUB-02184,Auto-Pay / UPI,0
+SUB-02185,Auto-Pay / UPI,0
+SUB-02186,Auto-Pay / UPI,0
+SUB-02187,Auto-Pay / UPI,0
+SUB-02188,Auto-Pay / UPI,1
+SUB-02189,Credit Card,0
+SUB-02190,Bank Transfer,0
+SUB-02191,Auto-Pay / UPI,0
+SUB-02192,Credit Card,0
+SUB-02193,Auto-Pay / UPI,0
+SUB-02194,Manual Invoice,0
+SUB-02195,Manual Invoice,3
+SUB-02196,Auto-Pay / UPI,0
+SUB-02197,Manual Invoice,3
+SUB-02198,Credit Card,0
+SUB-02199,Auto-Pay / UPI,1
+SUB-02200,Bank Transfer,1
+SUB-02201,Bank Transfer,0
+SUB-02202,Credit Card,0
+SUB-02203,Auto-Pay / UPI,1
+SUB-02204,Credit Card,0
+SUB-02205,Credit Card,0
+SUB-02206,Manual Invoice,1
+SUB-02207,Manual Invoice,2
+SUB-02208,Manual Invoice,0
+SUB-02209,Auto-Pay / UPI,0
+SUB-02210,Auto-Pay / UPI,0
+SUB-02211,Manual Invoice,1
+SUB-02212,Bank Transfer,0
+SUB-02213,Credit Card,0
+SUB-02214,Credit Card,0
+SUB-02215,Auto-Pay / UPI,0
+SUB-02216,Bank Transfer,1
+SUB-02217,Auto-Pay / UPI,1
+SUB-02218,Auto-Pay / UPI,0
+SUB-02219,Manual Invoice,2
+SUB-02220,Auto-Pay / UPI,0
+SUB-02221,Auto-Pay / UPI,0
+SUB-02222,Auto-Pay / UPI,0
+SUB-02223,Credit Card,0
+SUB-02224,Bank Transfer,0
+SUB-02225,Credit Card,0
+SUB-02226,Credit Card,0
+SUB-02227,Bank Transfer,2
+SUB-02228,Auto-Pay / UPI,0
+SUB-02229,Manual Invoice,1
+SUB-02230,Bank Transfer,0
+SUB-02231,Bank Transfer,2
+SUB-02232,Manual Invoice,2
+SUB-02233,Auto-Pay / UPI,0
+SUB-02234,Auto-Pay / UPI,0
+SUB-02235,Auto-Pay / UPI,0
+SUB-02236,Bank Transfer,0
+SUB-02237,Manual Invoice,1
+SUB-02238,Manual Invoice,1
+SUB-02239,Bank Transfer,0
+SUB-02240,Bank Transfer,0
+SUB-02241,Manual Invoice,3
+SUB-02242,Auto-Pay / UPI,1
+SUB-02243,Auto-Pay / UPI,0
+SUB-02244,Auto-Pay / UPI,1
+SUB-02245,Auto-Pay / UPI,0
+SUB-02246,Auto-Pay / UPI,1
+SUB-02247,Manual Invoice,4
+SUB-02248,Bank Transfer,0
+SUB-02249,Auto-Pay / UPI,0
+SUB-02250,Auto-Pay / UPI,0
+SUB-02251,Manual Invoice,0
+SUB-02252,Credit Card,0
+SUB-02253,Manual Invoice,1
+SUB-02254,Manual Invoice,2
+SUB-02255,Bank Transfer,0
+SUB-02256,Bank Transfer,0
+SUB-02257,Credit Card,0
+SUB-02258,Auto-Pay / UPI,0
+SUB-02259,Manual Invoice,3
+SUB-02260,Credit Card,0
+SUB-02261,Credit Card,1
+SUB-02262,Auto-Pay / UPI,2
+SUB-02263,Credit Card,1
+SUB-02264,Auto-Pay / UPI,0
+SUB-02265,Credit Card,0
+SUB-02266,Credit Card,1
+SUB-02267,Bank Transfer,0
+SUB-02268,Manual Invoice,3
+SUB-02269,Manual Invoice,0
+SUB-02270,Auto-Pay / UPI,0
+SUB-02271,Credit Card,1
+SUB-02272,Credit Card,0
+SUB-02273,Auto-Pay / UPI,0
+SUB-02274,Manual Invoice,1
+SUB-02275,Credit Card,0
+SUB-02276,Credit Card,0
+SUB-02277,Bank Transfer,0
+SUB-02278,Credit Card,0
+SUB-02279,Auto-Pay / UPI,0
+SUB-02280,Auto-Pay / UPI,0
+SUB-02281,Bank Transfer,1
+SUB-02282,Auto-Pay / UPI,1
+SUB-02283,Manual Invoice,3
+SUB-02284,Credit Card,0
+SUB-02285,Auto-Pay / UPI,0
+SUB-02286,Credit Card,0
+SUB-02287,Auto-Pay / UPI,0
+SUB-02288,Credit Card,0
+SUB-02289,Credit Card,1
+SUB-02290,Bank Transfer,0
+SUB-02291,Auto-Pay / UPI,0
+SUB-02292,Auto-Pay / UPI,0
+SUB-02293,Auto-Pay / UPI,0
+SUB-02294,Auto-Pay / UPI,0
+SUB-02295,Manual Invoice,1
+SUB-02296,Bank Transfer,0
+SUB-02297,Credit Card,0
+SUB-02298,Manual Invoice,0
+SUB-02299,Credit Card,0
+SUB-02300,Manual Invoice,1
+SUB-02301,Credit Card,0
+SUB-02302,Bank Transfer,0
+SUB-02303,Credit Card,0
+SUB-02304,Auto-Pay / UPI,0
+SUB-02305,Bank Transfer,0
+SUB-02306,Bank Transfer,0
+SUB-02307,Manual Invoice,1
+SUB-02308,Auto-Pay / UPI,0
+SUB-02309,Credit Card,0
+SUB-02310,Credit Card,0
+SUB-02311,Credit Card,0
+SUB-02312,Auto-Pay / UPI,0
+SUB-02313,Bank Transfer,0
+SUB-02314,Auto-Pay / UPI,0
+SUB-02315,Auto-Pay / UPI,0
+SUB-02316,Auto-Pay / UPI,0
+SUB-02317,Auto-Pay / UPI,0
+SUB-02318,Credit Card,2
+SUB-02319,Auto-Pay / UPI,1
+SUB-02320,Credit Card,0
+SUB-02321,Manual Invoice,2
+SUB-02322,Auto-Pay / UPI,0
+SUB-02323,Credit Card,0
+SUB-02324,Credit Card,0
+SUB-02325,Auto-Pay / UPI,0
+SUB-02326,Auto-Pay / UPI,0
+SUB-02327,Manual Invoice,2
+SUB-02328,Auto-Pay / UPI,0
+SUB-02329,Auto-Pay / UPI,0
+SUB-02330,Manual Invoice,0
+SUB-02331,Bank Transfer,1
+SUB-02332,Auto-Pay / UPI,1
+SUB-02333,Credit Card,0
+SUB-02334,Manual Invoice,0
+SUB-02335,Manual Invoice,2
+SUB-02336,Auto-Pay / UPI,0
+SUB-02337,Manual Invoice,0
+SUB-02338,Credit Card,0
+SUB-02339,Credit Card,0
+SUB-02340,Credit Card,1
+SUB-02341,Auto-Pay / UPI,0
+SUB-02342,Manual Invoice,3
+SUB-02343,Bank Transfer,2
+SUB-02344,Credit Card,0
+SUB-02345,Manual Invoice,2
+SUB-02346,Auto-Pay / UPI,0
+SUB-02347,Auto-Pay / UPI,0
+SUB-02348,Auto-Pay / UPI,0
+SUB-02349,Bank Transfer,0
+SUB-02350,Auto-Pay / UPI,0
+SUB-02351,Auto-Pay / UPI,0
+SUB-02352,Auto-Pay / UPI,0
+SUB-02353,Bank Transfer,1
+SUB-02354,Manual Invoice,1
+SUB-02355,Credit Card,0
+SUB-02356,Credit Card,0
+SUB-02357,Auto-Pay / UPI,1
+SUB-02358,Bank Transfer,0
+SUB-02359,Manual Invoice,2
+SUB-02360,Credit Card,0
+SUB-02361,Auto-Pay / UPI,1
+SUB-02362,Auto-Pay / UPI,1
+SUB-02363,Auto-Pay / UPI,0
+SUB-02364,Auto-Pay / UPI,0
+SUB-02365,Credit Card,0
+SUB-02366,Auto-Pay / UPI,0
+SUB-02367,Auto-Pay / UPI,0
+SUB-02368,Auto-Pay / UPI,0
+SUB-02369,Credit Card,0
+SUB-02370,Credit Card,1
+SUB-02371,Auto-Pay / UPI,0
+SUB-02372,Credit Card,1
+SUB-02373,Credit Card,0
+SUB-02374,Credit Card,0
+SUB-02375,Credit Card,0
+SUB-02376,Credit Card,1
+SUB-02377,Auto-Pay / UPI,0
+SUB-02378,Auto-Pay / UPI,0
+SUB-02379,Bank Transfer,0
+SUB-02380,Credit Card,0
+SUB-02381,Manual Invoice,0
+SUB-02382,Credit Card,0
+SUB-02383,Credit Card,1
+SUB-02384,Auto-Pay / UPI,0
+SUB-02385,Auto-Pay / UPI,2
+SUB-02386,Auto-Pay / UPI,0
+SUB-02387,Auto-Pay / UPI,0
+SUB-02388,Auto-Pay / UPI,0
+SUB-02389,Auto-Pay / UPI,0
+SUB-02390,Manual Invoice,0
+SUB-02391,Manual Invoice,0
+SUB-02392,Auto-Pay / UPI,0
+SUB-02393,Manual Invoice,0
+SUB-02394,Bank Transfer,1
+SUB-02395,Manual Invoice,0
+SUB-02396,Auto-Pay / UPI,0
+SUB-02397,Auto-Pay / UPI,0
+SUB-02398,Credit Card,0
+SUB-02399,Auto-Pay / UPI,0
+SUB-02400,Auto-Pay / UPI,0
+SUB-02401,Credit Card,2
+SUB-02402,Bank Transfer,1
+SUB-02403,Auto-Pay / UPI,2
+SUB-02404,Credit Card,0
+SUB-02405,Credit Card,0
+SUB-02406,Credit Card,0
+SUB-02407,Credit Card,1
+SUB-02408,Auto-Pay / UPI,0
+SUB-02409,Credit Card,1
+SUB-02410,Credit Card,0
+SUB-02411,Manual Invoice,1
+SUB-02412,Credit Card,0
+SUB-02413,Bank Transfer,0
+SUB-02414,Bank Transfer,0
+SUB-02415,Manual Invoice,2
+SUB-02416,Manual Invoice,1
+SUB-02417,Auto-Pay / UPI,0
+SUB-02418,Credit Card,0
+SUB-02419,Credit Card,0
+SUB-02420,Bank Transfer,0
+SUB-02421,Manual Invoice,2
+SUB-02422,Manual Invoice,1
+SUB-02423,Auto-Pay / UPI,0
+SUB-02424,Bank Transfer,0
+SUB-02425,Manual Invoice,1
+SUB-02426,Bank Transfer,0
+SUB-02427,Auto-Pay / UPI,0
+SUB-02428,Auto-Pay / UPI,1
+SUB-02429,Bank Transfer,0
+SUB-02430,Credit Card,0
+SUB-02431,Auto-Pay / UPI,0
+SUB-02432,Bank Transfer,1
+SUB-02433,Credit Card,3
+SUB-02434,Credit Card,0
+SUB-02435,Auto-Pay / UPI,0
+SUB-02436,Credit Card,1
+SUB-02437,Auto-Pay / UPI,0
+SUB-02438,Manual Invoice,0
+SUB-02439,Auto-Pay / UPI,1
+SUB-02440,Auto-Pay / UPI,0
+SUB-02441,Auto-Pay / UPI,0
+SUB-02442,Auto-Pay / UPI,1
+SUB-02443,Auto-Pay / UPI,0
+SUB-02444,Bank Transfer,0
+SUB-02445,Auto-Pay / UPI,0
+SUB-02446,Credit Card,0
+SUB-02447,Credit Card,0
+SUB-02448,Auto-Pay / UPI,0
+SUB-02449,Auto-Pay / UPI,0
+SUB-02450,Auto-Pay / UPI,0
+SUB-02451,Auto-Pay / UPI,1
+SUB-02452,Manual Invoice,1
+SUB-02453,Auto-Pay / UPI,0
+SUB-02454,Auto-Pay / UPI,0
+SUB-02455,Bank Transfer,0
+SUB-02456,Credit Card,0
+SUB-02457,Auto-Pay / UPI,1
+SUB-02458,Auto-Pay / UPI,0
+SUB-02459,Credit Card,0
+SUB-02460,Credit Card,1
+SUB-02461,Credit Card,1
+SUB-02462,Auto-Pay / UPI,0
+SUB-02463,Bank Transfer,0
+SUB-02464,Auto-Pay / UPI,0
+SUB-02465,Auto-Pay / UPI,0
+SUB-02466,Auto-Pay / UPI,2
+SUB-02467,Auto-Pay / UPI,0
+SUB-02468,Auto-Pay / UPI,1
+SUB-02469,Bank Transfer,0
+SUB-02470,Bank Transfer,0
+SUB-02471,Auto-Pay / UPI,0
+SUB-02472,Bank Transfer,0
+SUB-02473,Bank Transfer,0
+SUB-02474,Credit Card,0
+SUB-02475,Credit Card,0
+SUB-02476,Manual Invoice,2
+SUB-02477,Auto-Pay / UPI,0
+SUB-02478,Credit Card,1
+SUB-02479,Bank Transfer,0
+SUB-02480,Manual Invoice,1
+SUB-02481,Credit Card,0
+SUB-02482,Credit Card,0
+SUB-02483,Bank Transfer,0
+SUB-02484,Auto-Pay / UPI,0
+SUB-02485,Bank Transfer,1
+SUB-02486,Manual Invoice,3
+SUB-02487,Auto-Pay / UPI,1
+SUB-02488,Manual Invoice,4
+SUB-02489,Auto-Pay / UPI,0
+SUB-02490,Manual Invoice,0
+SUB-02491,Credit Card,0
+SUB-02492,Auto-Pay / UPI,1
+SUB-02493,Credit Card,0
+SUB-02494,Auto-Pay / UPI,0
+SUB-02495,Auto-Pay / UPI,0
+SUB-02496,Auto-Pay / UPI,0
+SUB-02497,Bank Transfer,0
+SUB-02498,Bank Transfer,0
+SUB-02499,Auto-Pay / UPI,0
+SUB-02500,Credit Card,0
+SUB-02501,Auto-Pay / UPI,1
+SUB-02502,Auto-Pay / UPI,1
+SUB-02503,Credit Card,0
+SUB-02504,Auto-Pay / UPI,1
+SUB-02505,Manual Invoice,2
+SUB-02506,Credit Card,0
+SUB-02507,Credit Card,0
+SUB-02508,Credit Card,1
+SUB-02509,Manual Invoice,0
+SUB-02510,Auto-Pay / UPI,1
+SUB-02511,Credit Card,0
+SUB-02512,Auto-Pay / UPI,0
+SUB-02513,Bank Transfer,1
+SUB-02514,Bank Transfer,0
+SUB-02515,Credit Card,0
+SUB-02516,Credit Card,0
+SUB-02517,Manual Invoice,0
+SUB-02518,Auto-Pay / UPI,0
+SUB-02519,Manual Invoice,2
+SUB-02520,Credit Card,0
+SUB-02521,Auto-Pay / UPI,2
+SUB-02522,Credit Card,0
+SUB-02523,Bank Transfer,0
+SUB-02524,Credit Card,0
+SUB-02525,Auto-Pay / UPI,0
+SUB-02526,Auto-Pay / UPI,0
+SUB-02527,Auto-Pay / UPI,0
+SUB-02528,Credit Card,0
+SUB-02529,Auto-Pay / UPI,2
+SUB-02530,Credit Card,0
+SUB-02531,Auto-Pay / UPI,0
+SUB-02532,Credit Card,0
+SUB-02533,Manual Invoice,2
+SUB-02534,Auto-Pay / UPI,0
+SUB-02535,Auto-Pay / UPI,0
+SUB-02536,Credit Card,0
+SUB-02537,Credit Card,0
+SUB-02538,Bank Transfer,0
+SUB-02539,Credit Card,0
+SUB-02540,Credit Card,0
+SUB-02541,Manual Invoice,3
+SUB-02542,Manual Invoice,2
+SUB-02543,Credit Card,1
+SUB-02544,Auto-Pay / UPI,0
+SUB-02545,Credit Card,2
+SUB-02546,Bank Transfer,0
+SUB-02547,Bank Transfer,0
+SUB-02548,Credit Card,0
+SUB-02549,Bank Transfer,1
+SUB-02550,Auto-Pay / UPI,1
+SUB-02551,Auto-Pay / UPI,1
+SUB-02552,Bank Transfer,0
+SUB-02553,Auto-Pay / UPI,0
+SUB-02554,Credit Card,0
+SUB-02555,Auto-Pay / UPI,0
+SUB-02556,Auto-Pay / UPI,1
+SUB-02557,Auto-Pay / UPI,1
+SUB-02558,Credit Card,1
+SUB-02559,Manual Invoice,0
+SUB-02560,Auto-Pay / UPI,0
+SUB-02561,Auto-Pay / UPI,0
+SUB-02562,Manual Invoice,0
+SUB-02563,Auto-Pay / UPI,0
+SUB-02564,Manual Invoice,0
+SUB-02565,Auto-Pay / UPI,0
+SUB-02566,Credit Card,0
+SUB-02567,Auto-Pay / UPI,0
+SUB-02568,Credit Card,1
+SUB-02569,Credit Card,2
+SUB-02570,Manual Invoice,1
+SUB-02571,Credit Card,0
+SUB-02572,Auto-Pay / UPI,1
+SUB-02573,Bank Transfer,0
+SUB-02574,Manual Invoice,0
+SUB-02575,Auto-Pay / UPI,0
+SUB-02576,Auto-Pay / UPI,2
+SUB-02577,Credit Card,0
+SUB-02578,Credit Card,1
+SUB-02579,Credit Card,0
+SUB-02580,Bank Transfer,0
+SUB-02581,Credit Card,0
+SUB-02582,Auto-Pay / UPI,0
+SUB-02583,Credit Card,0
+SUB-02584,Credit Card,0
+SUB-02585,Credit Card,1
+SUB-02586,Credit Card,1
+SUB-02587,Bank Transfer,0
+SUB-02588,Credit Card,2
+SUB-02589,Auto-Pay / UPI,2
+SUB-02590,Auto-Pay / UPI,0
+SUB-02591,Auto-Pay / UPI,0
+SUB-02592,Bank Transfer,0
+SUB-02593,Manual Invoice,1
+SUB-02594,Auto-Pay / UPI,0
+SUB-02595,Auto-Pay / UPI,0
+SUB-02596,Auto-Pay / UPI,0
+SUB-02597,Credit Card,0
+SUB-02598,Auto-Pay / UPI,0
+SUB-02599,Bank Transfer,0
+SUB-02600,Auto-Pay / UPI,0
+SUB-02601,Bank Transfer,0
+SUB-02602,Auto-Pay / UPI,0
+SUB-02603,Credit Card,0
+SUB-02604,Credit Card,0
+SUB-02605,Credit Card,0
+SUB-02606,Credit Card,0
+SUB-02607,Auto-Pay / UPI,1
+SUB-02608,Credit Card,0
+SUB-02609,Credit Card,0
+SUB-02610,Credit Card,3
+SUB-02611,Bank Transfer,0
+SUB-02612,Auto-Pay / UPI,1
+SUB-02613,Manual Invoice,0
+SUB-02614,Auto-Pay / UPI,0
+SUB-02615,Auto-Pay / UPI,1
+SUB-02616,Bank Transfer,0
+SUB-02617,Manual Invoice,0
+SUB-02618,Credit Card,3
+SUB-02619,Auto-Pay / UPI,1
+SUB-02620,Credit Card,0
+SUB-02621,Auto-Pay / UPI,1
+SUB-02622,Manual Invoice,2
+SUB-02623,Bank Transfer,0
+SUB-02624,Bank Transfer,0
+SUB-02625,Credit Card,1
+SUB-02626,Credit Card,0
+SUB-02627,Manual Invoice,1
+SUB-02628,Auto-Pay / UPI,0
+SUB-02629,Manual Invoice,0
+SUB-02630,Auto-Pay / UPI,0
+SUB-02631,Credit Card,0
+SUB-02632,Credit Card,1
+SUB-02633,Manual Invoice,1
+SUB-02634,Credit Card,1
+SUB-02635,Manual Invoice,2
+SUB-02636,Auto-Pay / UPI,0
+SUB-02637,Credit Card,1
+SUB-02638,Auto-Pay / UPI,0
+SUB-02639,Auto-Pay / UPI,1
+SUB-02640,Auto-Pay / UPI,0
+SUB-02641,Bank Transfer,0
+SUB-02642,Bank Transfer,0
+SUB-02643,Manual Invoice,0
+SUB-02644,Bank Transfer,0
+SUB-02645,Credit Card,1
+SUB-02646,Manual Invoice,3
+SUB-02647,Bank Transfer,0
+SUB-02648,Credit Card,0
+SUB-02649,Manual Invoice,1
+SUB-02650,Credit Card,0
+SUB-02651,Auto-Pay / UPI,0
+SUB-02652,Auto-Pay / UPI,1
+SUB-02653,Bank Transfer,0
+SUB-02654,Auto-Pay / UPI,0
+SUB-02655,Auto-Pay / UPI,0
+SUB-02656,Auto-Pay / UPI,0
+SUB-02657,Bank Transfer,0
+SUB-02658,Credit Card,0
+SUB-02659,Bank Transfer,0
+SUB-02660,Auto-Pay / UPI,0
+SUB-02661,Credit Card,1
+SUB-02662,Bank Transfer,0
+SUB-02663,Auto-Pay / UPI,0
+SUB-02664,Bank Transfer,0
+SUB-02665,Credit Card,1
+SUB-02666,Auto-Pay / UPI,0
+SUB-02667,Auto-Pay / UPI,0
+SUB-02668,Auto-Pay / UPI,1
+SUB-02669,Auto-Pay / UPI,0
+SUB-02670,Bank Transfer,1
+SUB-02671,Auto-Pay / UPI,1
+SUB-02672,Credit Card,1
+SUB-02673,Auto-Pay / UPI,0
+SUB-02674,Auto-Pay / UPI,0
+SUB-02675,Auto-Pay / UPI,0
+SUB-02676,Manual Invoice,1
+SUB-02677,Auto-Pay / UPI,0
+SUB-02678,Manual Invoice,2
+SUB-02679,Auto-Pay / UPI,0
+SUB-02680,Credit Card,0
+SUB-02681,Auto-Pay / UPI,0
+SUB-02682,Bank Transfer,0
+SUB-02683,Credit Card,0
+SUB-02684,Auto-Pay / UPI,0
+SUB-02685,Auto-Pay / UPI,1
+SUB-02686,Credit Card,0
+SUB-02687,Bank Transfer,0
+SUB-02688,Credit Card,1
+SUB-02689,Auto-Pay / UPI,0
+SUB-02690,Bank Transfer,1
+SUB-02691,Bank Transfer,1
+SUB-02692,Auto-Pay / UPI,0
+SUB-02693,Manual Invoice,1
+SUB-02694,Bank Transfer,0
+SUB-02695,Auto-Pay / UPI,0
+SUB-02696,Manual Invoice,3
+SUB-02697,Bank Transfer,0
+SUB-02698,Auto-Pay / UPI,0
+SUB-02699,Auto-Pay / UPI,1
+SUB-02700,Manual Invoice,1
+SUB-02701,Bank Transfer,0
+SUB-02702,Manual Invoice,1
+SUB-02703,Auto-Pay / UPI,1
+SUB-02704,Credit Card,2
+SUB-02705,Bank Transfer,0
+SUB-02706,Manual Invoice,2
+SUB-02707,Auto-Pay / UPI,0
+SUB-02708,Auto-Pay / UPI,0
+SUB-02709,Manual Invoice,3
+SUB-02710,Credit Card,1
+SUB-02711,Auto-Pay / UPI,0
+SUB-02712,Credit Card,0
+SUB-02713,Manual Invoice,2
+SUB-02714,Bank Transfer,0
+SUB-02715,Auto-Pay / UPI,0
+SUB-02716,Auto-Pay / UPI,0
+SUB-02717,Auto-Pay / UPI,0
+SUB-02718,Manual Invoice,0
+SUB-02719,Auto-Pay / UPI,2
+SUB-02720,Bank Transfer,0
+SUB-02721,Credit Card,1
+SUB-02722,Auto-Pay / UPI,0
+SUB-02723,Auto-Pay / UPI,0
+SUB-02724,Credit Card,0
+SUB-02725,Credit Card,0
+SUB-02726,Bank Transfer,0
+SUB-02727,Auto-Pay / UPI,0
+SUB-02728,Credit Card,0
+SUB-02729,Auto-Pay / UPI,0
+SUB-02730,Auto-Pay / UPI,0
+SUB-02731,Auto-Pay / UPI,0
+SUB-02732,Auto-Pay / UPI,0
+SUB-02733,Credit Card,0
+SUB-02734,Credit Card,0
+SUB-02735,Auto-Pay / UPI,0
+SUB-02736,Credit Card,0
+SUB-02737,Manual Invoice,4
+SUB-02738,Auto-Pay / UPI,0
+SUB-02739,Auto-Pay / UPI,1
+SUB-02740,Auto-Pay / UPI,2
+SUB-02741,Manual Invoice,3
+SUB-02742,Auto-Pay / UPI,0
+SUB-02743,Manual Invoice,1
+SUB-02744,Manual Invoice,0
+SUB-02745,Credit Card,0
+SUB-02746,Manual Invoice,0
+SUB-02747,Auto-Pay / UPI,0
+SUB-02748,Auto-Pay / UPI,0
+SUB-02749,Credit Card,0
+SUB-02750,Credit Card,0
+SUB-02751,Bank Transfer,0
+SUB-02752,Auto-Pay / UPI,1
+SUB-02753,Auto-Pay / UPI,0
+SUB-02754,Credit Card,0
+SUB-02755,Auto-Pay / UPI,0
+SUB-02756,Credit Card,0
+SUB-02757,Credit Card,0
+SUB-02758,Auto-Pay / UPI,1
+SUB-02759,Bank Transfer,0
+SUB-02760,Credit Card,0
+SUB-02761,Manual Invoice,2
+SUB-02762,Bank Transfer,0
+SUB-02763,Manual Invoice,1
+SUB-02764,Auto-Pay / UPI,0
+SUB-02765,Auto-Pay / UPI,0
+SUB-02766,Manual Invoice,1
+SUB-02767,Credit Card,0
+SUB-02768,Auto-Pay / UPI,1
+SUB-02769,Bank Transfer,0
+SUB-02770,Credit Card,0
+SUB-02771,Credit Card,0
+SUB-02772,Auto-Pay / UPI,0
+SUB-02773,Manual Invoice,3
+SUB-02774,Bank Transfer,0
+SUB-02775,Manual Invoice,1
+SUB-02776,Auto-Pay / UPI,0
+SUB-02777,Manual Invoice,1
+SUB-02778,Auto-Pay / UPI,0
+SUB-02779,Auto-Pay / UPI,0
+SUB-02780,Auto-Pay / UPI,1
+SUB-02781,Auto-Pay / UPI,1
+SUB-02782,Bank Transfer,0
+SUB-02783,Credit Card,0
+SUB-02784,Auto-Pay / UPI,0
+SUB-02785,Auto-Pay / UPI,1
+SUB-02786,Auto-Pay / UPI,0
+SUB-02787,Auto-Pay / UPI,0
+SUB-02788,Manual Invoice,0
+SUB-02789,Bank Transfer,0
+SUB-02790,Auto-Pay / UPI,0
+SUB-02791,Auto-Pay / UPI,0
+SUB-02792,Auto-Pay / UPI,0
+SUB-02793,Auto-Pay / UPI,0
+SUB-02794,Auto-Pay / UPI,0
+SUB-02795,Bank Transfer,0
+SUB-02796,Credit Card,0
+SUB-02797,Bank Transfer,0
+SUB-02798,Credit Card,0
+SUB-02799,Auto-Pay / UPI,0
+SUB-02800,Auto-Pay / UPI,0
+SUB-02801,Credit Card,0
+SUB-02802,Auto-Pay / UPI,0
+SUB-02803,Manual Invoice,2
+SUB-02804,Manual Invoice,1
+SUB-02805,Bank Transfer,0
+SUB-02806,Credit Card,0
+SUB-02807,Auto-Pay / UPI,0
+SUB-02808,Bank Transfer,0
+SUB-02809,Auto-Pay / UPI,0
+SUB-02810,Credit Card,0
+SUB-02811,Auto-Pay / UPI,0
+SUB-02812,Auto-Pay / UPI,0
+SUB-02813,Credit Card,0
+SUB-02814,Auto-Pay / UPI,0
+SUB-02815,Auto-Pay / UPI,0
+SUB-02816,Bank Transfer,0
+SUB-02817,Auto-Pay / UPI,0
+SUB-02818,Credit Card,0
+SUB-02819,Manual Invoice,1
+SUB-02820,Credit Card,0
+SUB-02821,Manual Invoice,0
+SUB-02822,Credit Card,1
+SUB-02823,Manual Invoice,3
+SUB-02824,Auto-Pay / UPI,0
+SUB-02825,Credit Card,0
+SUB-02826,Bank Transfer,0
+SUB-02827,Bank Transfer,0
+SUB-02828,Auto-Pay / UPI,0
+SUB-02829,Auto-Pay / UPI,0
+SUB-02830,Auto-Pay / UPI,0
+SUB-02831,Auto-Pay / UPI,0
+SUB-02832,Auto-Pay / UPI,0
+SUB-02833,Bank Transfer,0
+SUB-02834,Auto-Pay / UPI,0
+SUB-02835,Bank Transfer,0
+SUB-02836,Auto-Pay / UPI,0
+SUB-02837,Credit Card,0
+SUB-02838,Bank Transfer,1
+SUB-02839,Credit Card,0
+SUB-02840,Manual Invoice,3
+SUB-02841,Bank Transfer,0
+SUB-02842,Credit Card,0
+SUB-02843,Bank Transfer,0
+SUB-02844,Bank Transfer,0
+SUB-02845,Credit Card,1
+SUB-02846,Auto-Pay / UPI,0
+SUB-02847,Credit Card,0
+SUB-02848,Auto-Pay / UPI,1
+SUB-02849,Manual Invoice,0
+SUB-02850,Auto-Pay / UPI,1
+SUB-02851,Credit Card,0
+SUB-02852,Manual Invoice,3
+SUB-02853,Auto-Pay / UPI,0
+SUB-02854,Credit Card,0
+SUB-02855,Bank Transfer,0
+SUB-02856,Credit Card,1
+SUB-02857,Auto-Pay / UPI,1
+SUB-02858,Credit Card,0
+SUB-02859,Auto-Pay / UPI,0
+SUB-02860,Credit Card,1
+SUB-02861,Auto-Pay / UPI,1
+SUB-02862,Manual Invoice,4
+SUB-02863,Auto-Pay / UPI,1
+SUB-02864,Credit Card,0
+SUB-02865,Auto-Pay / UPI,2
+SUB-02866,Credit Card,0
+SUB-02867,Credit Card,0
+SUB-02868,Bank Transfer,0
+SUB-02869,Manual Invoice,0
+SUB-02870,Credit Card,0
+SUB-02871,Auto-Pay / UPI,0
+SUB-02872,Manual Invoice,2
+SUB-02873,Auto-Pay / UPI,0
+SUB-02874,Auto-Pay / UPI,1
+SUB-02875,Credit Card,0
+SUB-02876,Auto-Pay / UPI,0
+SUB-02877,Auto-Pay / UPI,1
+SUB-02878,Manual Invoice,0
+SUB-02879,Credit Card,0
+SUB-02880,Auto-Pay / UPI,1
+SUB-02881,Auto-Pay / UPI,0
+SUB-02882,Bank Transfer,0
+SUB-02883,Auto-Pay / UPI,0
+SUB-02884,Credit Card,0
+SUB-02885,Manual Invoice,0
+SUB-02886,Bank Transfer,1
+SUB-02887,Auto-Pay / UPI,0
+SUB-02888,Credit Card,0
+SUB-02889,Manual Invoice,0
+SUB-02890,Auto-Pay / UPI,1
+SUB-02891,Bank Transfer,1
+SUB-02892,Auto-Pay / UPI,0
+SUB-02893,Credit Card,1
+SUB-02894,Manual Invoice,0
+SUB-02895,Bank Transfer,1
+SUB-02896,Auto-Pay / UPI,0
+SUB-02897,Auto-Pay / UPI,0
+SUB-02898,Auto-Pay / UPI,0
+SUB-02899,Credit Card,0
+SUB-02900,Auto-Pay / UPI,0
+SUB-02901,Credit Card,0
+SUB-02902,Auto-Pay / UPI,0
+SUB-02903,Auto-Pay / UPI,1
+SUB-02904,Manual Invoice,0
+SUB-02905,Auto-Pay / UPI,0
+SUB-02906,Credit Card,0
+SUB-02907,Credit Card,0
+SUB-02908,Bank Transfer,0
+SUB-02909,Credit Card,0
+SUB-02910,Credit Card,0
+SUB-02911,Bank Transfer,0
+SUB-02912,Bank Transfer,0
+SUB-02913,Auto-Pay / UPI,0
+SUB-02914,Auto-Pay / UPI,1
+SUB-02915,Bank Transfer,0
+SUB-02916,Manual Invoice,1
+SUB-02917,Auto-Pay / UPI,1
+SUB-02918,Credit Card,1
+SUB-02919,Bank Transfer,0
+SUB-02920,Credit Card,1
+SUB-02921,Manual Invoice,0
+SUB-02922,Credit Card,0
+SUB-02923,Auto-Pay / UPI,0
+SUB-02924,Manual Invoice,3
+SUB-02925,Credit Card,1
+SUB-02926,Bank Transfer,0
+SUB-02927,Credit Card,0
+SUB-02928,Manual Invoice,2
+SUB-02929,Auto-Pay / UPI,2
+SUB-02930,Credit Card,0
+SUB-02931,Auto-Pay / UPI,0
+SUB-02932,Manual Invoice,2
+SUB-02933,Manual Invoice,0
+SUB-02934,Bank Transfer,0
+SUB-02935,Credit Card,1
+SUB-02936,Credit Card,0
+SUB-02937,Auto-Pay / UPI,0
+SUB-02938,Credit Card,1
+SUB-02939,Credit Card,0
+SUB-02940,Manual Invoice,0
+SUB-02941,Credit Card,0
+SUB-02942,Manual Invoice,3
+SUB-02943,Credit Card,0
+SUB-02944,Credit Card,0
+SUB-02945,Auto-Pay / UPI,0
+SUB-02946,Auto-Pay / UPI,0
+SUB-02947,Credit Card,0
+SUB-02948,Manual Invoice,0
+SUB-02949,Credit Card,0
+SUB-02950,Credit Card,0
+SUB-02951,Credit Card,0
+SUB-02952,Credit Card,0
+SUB-02953,Bank Transfer,0
+SUB-02954,Credit Card,0
+SUB-02955,Auto-Pay / UPI,0
+SUB-02956,Auto-Pay / UPI,0
+SUB-02957,Bank Transfer,0
+SUB-02958,Bank Transfer,0
+SUB-02959,Auto-Pay / UPI,0
+SUB-02960,Manual Invoice,1
+SUB-02961,Manual Invoice,1
+SUB-02962,Credit Card,0
+SUB-02963,Manual Invoice,2
+SUB-02964,Bank Transfer,1
+SUB-02965,Auto-Pay / UPI,2
+SUB-02966,Manual Invoice,1
+SUB-02967,Bank Transfer,0
+SUB-02968,Credit Card,0
+SUB-02969,Bank Transfer,1
+SUB-02970,Auto-Pay / UPI,0
+SUB-02971,Auto-Pay / UPI,0
+SUB-02972,Bank Transfer,0
+SUB-02973,Manual Invoice,4
+SUB-02974,Auto-Pay / UPI,1
+SUB-02975,Bank Transfer,0
+SUB-02976,Auto-Pay / UPI,0
+SUB-02977,Manual Invoice,0
+SUB-02978,Credit Card,0
+SUB-02979,Credit Card,0
+SUB-02980,Credit Card,0
+SUB-02981,Manual Invoice,1
+SUB-02982,Credit Card,0
+SUB-02983,Auto-Pay / UPI,0
+SUB-02984,Auto-Pay / UPI,1
+SUB-02985,Credit Card,0
+SUB-02986,Auto-Pay / UPI,1
+SUB-02987,Auto-Pay / UPI,0
+SUB-02988,Manual Invoice,0
+SUB-02989,Bank Transfer,0
+SUB-02990,Bank Transfer,0
+SUB-02991,Credit Card,0
+SUB-02992,Bank Transfer,0
+SUB-02993,Bank Transfer,0
+SUB-02994,Auto-Pay / UPI,1
+SUB-02995,Bank Transfer,0
+SUB-02996,Auto-Pay / UPI,0
+SUB-02997,Manual Invoice,2
+SUB-02998,Credit Card,3
+SUB-02999,Auto-Pay / UPI,0
+SUB-03000,Auto-Pay / UPI,0
+SUB-03001,Credit Card,0
+SUB-03002,Credit Card,0
+SUB-03003,Credit Card,0
+SUB-03004,Auto-Pay / UPI,0
+SUB-03005,Credit Card,0
+SUB-03006,Auto-Pay / UPI,0
+SUB-03007,Auto-Pay / UPI,1
+SUB-03008,Credit Card,0
+SUB-03009,Credit Card,0
+SUB-03010,Auto-Pay / UPI,0
+SUB-03011,Credit Card,0
+SUB-03012,Auto-Pay / UPI,1
+SUB-03013,Credit Card,0
+SUB-03014,Auto-Pay / UPI,2
+SUB-03015,Bank Transfer,0
+SUB-03016,Manual Invoice,3
+SUB-03017,Manual Invoice,0
+SUB-03018,Auto-Pay / UPI,0
+SUB-03019,Bank Transfer,0
+SUB-03020,Credit Card,0
+SUB-03021,Credit Card,0
+SUB-03022,Auto-Pay / UPI,0
+SUB-03023,Credit Card,0
+SUB-03024,Bank Transfer,0
+SUB-03025,Auto-Pay / UPI,1
+SUB-03026,Auto-Pay / UPI,0
+SUB-03027,Credit Card,0
+SUB-03028,Bank Transfer,1
+SUB-03029,Auto-Pay / UPI,1
+SUB-03030,Manual Invoice,0
+SUB-03031,Credit Card,1
+SUB-03032,Credit Card,0
+SUB-03033,Auto-Pay / UPI,0
+SUB-03034,Credit Card,1
+SUB-03035,Auto-Pay / UPI,0
+SUB-03036,Credit Card,0
+SUB-03037,Auto-Pay / UPI,0
+SUB-03038,Auto-Pay / UPI,0
+SUB-03039,Credit Card,0
+SUB-03040,Credit Card,0
+SUB-03041,Credit Card,0
+SUB-03042,Credit Card,0
+SUB-03043,Manual Invoice,0
+SUB-03044,Bank Transfer,1
+SUB-03045,Manual Invoice,1
+SUB-03046,Auto-Pay / UPI,1
+SUB-03047,Credit Card,1
+SUB-03048,Credit Card,0
+SUB-03049,Manual Invoice,0
+SUB-03050,Auto-Pay / UPI,0
+SUB-03051,Auto-Pay / UPI,0
+SUB-03052,Credit Card,0
+SUB-03053,Auto-Pay / UPI,0
+SUB-03054,Manual Invoice,1
+SUB-03055,Credit Card,0
+SUB-03056,Credit Card,0
+SUB-03057,Auto-Pay / UPI,0
+SUB-03058,Credit Card,0
+SUB-03059,Auto-Pay / UPI,1
+SUB-03060,Auto-Pay / UPI,0
+SUB-03061,Auto-Pay / UPI,0
+SUB-03062,Auto-Pay / UPI,0
+SUB-03063,Manual Invoice,2
+SUB-03064,Bank Transfer,0
+SUB-03065,Auto-Pay / UPI,0
+SUB-03066,Auto-Pay / UPI,0
+SUB-03067,Bank Transfer,0
+SUB-03068,Credit Card,0
+SUB-03069,Credit Card,0
+SUB-03070,Credit Card,0
+SUB-03071,Credit Card,0
+SUB-03072,Auto-Pay / UPI,0
+SUB-03073,Auto-Pay / UPI,1
+SUB-03074,Credit Card,2
+SUB-03075,Manual Invoice,1
+SUB-03076,Credit Card,2
+SUB-03077,Auto-Pay / UPI,0
+SUB-03078,Bank Transfer,1
+SUB-03079,Bank Transfer,0
+SUB-03080,Bank Transfer,1
+SUB-03081,Manual Invoice,1
+SUB-03082,Auto-Pay / UPI,0
+SUB-03083,Auto-Pay / UPI,1
+SUB-03084,Credit Card,0
+SUB-03085,Auto-Pay / UPI,0
+SUB-03086,Auto-Pay / UPI,0
+SUB-03087,Auto-Pay / UPI,1
+SUB-03088,Credit Card,0
+SUB-03089,Auto-Pay / UPI,0
+SUB-03090,Manual Invoice,2
+SUB-03091,Auto-Pay / UPI,0
+SUB-03092,Bank Transfer,0
+SUB-03093,Credit Card,0
+SUB-03094,Credit Card,0
+SUB-03095,Manual Invoice,0
+SUB-03096,Bank Transfer,1
+SUB-03097,Manual Invoice,2
+SUB-03098,Credit Card,1
+SUB-03099,Auto-Pay / UPI,0
+SUB-03100,Auto-Pay / UPI,0
+SUB-03101,Credit Card,0
+SUB-03102,Auto-Pay / UPI,0
+SUB-03103,Manual Invoice,2
+SUB-03104,Auto-Pay / UPI,0
+SUB-03105,Credit Card,0
+SUB-03106,Manual Invoice,1
+SUB-03107,Credit Card,0
+SUB-03108,Credit Card,0
+SUB-03109,Manual Invoice,0
+SUB-03110,Bank Transfer,0
+SUB-03111,Auto-Pay / UPI,0
+SUB-03112,Manual Invoice,1
+SUB-03113,Credit Card,1
+SUB-03114,Auto-Pay / UPI,0
+SUB-03115,Credit Card,0
+SUB-03116,Credit Card,0
+SUB-03117,Auto-Pay / UPI,0
+SUB-03118,Auto-Pay / UPI,0
+SUB-03119,Bank Transfer,1
+SUB-03120,Credit Card,0
+SUB-03121,Auto-Pay / UPI,0
+SUB-03122,Bank Transfer,1
+SUB-03123,Bank Transfer,1
+SUB-03124,Auto-Pay / UPI,0
+SUB-03125,Manual Invoice,0
+SUB-03126,Manual Invoice,2
+SUB-03127,Bank Transfer,1
+SUB-03128,Auto-Pay / UPI,0
+SUB-03129,Manual Invoice,1
+SUB-03130,Auto-Pay / UPI,0
+SUB-03131,Manual Invoice,0
+SUB-03132,Credit Card,0
+SUB-03133,Manual Invoice,3
+SUB-03134,Manual Invoice,1
+SUB-03135,Credit Card,0
+SUB-03136,Bank Transfer,0
+SUB-03137,Auto-Pay / UPI,0
+SUB-03138,Manual Invoice,0
+SUB-03139,Auto-Pay / UPI,0
+SUB-03140,Auto-Pay / UPI,0
+SUB-03141,Auto-Pay / UPI,0
+SUB-03142,Auto-Pay / UPI,0
+SUB-03143,Auto-Pay / UPI,1
+SUB-03144,Credit Card,0
+SUB-03145,Manual Invoice,0
+SUB-03146,Credit Card,4
+SUB-03147,Bank Transfer,0
+SUB-03148,Credit Card,0
+SUB-03149,Credit Card,0
+SUB-03150,Credit Card,0
+SUB-03151,Auto-Pay / UPI,0
+SUB-03152,Auto-Pay / UPI,0
+SUB-03153,Bank Transfer,0
+SUB-03154,Auto-Pay / UPI,0
+SUB-03155,Manual Invoice,2
+SUB-03156,Credit Card,0
+SUB-03157,Manual Invoice,0
+SUB-03158,Auto-Pay / UPI,0
+SUB-03159,Auto-Pay / UPI,0
+SUB-03160,Manual Invoice,0
+SUB-03161,Auto-Pay / UPI,1
+SUB-03162,Credit Card,1
+SUB-03163,Auto-Pay / UPI,0
+SUB-03164,Bank Transfer,0
+SUB-03165,Credit Card,0
+SUB-03166,Manual Invoice,0
+SUB-03167,Auto-Pay / UPI,0
+SUB-03168,Auto-Pay / UPI,1
+SUB-03169,Manual Invoice,4
+SUB-03170,Credit Card,1
+SUB-03171,Bank Transfer,1
+SUB-03172,Auto-Pay / UPI,0
+SUB-03173,Manual Invoice,0
+SUB-03174,Auto-Pay / UPI,0
+SUB-03175,Auto-Pay / UPI,0
+SUB-03176,Bank Transfer,1
+SUB-03177,Credit Card,0
+SUB-03178,Manual Invoice,1
+SUB-03179,Bank Transfer,0
+SUB-03180,Manual Invoice,2
+SUB-03181,Credit Card,1
+SUB-03182,Bank Transfer,0
+SUB-03183,Credit Card,0
+SUB-03184,Credit Card,0
+SUB-03185,Auto-Pay / UPI,0
+SUB-03186,Credit Card,0
+SUB-03187,Bank Transfer,0
+SUB-03188,Auto-Pay / UPI,0
+SUB-03189,Credit Card,0
+SUB-03190,Manual Invoice,2
+SUB-03191,Manual Invoice,1
+SUB-03192,Credit Card,0
+SUB-03193,Bank Transfer,0
+SUB-03194,Bank Transfer,0
+SUB-03195,Auto-Pay / UPI,0
+SUB-03196,Credit Card,0
+SUB-03197,Auto-Pay / UPI,0
+SUB-03198,Credit Card,0
+SUB-03199,Auto-Pay / UPI,0
+SUB-03200,Auto-Pay / UPI,1
+SUB-03201,Auto-Pay / UPI,0
+SUB-03202,Manual Invoice,0
+SUB-03203,Auto-Pay / UPI,0
+SUB-03204,Auto-Pay / UPI,1
+SUB-03205,Credit Card,0
+SUB-03206,Bank Transfer,1
+SUB-03207,Bank Transfer,0
+SUB-03208,Auto-Pay / UPI,0
+SUB-03209,Bank Transfer,1
+SUB-03210,Bank Transfer,0
+SUB-03211,Bank Transfer,0
+SUB-03212,Bank Transfer,0
+SUB-03213,Bank Transfer,0
+SUB-03214,Credit Card,0
+SUB-03215,Bank Transfer,1
+SUB-03216,Manual Invoice,2
+SUB-03217,Auto-Pay / UPI,1
+SUB-03218,Credit Card,0
+SUB-03219,Credit Card,0
+SUB-03220,Credit Card,1
+SUB-03221,Auto-Pay / UPI,0
+SUB-03222,Credit Card,0
+SUB-03223,Bank Transfer,0
+SUB-03224,Auto-Pay / UPI,0
+SUB-03225,Credit Card,1
+SUB-03226,Credit Card,0
+SUB-03227,Manual Invoice,0
+SUB-03228,Manual Invoice,4
+SUB-03229,Credit Card,0
+SUB-03230,Auto-Pay / UPI,0
+SUB-03231,Manual Invoice,1
+SUB-03232,Credit Card,0
+SUB-03233,Auto-Pay / UPI,0
+SUB-03234,Credit Card,1
+SUB-03235,Auto-Pay / UPI,0
+SUB-03236,Auto-Pay / UPI,0
+SUB-03237,Credit Card,0
+SUB-03238,Credit Card,0
+SUB-03239,Manual Invoice,2
+SUB-03240,Auto-Pay / UPI,0
+SUB-03241,Bank Transfer,0
+SUB-03242,Manual Invoice,2
+SUB-03243,Credit Card,0
+SUB-03244,Auto-Pay / UPI,0
+SUB-03245,Manual Invoice,2
+SUB-03246,Credit Card,0
+SUB-03247,Auto-Pay / UPI,0
+SUB-03248,Credit Card,0
+SUB-03249,Auto-Pay / UPI,0
+SUB-03250,Auto-Pay / UPI,0
+SUB-03251,Auto-Pay / UPI,0
+SUB-03252,Credit Card,1
+SUB-03253,Credit Card,1
+SUB-03254,Bank Transfer,1
+SUB-03255,Bank Transfer,0
+SUB-03256,Auto-Pay / UPI,0
+SUB-03257,Auto-Pay / UPI,0
+SUB-03258,Auto-Pay / UPI,0
+SUB-03259,Credit Card,0
+SUB-03260,Auto-Pay / UPI,0
+SUB-03261,Credit Card,0
+SUB-03262,Credit Card,1
+SUB-03263,Credit Card,0
+SUB-03264,Bank Transfer,0
+SUB-03265,Auto-Pay / UPI,1
+SUB-03266,Credit Card,0
+SUB-03267,Manual Invoice,1
+SUB-03268,Auto-Pay / UPI,0
+SUB-03269,Auto-Pay / UPI,0
+SUB-03270,Bank Transfer,0
+SUB-03271,Credit Card,0
+SUB-03272,Auto-Pay / UPI,1
+SUB-03273,Manual Invoice,1
+SUB-03274,Manual Invoice,1
+SUB-03275,Manual Invoice,0
+SUB-03276,Credit Card,0
+SUB-03277,Auto-Pay / UPI,0
+SUB-03278,Credit Card,0
+SUB-03279,Credit Card,0
+SUB-03280,Bank Transfer,0
+SUB-03281,Manual Invoice,2
+SUB-03282,Manual Invoice,1
+SUB-03283,Auto-Pay / UPI,1
+SUB-03284,Credit Card,0
+SUB-03285,Credit Card,1
+SUB-03286,Bank Transfer,0
+SUB-03287,Credit Card,0
+SUB-03288,Auto-Pay / UPI,1
+SUB-03289,Manual Invoice,1
+SUB-03290,Auto-Pay / UPI,0
+SUB-03291,Auto-Pay / UPI,0
+SUB-03292,Credit Card,2
+SUB-03293,Credit Card,1
+SUB-03294,Auto-Pay / UPI,1
+SUB-03295,Auto-Pay / UPI,0
+SUB-03296,Bank Transfer,0
+SUB-03297,Manual Invoice,3
+SUB-03298,Bank Transfer,0
+SUB-03299,Bank Transfer,0
+SUB-03300,Auto-Pay / UPI,0
+SUB-03301,Auto-Pay / UPI,0
+SUB-03302,Credit Card,1
+SUB-03303,Auto-Pay / UPI,2
+SUB-03304,Credit Card,0
+SUB-03305,Credit Card,0
+SUB-03306,Credit Card,0
+SUB-03307,Bank Transfer,0
+SUB-03308,Auto-Pay / UPI,1
+SUB-03309,Manual Invoice,1
+SUB-03310,Auto-Pay / UPI,1
+SUB-03311,Credit Card,1
+SUB-03312,Manual Invoice,1
+SUB-03313,Auto-Pay / UPI,2
+SUB-03314,Auto-Pay / UPI,0
+SUB-03315,Bank Transfer,0
+SUB-03316,Manual Invoice,1
+SUB-03317,Bank Transfer,0
+SUB-03318,Auto-Pay / UPI,1
+SUB-03319,Auto-Pay / UPI,0
+SUB-03320,Auto-Pay / UPI,0
+SUB-03321,Bank Transfer,1
+SUB-03322,Manual Invoice,0
+SUB-03323,Auto-Pay / UPI,0
+SUB-03324,Bank Transfer,1
+SUB-03325,Credit Card,2
+SUB-03326,Credit Card,0
+SUB-03327,Auto-Pay / UPI,0
+SUB-03328,Credit Card,0
+SUB-03329,Bank Transfer,0
+SUB-03330,Credit Card,1
+SUB-03331,Credit Card,1
+SUB-03332,Manual Invoice,0
+SUB-03333,Credit Card,0
+SUB-03334,Auto-Pay / UPI,0
+SUB-03335,Credit Card,0
+SUB-03336,Bank Transfer,0
+SUB-03337,Credit Card,1
+SUB-03338,Manual Invoice,0
+SUB-03339,Bank Transfer,0
+SUB-03340,Bank Transfer,2
+SUB-03341,Auto-Pay / UPI,0
+SUB-03342,Credit Card,1
+SUB-03343,Bank Transfer,0
+SUB-03344,Manual Invoice,1
+SUB-03345,Bank Transfer,2
+SUB-03346,Credit Card,0
+SUB-03347,Bank Transfer,0
+SUB-03348,Credit Card,0
+SUB-03349,Manual Invoice,1
+SUB-03350,Auto-Pay / UPI,1
+SUB-03351,Manual Invoice,1
+SUB-03352,Bank Transfer,0
+SUB-03353,Credit Card,1
+SUB-03354,Auto-Pay / UPI,3
+SUB-03355,Auto-Pay / UPI,2
+SUB-03356,Manual Invoice,0
+SUB-03357,Auto-Pay / UPI,2
+SUB-03358,Auto-Pay / UPI,0
+SUB-03359,Credit Card,0
+SUB-03360,Credit Card,0
+SUB-03361,Auto-Pay / UPI,0
+SUB-03362,Credit Card,0
+SUB-03363,Bank Transfer,0
+SUB-03364,Auto-Pay / UPI,0
+SUB-03365,Auto-Pay / UPI,0
+SUB-03366,Auto-Pay / UPI,1
+SUB-03367,Auto-Pay / UPI,0
+SUB-03368,Bank Transfer,1
+SUB-03369,Credit Card,0
+SUB-03370,Auto-Pay / UPI,0
+SUB-03371,Auto-Pay / UPI,0
+SUB-03372,Auto-Pay / UPI,0
+SUB-03373,Credit Card,0
+SUB-03374,Auto-Pay / UPI,0
+SUB-03375,Manual Invoice,1
+SUB-03376,Manual Invoice,0
+SUB-03377,Auto-Pay / UPI,0
+SUB-03378,Manual Invoice,1
+SUB-03379,Manual Invoice,3
+SUB-03380,Bank Transfer,1
+SUB-03381,Credit Card,0
+SUB-03382,Credit Card,0
+SUB-03383,Bank Transfer,0
+SUB-03384,Auto-Pay / UPI,0
+SUB-03385,Credit Card,0
+SUB-03386,Auto-Pay / UPI,0
+SUB-03387,Credit Card,1
+SUB-03388,Auto-Pay / UPI,0
+SUB-03389,Auto-Pay / UPI,0
+SUB-03390,Bank Transfer,1
+SUB-03391,Credit Card,0
+SUB-03392,Credit Card,1
+SUB-03393,Credit Card,1
+SUB-03394,Bank Transfer,0
+SUB-03395,Credit Card,0
+SUB-03396,Credit Card,2
+SUB-03397,Auto-Pay / UPI,2
+SUB-03398,Credit Card,0
+SUB-03399,Bank Transfer,0
+SUB-03400,Credit Card,0
+SUB-03401,Auto-Pay / UPI,0
+SUB-03402,Auto-Pay / UPI,1
+SUB-03403,Bank Transfer,0
+SUB-03404,Auto-Pay / UPI,0
+SUB-03405,Auto-Pay / UPI,0
+SUB-03406,Auto-Pay / UPI,0
+SUB-03407,Credit Card,0
+SUB-03408,Credit Card,0
+SUB-03409,Bank Transfer,0
+SUB-03410,Auto-Pay / UPI,0
+SUB-03411,Auto-Pay / UPI,0
+SUB-03412,Manual Invoice,1
+SUB-03413,Credit Card,0
+SUB-03414,Credit Card,0
+SUB-03415,Manual Invoice,5
+SUB-03416,Auto-Pay / UPI,0
+SUB-03417,Credit Card,1
+SUB-03418,Auto-Pay / UPI,1
+SUB-03419,Auto-Pay / UPI,0
+SUB-03420,Auto-Pay / UPI,0
+SUB-03421,Manual Invoice,1
+SUB-03422,Auto-Pay / UPI,0
+SUB-03423,Bank Transfer,1
+SUB-03424,Bank Transfer,0
+SUB-03425,Credit Card,0
+SUB-03426,Credit Card,0
+SUB-03427,Auto-Pay / UPI,0
+SUB-03428,Manual Invoice,1
+SUB-03429,Credit Card,0
+SUB-03430,Auto-Pay / UPI,1
+SUB-03431,Auto-Pay / UPI,0
+SUB-03432,Auto-Pay / UPI,0
+SUB-03433,Auto-Pay / UPI,1
+SUB-03434,Credit Card,0
+SUB-03435,Bank Transfer,3
+SUB-03436,Auto-Pay / UPI,0
+SUB-03437,Credit Card,0
+SUB-03438,Auto-Pay / UPI,0
+SUB-03439,Manual Invoice,0
+SUB-03440,Auto-Pay / UPI,1
+SUB-03441,Credit Card,0
+SUB-03442,Manual Invoice,2
+SUB-03443,Credit Card,0
+SUB-03444,Auto-Pay / UPI,0
+SUB-03445,Auto-Pay / UPI,0
+SUB-03446,Credit Card,0
+SUB-03447,Auto-Pay / UPI,0
+SUB-03448,Manual Invoice,1
+SUB-03449,Manual Invoice,0
+SUB-03450,Credit Card,1
+SUB-03451,Manual Invoice,1
+SUB-03452,Credit Card,0
+SUB-03453,Credit Card,1
+SUB-03454,Auto-Pay / UPI,0
+SUB-03455,Auto-Pay / UPI,0
+SUB-03456,Credit Card,0
+SUB-03457,Credit Card,1
+SUB-03458,Auto-Pay / UPI,0
+SUB-03459,Auto-Pay / UPI,0
+SUB-03460,Auto-Pay / UPI,0
+SUB-03461,Auto-Pay / UPI,2
+SUB-03462,Credit Card,0
+SUB-03463,Auto-Pay / UPI,0
+SUB-03464,Manual Invoice,2
+SUB-03465,Auto-Pay / UPI,2
+SUB-03466,Manual Invoice,4
+SUB-03467,Auto-Pay / UPI,1
+SUB-03468,Manual Invoice,3
+SUB-03469,Auto-Pay / UPI,0
+SUB-03470,Auto-Pay / UPI,0
+SUB-03471,Auto-Pay / UPI,0
+SUB-03472,Auto-Pay / UPI,0
+SUB-03473,Auto-Pay / UPI,0
+SUB-03474,Credit Card,1
+SUB-03475,Credit Card,0
+SUB-03476,Bank Transfer,0
+SUB-03477,Auto-Pay / UPI,0
+SUB-03478,Bank Transfer,1
+SUB-03479,Credit Card,1
+SUB-03480,Manual Invoice,1
+SUB-03481,Manual Invoice,1
+SUB-03482,Manual Invoice,0
+SUB-03483,Auto-Pay / UPI,0
+SUB-03484,Auto-Pay / UPI,0
+SUB-03485,Credit Card,0
+SUB-03486,Manual Invoice,3
+SUB-03487,Auto-Pay / UPI,0
+SUB-03488,Auto-Pay / UPI,1
+SUB-03489,Manual Invoice,0
+SUB-03490,Credit Card,0
+SUB-03491,Auto-Pay / UPI,0
+SUB-03492,Credit Card,1
+SUB-03493,Credit Card,1
+SUB-03494,Credit Card,0
+SUB-03495,Credit Card,0
+SUB-03496,Bank Transfer,2
+SUB-03497,Credit Card,0
+SUB-03498,Auto-Pay / UPI,1
+SUB-03499,Bank Transfer,0
+SUB-03500,Credit Card,0
+SUB-03501,Credit Card,0
+SUB-03502,Auto-Pay / UPI,1
+SUB-03503,Bank Transfer,0
+SUB-03504,Auto-Pay / UPI,1
+SUB-03505,Auto-Pay / UPI,0
+SUB-03506,Bank Transfer,0
+SUB-03507,Manual Invoice,1
+SUB-03508,Credit Card,0
+SUB-03509,Credit Card,0
+SUB-03510,Auto-Pay / UPI,0
+SUB-03511,Auto-Pay / UPI,2
+SUB-03512,Auto-Pay / UPI,0
+SUB-03513,Auto-Pay / UPI,3
+SUB-03514,Credit Card,0
+SUB-03515,Auto-Pay / UPI,0
+SUB-03516,Auto-Pay / UPI,0
+SUB-03517,Credit Card,0
+SUB-03518,Auto-Pay / UPI,0
+SUB-03519,Credit Card,0
+SUB-03520,Credit Card,0
+SUB-03521,Bank Transfer,1
+SUB-03522,Auto-Pay / UPI,0
+SUB-03523,Auto-Pay / UPI,0
+SUB-03524,Credit Card,0
+SUB-03525,Bank Transfer,0
+SUB-03526,Credit Card,0
+SUB-03527,Manual Invoice,0
+SUB-03528,Bank Transfer,0
+SUB-03529,Manual Invoice,3
+SUB-03530,Bank Transfer,0
+SUB-03531,Auto-Pay / UPI,0
+SUB-03532,Credit Card,1
+SUB-03533,Auto-Pay / UPI,0
+SUB-03534,Credit Card,0
+SUB-03535,Credit Card,0
+SUB-03536,Credit Card,0
+SUB-03537,Manual Invoice,3
+SUB-03538,Auto-Pay / UPI,0
+SUB-03539,Auto-Pay / UPI,1
+SUB-03540,Auto-Pay / UPI,0
+SUB-03541,Bank Transfer,1
+SUB-03542,Bank Transfer,0
+SUB-03543,Manual Invoice,2
+SUB-03544,Credit Card,0
+SUB-03545,Manual Invoice,2
+SUB-03546,Credit Card,0
+SUB-03547,Bank Transfer,0
+SUB-03548,Bank Transfer,0
+SUB-03549,Bank Transfer,0
+SUB-03550,Credit Card,0
+SUB-03551,Credit Card,0
+SUB-03552,Bank Transfer,0
+SUB-03553,Auto-Pay / UPI,0
+SUB-03554,Bank Transfer,0
+SUB-03555,Auto-Pay / UPI,0
+SUB-03556,Auto-Pay / UPI,0
+SUB-03557,Manual Invoice,1
+SUB-03558,Credit Card,1
+SUB-03559,Manual Invoice,1
+SUB-03560,Bank Transfer,0
+SUB-03561,Manual Invoice,2
+SUB-03562,Manual Invoice,0
+SUB-03563,Credit Card,0
+SUB-03564,Auto-Pay / UPI,0
+SUB-03565,Auto-Pay / UPI,1
+SUB-03566,Auto-Pay / UPI,0
+SUB-03567,Auto-Pay / UPI,0
+SUB-03568,Credit Card,1
+SUB-03569,Bank Transfer,0
+SUB-03570,Auto-Pay / UPI,1
+SUB-03571,Bank Transfer,0
+SUB-03572,Auto-Pay / UPI,0
+SUB-03573,Auto-Pay / UPI,1
+SUB-03574,Credit Card,0
+SUB-03575,Credit Card,0
+SUB-03576,Credit Card,0
+SUB-03577,Auto-Pay / UPI,2
+SUB-03578,Manual Invoice,2
+SUB-03579,Credit Card,0
+SUB-03580,Auto-Pay / UPI,1
+SUB-03581,Bank Transfer,0
+SUB-03582,Credit Card,2
+SUB-03583,Manual Invoice,2
+SUB-03584,Auto-Pay / UPI,0
+SUB-03585,Auto-Pay / UPI,0
+SUB-03586,Auto-Pay / UPI,0
+SUB-03587,Bank Transfer,0
+SUB-03588,Auto-Pay / UPI,0
+SUB-03589,Credit Card,1
+SUB-03590,Credit Card,0
+SUB-03591,Manual Invoice,1
+SUB-03592,Credit Card,2
+SUB-03593,Auto-Pay / UPI,0
+SUB-03594,Bank Transfer,1
+SUB-03595,Credit Card,1
+SUB-03596,Credit Card,0
+SUB-03597,Bank Transfer,0
+SUB-03598,Credit Card,0
+SUB-03599,Credit Card,0
+SUB-03600,Auto-Pay / UPI,0
+SUB-03601,Bank Transfer,0
+SUB-03602,Auto-Pay / UPI,0
+SUB-03603,Credit Card,1
+SUB-03604,Bank Transfer,0
+SUB-03605,Credit Card,1
+SUB-03606,Auto-Pay / UPI,0
+SUB-03607,Manual Invoice,1
+SUB-03608,Credit Card,0
+SUB-03609,Auto-Pay / UPI,0
+SUB-03610,Bank Transfer,0
+SUB-03611,Manual Invoice,0
+SUB-03612,Auto-Pay / UPI,0
+SUB-03613,Bank Transfer,1
+SUB-03614,Credit Card,1
+SUB-03615,Manual Invoice,2
+SUB-03616,Credit Card,0
+SUB-03617,Credit Card,1
+SUB-03618,Credit Card,0
+SUB-03619,Bank Transfer,0
+SUB-03620,Credit Card,0
+SUB-03621,Credit Card,0
+SUB-03622,Auto-Pay / UPI,0
+SUB-03623,Credit Card,0
+SUB-03624,Manual Invoice,0
+SUB-03625,Credit Card,0
+SUB-03626,Credit Card,0
+SUB-03627,Bank Transfer,0
+SUB-03628,Bank Transfer,0
+SUB-03629,Manual Invoice,1
+SUB-03630,Credit Card,0
+SUB-03631,Manual Invoice,1
+SUB-03632,Auto-Pay / UPI,1
+SUB-03633,Credit Card,0
+SUB-03634,Auto-Pay / UPI,0
+SUB-03635,Auto-Pay / UPI,0
+SUB-03636,Bank Transfer,0
+SUB-03637,Auto-Pay / UPI,0
+SUB-03638,Credit Card,0
+SUB-03639,Credit Card,1
+SUB-03640,Credit Card,0
+SUB-03641,Bank Transfer,0
+SUB-03642,Auto-Pay / UPI,0
+SUB-03643,Credit Card,0
+SUB-03644,Manual Invoice,0
+SUB-03645,Bank Transfer,2
+SUB-03646,Auto-Pay / UPI,1
+SUB-03647,Auto-Pay / UPI,0
+SUB-03648,Manual Invoice,0
+SUB-03649,Manual Invoice,2
+SUB-03650,Auto-Pay / UPI,1
+SUB-03651,Credit Card,0
+SUB-03652,Credit Card,0
+SUB-03653,Bank Transfer,0
+SUB-03654,Auto-Pay / UPI,0
+SUB-03655,Credit Card,0
+SUB-03656,Manual Invoice,1
+SUB-03657,Credit Card,0
+SUB-03658,Bank Transfer,0
+SUB-03659,Manual Invoice,3
+SUB-03660,Auto-Pay / UPI,0
+SUB-03661,Bank Transfer,0
+SUB-03662,Manual Invoice,1
+SUB-03663,Bank Transfer,0
+SUB-03664,Credit Card,0
+SUB-03665,Auto-Pay / UPI,0
+SUB-03666,Auto-Pay / UPI,0
+SUB-03667,Credit Card,1
+SUB-03668,Auto-Pay / UPI,0
+SUB-03669,Auto-Pay / UPI,0
+SUB-03670,Credit Card,0
+SUB-03671,Bank Transfer,0
+SUB-03672,Auto-Pay / UPI,1
+SUB-03673,Bank Transfer,0
+SUB-03674,Manual Invoice,1
+SUB-03675,Bank Transfer,0
+SUB-03676,Credit Card,0
+SUB-03677,Bank Transfer,0
+SUB-03678,Bank Transfer,0
+SUB-03679,Manual Invoice,1
+SUB-03680,Credit Card,0
+SUB-03681,Bank Transfer,0
+SUB-03682,Bank Transfer,0
+SUB-03683,Credit Card,1
+SUB-03684,Auto-Pay / UPI,0
+SUB-03685,Bank Transfer,2
+SUB-03686,Credit Card,0
+SUB-03687,Manual Invoice,1
+SUB-03688,Manual Invoice,0
+SUB-03689,Bank Transfer,0
+SUB-03690,Credit Card,0
+SUB-03691,Credit Card,2
+SUB-03692,Auto-Pay / UPI,0
+SUB-03693,Auto-Pay / UPI,0
+SUB-03694,Auto-Pay / UPI,0
+SUB-03695,Auto-Pay / UPI,1
+SUB-03696,Auto-Pay / UPI,1
+SUB-03697,Auto-Pay / UPI,0
+SUB-03698,Auto-Pay / UPI,0
+SUB-03699,Manual Invoice,0
+SUB-03700,Auto-Pay / UPI,0
+SUB-03701,Auto-Pay / UPI,1
+SUB-03702,Credit Card,0
+SUB-03703,Manual Invoice,3
+SUB-03704,Bank Transfer,0
+SUB-03705,Auto-Pay / UPI,0
+SUB-03706,Auto-Pay / UPI,1
+SUB-03707,Auto-Pay / UPI,1
+SUB-03708,Auto-Pay / UPI,1
+SUB-03709,Manual Invoice,1
+SUB-03710,Credit Card,1
+SUB-03711,Bank Transfer,0
+SUB-03712,Bank Transfer,0
+SUB-03713,Auto-Pay / UPI,0
+SUB-03714,Auto-Pay / UPI,0
+SUB-03715,Auto-Pay / UPI,0
+SUB-03716,Credit Card,0
+SUB-03717,Credit Card,1
+SUB-03718,Auto-Pay / UPI,2
+SUB-03719,Auto-Pay / UPI,1
+SUB-03720,Bank Transfer,1
+SUB-03721,Credit Card,1
+SUB-03722,Auto-Pay / UPI,0
+SUB-03723,Credit Card,1
+SUB-03724,Credit Card,0
+SUB-03725,Credit Card,0
+SUB-03726,Auto-Pay / UPI,1
+SUB-03727,Bank Transfer,1
+SUB-03728,Manual Invoice,1
+SUB-03729,Credit Card,0
+SUB-03730,Auto-Pay / UPI,0
+SUB-03731,Manual Invoice,0
+SUB-03732,Auto-Pay / UPI,0
+SUB-03733,Manual Invoice,1
+SUB-03734,Credit Card,0
+SUB-03735,Credit Card,0
+SUB-03736,Bank Transfer,0
+SUB-03737,Credit Card,1
+SUB-03738,Auto-Pay / UPI,0
+SUB-03739,Auto-Pay / UPI,0
+SUB-03740,Credit Card,0
+SUB-03741,Auto-Pay / UPI,0
+SUB-03742,Bank Transfer,0
+SUB-03743,Auto-Pay / UPI,0
+SUB-03744,Bank Transfer,1
+SUB-03745,Auto-Pay / UPI,0
+SUB-03746,Manual Invoice,1
+SUB-03747,Credit Card,0
+SUB-03748,Manual Invoice,2
+SUB-03749,Manual Invoice,2
+SUB-03750,Auto-Pay / UPI,1
+SUB-03751,Bank Transfer,0
+SUB-03752,Auto-Pay / UPI,0
+SUB-03753,Manual Invoice,1
+SUB-03754,Manual Invoice,0
+SUB-03755,Manual Invoice,0
+SUB-03756,Auto-Pay / UPI,1
+SUB-03757,Auto-Pay / UPI,0
+SUB-03758,Credit Card,0
+SUB-03759,Auto-Pay / UPI,0
+SUB-03760,Credit Card,0
+SUB-03761,Auto-Pay / UPI,0
+SUB-03762,Auto-Pay / UPI,0
+SUB-03763,Credit Card,0
+SUB-03764,Auto-Pay / UPI,0
+SUB-03765,Credit Card,0
+SUB-03766,Credit Card,0
+SUB-03767,Credit Card,0
+SUB-03768,Auto-Pay / UPI,2
+SUB-03769,Auto-Pay / UPI,0
+SUB-03770,Auto-Pay / UPI,0
+SUB-03771,Bank Transfer,0
+SUB-03772,Credit Card,0
+SUB-03773,Manual Invoice,2
+SUB-03774,Auto-Pay / UPI,0
+SUB-03775,Credit Card,3
+SUB-03776,Auto-Pay / UPI,0
+SUB-03777,Manual Invoice,0
+SUB-03778,Bank Transfer,0
+SUB-03779,Bank Transfer,0
+SUB-03780,Auto-Pay / UPI,0
+SUB-03781,Credit Card,0
+SUB-03782,Auto-Pay / UPI,0
+SUB-03783,Auto-Pay / UPI,0
+SUB-03784,Bank Transfer,1
+SUB-03785,Bank Transfer,0
+SUB-03786,Bank Transfer,2
+SUB-03787,Credit Card,1
+SUB-03788,Credit Card,0
+SUB-03789,Bank Transfer,2
+SUB-03790,Auto-Pay / UPI,2
+SUB-03791,Manual Invoice,2
+SUB-03792,Credit Card,1
+SUB-03793,Credit Card,0
+SUB-03794,Auto-Pay / UPI,0
+SUB-03795,Auto-Pay / UPI,3
+SUB-03796,Auto-Pay / UPI,0
+SUB-03797,Auto-Pay / UPI,0
+SUB-03798,Manual Invoice,1
+SUB-03799,Auto-Pay / UPI,0
+SUB-03800,Auto-Pay / UPI,0
+SUB-03801,Manual Invoice,1
+SUB-03802,Auto-Pay / UPI,1
+SUB-03803,Auto-Pay / UPI,0
+SUB-03804,Manual Invoice,2
+SUB-03805,Manual Invoice,1
+SUB-03806,Credit Card,0
+SUB-03807,Manual Invoice,2
+SUB-03808,Auto-Pay / UPI,0
+SUB-03809,Auto-Pay / UPI,0
+SUB-03810,Credit Card,0
+SUB-03811,Credit Card,0
+SUB-03812,Auto-Pay / UPI,0
+SUB-03813,Auto-Pay / UPI,0
+SUB-03814,Bank Transfer,1
+SUB-03815,Credit Card,0
+SUB-03816,Manual Invoice,0
+SUB-03817,Credit Card,0
+SUB-03818,Auto-Pay / UPI,0
+SUB-03819,Credit Card,0
+SUB-03820,Manual Invoice,1
+SUB-03821,Auto-Pay / UPI,0
+SUB-03822,Credit Card,2
+SUB-03823,Auto-Pay / UPI,0
+SUB-03824,Bank Transfer,0
+SUB-03825,Credit Card,0
+SUB-03826,Credit Card,0
+SUB-03827,Auto-Pay / UPI,0
+SUB-03828,Credit Card,0
+SUB-03829,Auto-Pay / UPI,1
+SUB-03830,Auto-Pay / UPI,0
+SUB-03831,Manual Invoice,1
+SUB-03832,Credit Card,0
+SUB-03833,Manual Invoice,0
+SUB-03834,Auto-Pay / UPI,0
+SUB-03835,Auto-Pay / UPI,0
+SUB-03836,Bank Transfer,0
+SUB-03837,Auto-Pay / UPI,0
+SUB-03838,Credit Card,0
+SUB-03839,Auto-Pay / UPI,0
+SUB-03840,Auto-Pay / UPI,0
+SUB-03841,Auto-Pay / UPI,0
+SUB-03842,Credit Card,1
+SUB-03843,Credit Card,0
+SUB-03844,Manual Invoice,0
+SUB-03845,Bank Transfer,0
+SUB-03846,Auto-Pay / UPI,0
+SUB-03847,Auto-Pay / UPI,0
+SUB-03848,Auto-Pay / UPI,0
+SUB-03849,Credit Card,0
+SUB-03850,Credit Card,0
+SUB-03851,Auto-Pay / UPI,1
+SUB-03852,Auto-Pay / UPI,1
+SUB-03853,Credit Card,0
+SUB-03854,Auto-Pay / UPI,0
+SUB-03855,Manual Invoice,2
+SUB-03856,Credit Card,1
+SUB-03857,Auto-Pay / UPI,0
+SUB-03858,Bank Transfer,0
+SUB-03859,Manual Invoice,1
+SUB-03860,Credit Card,0
+SUB-03861,Credit Card,1
+SUB-03862,Auto-Pay / UPI,0
+SUB-03863,Credit Card,0
+SUB-03864,Bank Transfer,1
+SUB-03865,Credit Card,0
+SUB-03866,Manual Invoice,0
+SUB-03867,Auto-Pay / UPI,0
+SUB-03868,Bank Transfer,0
+SUB-03869,Manual Invoice,0
+SUB-03870,Credit Card,0
+SUB-03871,Manual Invoice,1
+SUB-03872,Auto-Pay / UPI,0
+SUB-03873,Bank Transfer,0
+SUB-03874,Manual Invoice,1
+SUB-03875,Manual Invoice,0
+SUB-03876,Manual Invoice,2
+SUB-03877,Auto-Pay / UPI,0
+SUB-03878,Bank Transfer,1
+SUB-03879,Credit Card,0
+SUB-03880,Bank Transfer,1
+SUB-03881,Manual Invoice,2
+SUB-03882,Manual Invoice,2
+SUB-03883,Bank Transfer,0
+SUB-03884,Credit Card,0
+SUB-03885,Bank Transfer,0
+SUB-03886,Auto-Pay / UPI,1
+SUB-03887,Credit Card,1
+SUB-03888,Credit Card,0
+SUB-03889,Auto-Pay / UPI,0
+SUB-03890,Auto-Pay / UPI,0
+SUB-03891,Bank Transfer,0
+SUB-03892,Bank Transfer,0
+SUB-03893,Bank Transfer,0
+SUB-03894,Manual Invoice,1
+SUB-03895,Credit Card,0
+SUB-03896,Auto-Pay / UPI,1
+SUB-03897,Auto-Pay / UPI,0
+SUB-03898,Bank Transfer,0
+SUB-03899,Credit Card,0
+SUB-03900,Auto-Pay / UPI,0
+SUB-03901,Credit Card,0
+SUB-03902,Manual Invoice,1
+SUB-03903,Auto-Pay / UPI,0
+SUB-03904,Auto-Pay / UPI,0
+SUB-03905,Auto-Pay / UPI,0
+SUB-03906,Credit Card,0
+SUB-03907,Credit Card,0
+SUB-03908,Manual Invoice,0
+SUB-03909,Auto-Pay / UPI,0
+SUB-03910,Auto-Pay / UPI,0
+SUB-03911,Bank Transfer,0
+SUB-03912,Credit Card,0
+SUB-03913,Credit Card,0
+SUB-03914,Manual Invoice,0
+SUB-03915,Credit Card,0
+SUB-03916,Credit Card,0
+SUB-03917,Auto-Pay / UPI,0
+SUB-03918,Bank Transfer,0
+SUB-03919,Auto-Pay / UPI,0
+SUB-03920,Auto-Pay / UPI,0
+SUB-03921,Auto-Pay / UPI,0
+SUB-03922,Bank Transfer,0
+SUB-03923,Bank Transfer,1
+SUB-03924,Manual Invoice,2
+SUB-03925,Credit Card,0
+SUB-03926,Manual Invoice,2
+SUB-03927,Auto-Pay / UPI,0
+SUB-03928,Auto-Pay / UPI,0
+SUB-03929,Auto-Pay / UPI,0
+SUB-03930,Auto-Pay / UPI,0
+SUB-03931,Auto-Pay / UPI,1
+SUB-03932,Bank Transfer,1
+SUB-03933,Auto-Pay / UPI,0
+SUB-03934,Credit Card,0
+SUB-03935,Credit Card,0
+SUB-03936,Manual Invoice,0
+SUB-03937,Bank Transfer,0
+SUB-03938,Auto-Pay / UPI,0
+SUB-03939,Credit Card,1
+SUB-03940,Manual Invoice,0
+SUB-03941,Credit Card,0
+SUB-03942,Auto-Pay / UPI,0
+SUB-03943,Bank Transfer,0
+SUB-03944,Auto-Pay / UPI,0
+SUB-03945,Bank Transfer,0
+SUB-03946,Credit Card,0
+SUB-03947,Manual Invoice,2
+SUB-03948,Auto-Pay / UPI,0
+SUB-03949,Auto-Pay / UPI,2
+SUB-03950,Manual Invoice,3
+SUB-03951,Auto-Pay / UPI,0
+SUB-03952,Manual Invoice,0
+SUB-03953,Credit Card,0
+SUB-03954,Bank Transfer,0
+SUB-03955,Credit Card,0
+SUB-03956,Bank Transfer,1
+SUB-03957,Credit Card,0
+SUB-03958,Credit Card,1
+SUB-03959,Auto-Pay / UPI,0
+SUB-03960,Credit Card,0
+SUB-03961,Auto-Pay / UPI,0
+SUB-03962,Credit Card,0
+SUB-03963,Credit Card,1
+SUB-03964,Auto-Pay / UPI,0
+SUB-03965,Auto-Pay / UPI,0
+SUB-03966,Bank Transfer,0
+SUB-03967,Auto-Pay / UPI,0
+SUB-03968,Auto-Pay / UPI,0
+SUB-03969,Auto-Pay / UPI,1
+SUB-03970,Auto-Pay / UPI,0
+SUB-03971,Credit Card,0
+SUB-03972,Bank Transfer,1
+SUB-03973,Bank Transfer,0
+SUB-03974,Manual Invoice,5
+SUB-03975,Auto-Pay / UPI,1
+SUB-03976,Auto-Pay / UPI,0
+SUB-03977,Auto-Pay / UPI,1
+SUB-03978,Credit Card,0
+SUB-03979,Credit Card,0
+SUB-03980,Credit Card,0
+SUB-03981,Credit Card,0
+SUB-03982,Bank Transfer,0
+SUB-03983,Manual Invoice,2
+SUB-03984,Manual Invoice,2
+SUB-03985,Credit Card,0
+SUB-03986,Credit Card,0
+SUB-03987,Auto-Pay / UPI,0
+SUB-03988,Auto-Pay / UPI,1
+SUB-03989,Credit Card,0
+SUB-03990,Auto-Pay / UPI,0
+SUB-03991,Credit Card,0
+SUB-03992,Credit Card,1
+SUB-03993,Auto-Pay / UPI,0
+SUB-03994,Auto-Pay / UPI,0
+SUB-03995,Auto-Pay / UPI,1
+SUB-03996,Credit Card,0
+SUB-03997,Auto-Pay / UPI,0
+SUB-03998,Bank Transfer,0
+SUB-03999,Bank Transfer,0
+SUB-04000,Credit Card,0
+SUB-04001,Auto-Pay / UPI,1
+SUB-04002,Auto-Pay / UPI,1
+SUB-04003,Credit Card,0
+SUB-04004,Credit Card,0
+SUB-04005,Credit Card,0
+SUB-04006,Auto-Pay / UPI,0
+SUB-04007,Bank Transfer,0
+SUB-04008,Credit Card,0
+SUB-04009,Credit Card,1
+SUB-04010,Credit Card,0
+SUB-04011,Credit Card,1
+SUB-04012,Bank Transfer,0
+SUB-04013,Auto-Pay / UPI,0
+SUB-04014,Auto-Pay / UPI,0
+SUB-04015,Auto-Pay / UPI,0
+SUB-04016,Bank Transfer,1
+SUB-04017,Credit Card,0
+SUB-04018,Auto-Pay / UPI,0
+SUB-04019,Auto-Pay / UPI,0
+SUB-04020,Auto-Pay / UPI,0
+SUB-04021,Auto-Pay / UPI,0
+SUB-04022,Auto-Pay / UPI,0
+SUB-04023,Auto-Pay / UPI,0
+SUB-04024,Bank Transfer,0
+SUB-04025,Auto-Pay / UPI,0
+SUB-04026,Manual Invoice,1
+SUB-04027,Manual Invoice,1
+SUB-04028,Auto-Pay / UPI,0
+SUB-04029,Bank Transfer,1
+SUB-04030,Auto-Pay / UPI,0
+SUB-04031,Credit Card,1
+SUB-04032,Bank Transfer,0
+SUB-04033,Auto-Pay / UPI,2
+SUB-04034,Credit Card,1
+SUB-04035,Auto-Pay / UPI,0
+SUB-04036,Bank Transfer,0
+SUB-04037,Auto-Pay / UPI,2
+SUB-04038,Manual Invoice,1
+SUB-04039,Auto-Pay / UPI,1
+SUB-04040,Manual Invoice,1
+SUB-04041,Manual Invoice,2
+SUB-04042,Auto-Pay / UPI,0
+SUB-04043,Auto-Pay / UPI,0
+SUB-04044,Bank Transfer,3
+SUB-04045,Credit Card,1
+SUB-04046,Bank Transfer,0
+SUB-04047,Auto-Pay / UPI,0
+SUB-04048,Credit Card,0
+SUB-04049,Credit Card,0
+SUB-04050,Auto-Pay / UPI,1
+SUB-04051,Manual Invoice,3
+SUB-04052,Auto-Pay / UPI,0
+SUB-04053,Credit Card,0
+SUB-04054,Bank Transfer,0
+SUB-04055,Credit Card,1
+SUB-04056,Auto-Pay / UPI,0
+SUB-04057,Credit Card,0
+SUB-04058,Auto-Pay / UPI,0
+SUB-04059,Credit Card,0
+SUB-04060,Auto-Pay / UPI,0
+SUB-04061,Credit Card,0
+SUB-04062,Manual Invoice,1
+SUB-04063,Auto-Pay / UPI,0
+SUB-04064,Bank Transfer,1
+SUB-04065,Auto-Pay / UPI,0
+SUB-04066,Auto-Pay / UPI,0
+SUB-04067,Auto-Pay / UPI,1
+SUB-04068,Credit Card,0
+SUB-04069,Auto-Pay / UPI,0
+SUB-04070,Bank Transfer,0
+SUB-04071,Auto-Pay / UPI,0
+SUB-04072,Auto-Pay / UPI,0
+SUB-04073,Auto-Pay / UPI,0
+SUB-04074,Auto-Pay / UPI,0
+SUB-04075,Credit Card,0
+SUB-04076,Manual Invoice,0
+SUB-04077,Auto-Pay / UPI,0
+SUB-04078,Credit Card,1
+SUB-04079,Credit Card,0
+SUB-04080,Manual Invoice,2
+SUB-04081,Credit Card,0
+SUB-04082,Auto-Pay / UPI,0
+SUB-04083,Credit Card,0
+SUB-04084,Auto-Pay / UPI,0
+SUB-04085,Bank Transfer,0
+SUB-04086,Credit Card,0
+SUB-04087,Credit Card,1
+SUB-04088,Auto-Pay / UPI,0
+SUB-04089,Credit Card,0
+SUB-04090,Bank Transfer,0
+SUB-04091,Credit Card,0
+SUB-04092,Auto-Pay / UPI,0
+SUB-04093,Bank Transfer,1
+SUB-04094,Credit Card,0
+SUB-04095,Auto-Pay / UPI,0
+SUB-04096,Credit Card,1
+SUB-04097,Bank Transfer,0
+SUB-04098,Auto-Pay / UPI,0
+SUB-04099,Auto-Pay / UPI,0
+SUB-04100,Bank Transfer,0
+SUB-04101,Bank Transfer,0
+SUB-04102,Credit Card,1
+SUB-04103,Auto-Pay / UPI,0
+SUB-04104,Bank Transfer,0
+SUB-04105,Bank Transfer,0
+SUB-04106,Auto-Pay / UPI,0
+SUB-04107,Manual Invoice,0
+SUB-04108,Auto-Pay / UPI,0
+SUB-04109,Auto-Pay / UPI,0
+SUB-04110,Auto-Pay / UPI,2
+SUB-04111,Bank Transfer,0
+SUB-04112,Auto-Pay / UPI,0
+SUB-04113,Auto-Pay / UPI,1
+SUB-04114,Bank Transfer,1
+SUB-04115,Credit Card,0
+SUB-04116,Credit Card,0
+SUB-04117,Credit Card,0
+SUB-04118,Auto-Pay / UPI,1
+SUB-04119,Auto-Pay / UPI,0
+SUB-04120,Credit Card,0
+SUB-04121,Manual Invoice,0
+SUB-04122,Credit Card,0
+SUB-04123,Credit Card,0
+SUB-04124,Credit Card,0
+SUB-04125,Auto-Pay / UPI,0
+SUB-04126,Bank Transfer,1
+SUB-04127,Credit Card,0
+SUB-04128,Auto-Pay / UPI,0
+SUB-04129,Auto-Pay / UPI,0
+SUB-04130,Credit Card,0
+SUB-04131,Auto-Pay / UPI,0
+SUB-04132,Manual Invoice,0
+SUB-04133,Credit Card,0
+SUB-04134,Credit Card,0
+SUB-04135,Bank Transfer,0
+SUB-04136,Credit Card,0
+SUB-04137,Credit Card,0
+SUB-04138,Bank Transfer,0
+SUB-04139,Manual Invoice,1
+SUB-04140,Auto-Pay / UPI,0
+SUB-04141,Credit Card,1
+SUB-04142,Auto-Pay / UPI,0
+SUB-04143,Auto-Pay / UPI,0
+SUB-04144,Auto-Pay / UPI,0
+SUB-04145,Bank Transfer,0
+SUB-04146,Bank Transfer,0
+SUB-04147,Auto-Pay / UPI,1
+SUB-04148,Manual Invoice,0
+SUB-04149,Auto-Pay / UPI,0
+SUB-04150,Auto-Pay / UPI,0
+SUB-04151,Manual Invoice,4
+SUB-04152,Auto-Pay / UPI,0
+SUB-04153,Auto-Pay / UPI,0
+SUB-04154,Auto-Pay / UPI,1
+SUB-04155,Credit Card,0
+SUB-04156,Auto-Pay / UPI,1
+SUB-04157,Auto-Pay / UPI,1
+SUB-04158,Auto-Pay / UPI,1
+SUB-04159,Bank Transfer,0
+SUB-04160,Auto-Pay / UPI,0
+SUB-04161,Manual Invoice,0
+SUB-04162,Manual Invoice,2
+SUB-04163,Credit Card,0
+SUB-04164,Credit Card,0
+SUB-04165,Credit Card,0
+SUB-04166,Bank Transfer,0
+SUB-04167,Credit Card,2
+SUB-04168,Auto-Pay / UPI,0
+SUB-04169,Bank Transfer,0
+SUB-04170,Bank Transfer,0
+SUB-04171,Auto-Pay / UPI,1
+SUB-04172,Bank Transfer,0
+SUB-04173,Bank Transfer,1
+SUB-04174,Auto-Pay / UPI,0
+SUB-04175,Bank Transfer,0
+SUB-04176,Bank Transfer,0
+SUB-04177,Credit Card,1
+SUB-04178,Bank Transfer,1
+SUB-04179,Auto-Pay / UPI,1
+SUB-04180,Auto-Pay / UPI,0
+SUB-04181,Credit Card,0
+SUB-04182,Credit Card,1
+SUB-04183,Credit Card,0
+SUB-04184,Bank Transfer,0
+SUB-04185,Auto-Pay / UPI,1
+SUB-04186,Credit Card,1
+SUB-04187,Auto-Pay / UPI,0
+SUB-04188,Manual Invoice,1
+SUB-04189,Auto-Pay / UPI,0
+SUB-04190,Credit Card,0
+SUB-04191,Credit Card,0
+SUB-04192,Auto-Pay / UPI,0
+SUB-04193,Bank Transfer,0
+SUB-04194,Auto-Pay / UPI,0
+SUB-04195,Credit Card,2
+SUB-04196,Bank Transfer,0
+SUB-04197,Credit Card,0
+SUB-04198,Auto-Pay / UPI,0
+SUB-04199,Credit Card,0
+SUB-04200,Auto-Pay / UPI,0

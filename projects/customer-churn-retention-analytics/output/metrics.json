@@ -1,0 +1,164 @@
+{
+  "kpis": {
+    "total_customers": 4200,
+    "churned_customers": 1739,
+    "retained_customers": 2461,
+    "churn_rate_pct": 41.4,
+    "retention_rate_pct": 58.6,
+    "avg_tenure_months": 16.1,
+    "churned_mrr": 78590.0,
+    "total_mrr": 200186.0
+  },
+  "by_contract": [
+    {
+      "contract": "Month-to-Month",
+      "customers": 2166,
+      "churnRatePct": 58.4,
+      "retentionRatePct": 41.6
+    },
+    {
+      "contract": "Quarterly",
+      "customers": 918,
+      "churnRatePct": 33.2,
+      "retentionRatePct": 66.8
+    },
+    {
+      "contract": "Annual",
+      "customers": 1116,
+      "churnRatePct": 15.1,
+      "retentionRatePct": 84.9
+    }
+  ],
+  "by_tenure": [
+    {
+      "band": "0-3 mo",
+      "customers": 355,
+      "churnRatePct": 71.8,
+      "retentionRatePct": 28.2
+    },
+    {
+      "band": "4-6 mo",
+      "customers": 534,
+      "churnRatePct": 61.6,
+      "retentionRatePct": 38.4
+    },
+    {
+      "band": "7-12 mo",
+      "customers": 1069,
+      "churnRatePct": 47.7,
+      "retentionRatePct": 52.3
+    },
+    {
+      "band": "13-24 mo",
+      "customers": 1349,
+      "churnRatePct": 34.9,
+      "retentionRatePct": 65.1
+    },
+    {
+      "band": "25+ mo",
+      "customers": 893,
+      "churnRatePct": 19.5,
+      "retentionRatePct": 80.5
+    }
+  ],
+  "by_plan": [
+    {
+      "plan": "Basic",
+      "customers": 1722,
+      "churnRatePct": 45.5,
+      "churnedMrr": 18773.0
+    },
+    {
+      "plan": "Standard",
+      "customers": 1540,
+      "churnRatePct": 41.1,
+      "churnedMrr": 31063.0
+    },
+    {
+      "plan": "Pro",
+      "customers": 938,
+      "churnRatePct": 34.4,
+      "churnedMrr": 28754.0
+    }
+  ],
+  "by_payment": [
+    {
+      "method": "Manual Invoice",
+      "customers": 616,
+      "churnRatePct": 57.8,
+      "avgFailedPayments": 1.23,
+      "avgEngagement": 60.4
+    },
+    {
+      "method": "Credit Card",
+      "customers": 1246,
+      "churnRatePct": 40.4,
+      "avgFailedPayments": 0.28,
+      "avgEngagement": 60.5
+    },
+    {
+      "method": "Bank Transfer",
+      "customers": 761,
+      "churnRatePct": 40.1,
+      "avgFailedPayments": 0.29,
+      "avgEngagement": 60.9
+    },
+    {
+      "method": "Auto-Pay / UPI",
+      "customers": 1577,
+      "churnRatePct": 36.4,
+      "avgFailedPayments": 0.27,
+      "avgEngagement": 61.2
+    }
+  ],
+  "statistics": {
+    "contract_vs_churn": {
+      "test": "Chi-Square",
+      "chi2": 600.51,
+      "df": 2,
+      "p_value": "< 0.0001",
+      "cramers_v": 0.378,
+      "significant": true
+    },
+    "onboarding_vs_churn": {
+      "test": "Chi-Square",
+      "chi2": 462.36,
+      "df": 1,
+      "p_value": "< 0.0001",
+      "cramers_v": 0.332,
+      "significant": true
+    },
+    "payment_vs_churn": {
+      "test": "Chi-Square",
+      "chi2": 85.5,
+      "df": 3,
+      "p_value": "< 0.0001",
+      "cramers_v": 0.143,
+      "significant": true
+    },
+    "engagement_ttest": {
+      "churned_mean": 50.8,
+      "retained_mean": 67.95,
+      "diff": -17.16,
+      "t_stat": -30.96,
+      "p_value": "< 0.0001",
+      "significant": true
+    },
+    "tenure_ttest": {
+      "churned_mean": 12.06,
+      "retained_mean": 19.03,
+      "diff": -6.97,
+      "t_stat": -21.52,
+      "p_value": "< 0.0001",
+      "significant": true
+    },
+    "tickets_ttest": {
+      "churned_mean": 2.08,
+      "retained_mean": 1.03,
+      "diff": 1.04,
+      "t_stat": 24.35,
+      "p_value": "< 0.0001",
+      "significant": true
+    }
+  }
+}

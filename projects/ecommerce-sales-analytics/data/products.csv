@@ -1,0 +1,37 @@
+product_id,product_name,category,sub_category,unit_price,unit_cost
+PROD-001,Wireless Audio Model 1,Electronics,Wireless Audio,122.53,73.56
+PROD-002,Wireless Audio Model 2,Electronics,Wireless Audio,125.37,79.38
+PROD-003,Wireless Audio Model 3,Electronics,Wireless Audio,136.93,86.64
+PROD-004,Wireless Audio Model 4,Electronics,Wireless Audio,111.95,70.21
+PROD-005,Wireless Audio Model 5,Electronics,Wireless Audio,135.17,84.56
+PROD-006,Wireless Audio Model 6,Electronics,Wireless Audio,128.64,79.33
+PROD-007,Accessories Model 1,Electronics,Accessories,50.8,28.11
+PROD-008,Accessories Model 2,Electronics,Accessories,43.43,25.07
+PROD-009,Accessories Model 3,Electronics,Accessories,54.92,31.77
+PROD-010,Smart Home Model 1,Electronics,Smart Home,160.63,105.49
+PROD-011,Smart Home Model 2,Electronics,Smart Home,158.14,110.29
+PROD-012,Smart Home Model 3,Electronics,Smart Home,175.5,123.57
+PROD-013,Cookware Model 1,Home & Kitchen,Cookware,82.96,49.98
+PROD-014,Cookware Model 2,Home & Kitchen,Cookware,93.6,54.97
+PROD-015,Cookware Model 3,Home & Kitchen,Cookware,97.75,59.08
+PROD-016,Storage Model 1,Home & Kitchen,Storage,38.82,21.22
+PROD-017,Storage Model 2,Home & Kitchen,Storage,49.59,28.5
+PROD-018,Storage Model 3,Home & Kitchen,Storage,48.12,27.96
+PROD-019,Appliances Model 1,Home & Kitchen,Appliances,144.67,99.09
+PROD-020,Appliances Model 2,Home & Kitchen,Appliances,165.66,107.92
+PROD-021,Appliances Model 3,Home & Kitchen,Appliances,158.62,104.48
+PROD-022,Activewear Model 1,Apparel,Activewear,56.26,26.97
+PROD-023,Activewear Model 2,Apparel,Activewear,65.07,30.21
+PROD-024,Activewear Model 3,Apparel,Activewear,58.09,28.45
+PROD-025,Workwear Model 1,Apparel,Workwear,65.59,33.56
+PROD-026,Workwear Model 2,Apparel,Workwear,82.35,39.83
+PROD-027,Workwear Model 3,Apparel,Workwear,66.44,34.48
+PROD-028,Footwear Model 1,Apparel,Footwear,87.93,47.0
+PROD-029,Footwear Model 2,Apparel,Footwear,107.78,61.5
+PROD-030,Footwear Model 3,Apparel,Footwear,99.98,55.53
+PROD-031,Furniture Model 1,Office Supplies,Furniture,250.22,204.97
+PROD-032,Furniture Model 2,Office Supplies,Furniture,234.16,194.66
+PROD-033,Stationery Model 1,Office Supplies,Stationery,25.51,13.82
+PROD-034,Stationery Model 2,Office Supplies,Stationery,23.74,12.86
+PROD-035,Desk Gear Model 1,Office Supplies,Desk Gear,63.63,46.68
+PROD-036,Desk Gear Model 2,Office Supplies,Desk Gear,62.34,47.37

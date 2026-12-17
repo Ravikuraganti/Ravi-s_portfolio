@@ -68,7 +68,7 @@ export default function BikeSalesCaseStudy() {
         <div className="space-y-2">
           <div className="flex flex-wrap items-center gap-2.5 text-xs">
             <span className="font-mono font-semibold uppercase tracking-wider text-accent-cyan">
-              Case Study 01
+              Case Study 03
             </span>
             <span className="text-slate-600">·</span>
             <span className="text-slate-400">

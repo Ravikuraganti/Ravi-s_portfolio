@@ -76,7 +76,7 @@ export default function SuperstoreCaseStudy() {
         <div className="space-y-2">
           <div className="flex flex-wrap items-center gap-2.5 text-xs">
             <span className="font-mono font-semibold uppercase tracking-wider text-accent-blue">
-              Case Study 02
+              Case Study 04
             </span>
             <span className="text-slate-600">·</span>
             <span className="text-slate-400">

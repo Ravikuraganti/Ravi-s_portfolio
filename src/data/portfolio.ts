@@ -72,8 +72,8 @@ export const PROJECT_CARDS: ProjectSummaryCard[] = [
     title: "E-Commerce Sales & Customer Analytics Dashboard",
     tech: "SQL · Python · Pandas · Power BI · Excel",
     description:
-      "Analyzed sales, customer, product, and regional data to track revenue, orders, profit, AOV, customer segments, and low-margin categories.",
-    targetHref: "#work",
+      "Analyzed 5,816 completed orders ($1.25M revenue) across regions, segments, and categories—uncovering 1.9% margin erosion in Office Supplies.",
+    targetHref: "#case-study-ecommerce",
   },
   {
     id: "churn",
@@ -82,8 +82,8 @@ export const PROJECT_CARDS: ProjectSummaryCard[] = [
     title: "Customer Churn & Retention Analytics",
     tech: "SQL · Python · Pandas · Power BI · Statistics",
     description:
-      "Analyzed subscription, usage, payment, and engagement data to monitor churn, retention, tenure, and high-risk customer groups.",
-    targetHref: "#work",
+      "Analyzed 4,200 subscriptions with Chi-square & Welch t-tests—identifying 58.4% Month-to-Month churn and 71.8% early-tenure risk.",
+    targetHref: "#case-study-churn",
   },
   {
     id: "bike-sales",
@@ -106,6 +106,118 @@ export const PROJECT_CARDS: ProjectSummaryCard[] = [
     targetHref: "#case-study-superstore",
   },
 ];
+
+export const ECOMMERCE_GITHUB_URL =
+  "https://github.com/Ravikuraganti/Ravi-s_portfolio/tree/main/projects/ecommerce-sales-analytics";
+
+export const ECOMMERCE_KPIS = {
+  totalOrders: "5,816",
+  totalRevenue: "$1.25M",
+  totalProfit: "$369.9K",
+  profitMargin: "29.6%",
+  aov: "$214.50",
+  repeatRate: "70.5%",
+};
+
+export const ECOMMERCE_MONTHLY_DATA = [
+  { month: "Jan", revenueK: 85.6, profitK: 24.7, marginPct: 28.9 },
+  { month: "Feb", revenueK: 75.1, profitK: 22.9, marginPct: 30.5 },
+  { month: "Mar", revenueK: 94.8, profitK: 29.5, marginPct: 31.1 },
+  { month: "Apr", revenueK: 95.8, profitK: 29.0, marginPct: 30.2 },
+  { month: "May", revenueK: 95.2, profitK: 30.2, marginPct: 31.7 },
+  { month: "Jun", revenueK: 103.9, profitK: 32.6, marginPct: 31.3 },
+  { month: "Jul", revenueK: 106.6, profitK: 32.7, marginPct: 30.7 },
+  { month: "Aug", revenueK: 106.5, profitK: 32.5, marginPct: 30.5 },
+  { month: "Sep", revenueK: 123.9, profitK: 36.4, marginPct: 29.4 },
+  { month: "Oct", revenueK: 129.3, profitK: 37.1, marginPct: 28.7 },
+  { month: "Nov", revenueK: 113.7, profitK: 30.5, marginPct: 26.8 },
+  { month: "Dec", revenueK: 117.1, profitK: 31.8, marginPct: 27.1 },
+];
+
+export const ECOMMERCE_CATEGORY_DATA = [
+  { category: "Electronics", revenueK: 486.3, profitK: 154.6, marginPct: 31.8, avgDiscountPct: 6.1 },
+  { category: "Apparel", revenueK: 244.3, profitK: 110.0, marginPct: 45.0, avgDiscountPct: 6.1 },
+  { category: "Home & Kitchen", revenueK: 305.6, profitK: 101.2, marginPct: 33.1, avgDiscountPct: 6.0 },
+  { category: "Office Supplies", revenueK: 211.3, profitK: 4.1, marginPct: 1.9, avgDiscountPct: 19.4 },
+];
+
+export const ECOMMERCE_REGION_DATA = [
+  { region: "West", revenueK: 399.1, profitK: 119.5, marginPct: 30.0 },
+  { region: "South", revenueK: 342.9, profitK: 99.6, marginPct: 29.0 },
+  { region: "North", revenueK: 254.9, profitK: 76.5, marginPct: 30.0 },
+  { region: "East", revenueK: 250.6, profitK: 74.3, marginPct: 29.6 },
+];
+
+export const ECOMMERCE_SQL_SNIPPET = `-- Category profitability & average discount leakage
+SELECT
+  p.category,
+  COUNT(DISTINCT o.order_id) AS orders,
+  ROUND(SUM(oi.revenue), 0) AS revenue,
+  ROUND(SUM(oi.profit), 0) AS profit,
+  ROUND(SUM(oi.profit) / NULLIF(SUM(oi.revenue), 0) * 100, 1) AS margin_pct,
+  ROUND(AVG(oi.discount_pct) * 100, 1) AS avg_discount_pct
+FROM orders o
+JOIN order_items oi ON oi.order_id = o.order_id
+JOIN products p ON p.product_id = oi.product_id
+WHERE o.order_status = 'Completed'
+GROUP BY p.category
+ORDER BY profit DESC;`;
+
+export const CHURN_GITHUB_URL =
+  "https://github.com/Ravikuraganti/Ravi-s_portfolio/tree/main/projects/customer-churn-retention-analytics";
+
+export const CHURN_KPIS = {
+  totalCustomers: "4,200",
+  churnRate: "41.4%",
+  retentionRate: "58.6%",
+  avgTenure: "16.1 mo",
+  churnedMrr: "$78.6K",
+};
+
+export const CHURN_TENURE_DATA = [
+  { band: "0–3 mo", churnRatePct: 71.8, retentionRatePct: 28.2, customers: 355 },
+  { band: "4–6 mo", churnRatePct: 61.6, retentionRatePct: 38.4, customers: 534 },
+  { band: "7–12 mo", churnRatePct: 47.7, retentionRatePct: 52.3, customers: 1069 },
+  { band: "13–24 mo", churnRatePct: 34.9, retentionRatePct: 65.1, customers: 1349 },
+  { band: "25+ mo", churnRatePct: 19.5, retentionRatePct: 80.5, customers: 893 },
+];
+
+export const CHURN_CONTRACT_DATA = [
+  { name: "Month-to-Month", churnRatePct: 58.4, retentionRatePct: 41.6, customers: 2166 },
+  { name: "Quarterly", churnRatePct: 33.2, retentionRatePct: 66.8, customers: 918 },
+  { name: "Annual", churnRatePct: 15.1, retentionRatePct: 84.9, customers: 1116 },
+];
+
+export const CHURN_PAYMENT_DATA = [
+  { method: "Manual Invoice", churnRatePct: 57.8, avgFailed: 1.23, customers: 616 },
+  { method: "Credit Card", churnRatePct: 40.4, avgFailed: 0.28, customers: 1246 },
+  { method: "Bank Transfer", churnRatePct: 40.1, avgFailed: 0.29, customers: 761 },
+  { method: "Auto-Pay / UPI", churnRatePct: 36.4, avgFailed: 0.27, customers: 1577 },
+];
+
+export const CHURN_STATS_SUMMARY = [
+  { driver: "Contract vs. Churn", test: "Chi-Square", stat: "χ² = 600.51", pValue: "< 0.0001" },
+  { driver: "Onboarding vs. Churn", test: "Chi-Square", stat: "χ² = 462.36", pValue: "< 0.0001" },
+  { driver: "Engagement Score", test: "Welch t-test", stat: "t = -30.96", pValue: "< 0.0001" },
+  { driver: "Support Tickets (90d)", test: "Welch t-test", stat: "t = 24.35", pValue: "< 0.0001" },
+];
+
+export const CHURN_SQL_SNIPPET = `-- Churn & retention rate by tenure cohort
+SELECT
+  CASE
+    WHEN tenure_months <= 3 THEN '0-3 mo'
+    WHEN tenure_months <= 6 THEN '4-6 mo'
+    WHEN tenure_months <= 12 THEN '7-12 mo'
+    WHEN tenure_months <= 24 THEN '13-24 mo'
+    ELSE '25+ mo'
+  END AS tenure_band,
+  COUNT(*) AS customers,
+  SUM(churned) AS churned_customers,
+  ROUND(AVG(churned) * 100, 1) AS churn_rate_pct,
+  ROUND((1 - AVG(churned)) * 100, 1) AS retention_rate_pct
+FROM subscriptions
+GROUP BY tenure_band
+ORDER BY MIN(tenure_months);`;
 
 export type BikeRegion = "All Regions" | "North America" | "Europe" | "Pacific";
 
