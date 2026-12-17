@@ -22,7 +22,7 @@ export const PROFILE = {
   heroHeadline: "Turning Business Data into",
   heroHeadlineAccent: "Clear, Actionable Decisions.",
   heroSummary:
-    "Data Analyst at Madul Tech Software Private Limited (promoted from Data Associate), with prior UK commercial operations and daily financial reporting experience in London. Skilled in SQL (MySQL), Python, Pandas, Power BI, Tableau, Excel, and Statistics.",
+    "Data Analyst with professional experience in business reporting and data analysis at Madul Tech Software Private Limited (Hyderabad) and prior UK operations experience in London. Skilled in SQL (MySQL), Python, Pandas, Power BI, Tableau, and Excel.",
   identityBadgeRole: "DATA ANALYST",
   identityBadgeExp: "Madul Tech · Mar 2024 – Present",
   proofStrip: [
@@ -30,13 +30,13 @@ export const PROFILE = {
       id: "stack",
       label: "Core Analytics Stack",
       value: "SQL · Python · Power BI · Tableau",
-      detail: "MySQL, Pandas, Excel & Statistics",
+      detail: "MySQL, Pandas, Excel & Reporting",
     },
     {
       id: "experience",
       label: "Work Experience",
       value: "Madul Tech · Mar 2024 – Present",
-      detail: "Data Analyst + UK Ops (Betfred, 2022–24)",
+      detail: "Data Analyst + Betfred, UK (2022–24)",
     },
     {
       id: "education",
@@ -47,8 +47,8 @@ export const PROFILE = {
     {
       id: "focus",
       label: "Focus Areas",
-      value: "Dashboards · Retention · KPIs",
-      detail: "E-Commerce, Churn & Margin Insights",
+      value: "KPI Dashboards · Reporting",
+      detail: "E-Commerce, Churn & Profitability",
     },
   ],
 };
@@ -66,35 +66,44 @@ export interface ProjectSummaryCard {
 
 export const PROJECT_CARDS: ProjectSummaryCard[] = [
   {
-    id: "bike-sales",
+    id: "ecommerce",
     number: "PROJECT 01",
-    category: "Customer & Revenue BI",
-    title: "Bike Sales Customer & Revenue Dashboard",
-    tech: "Power BI · Tableau · SQL (MySQL) · Excel",
+    category: "Sales & Customer BI",
+    title: "E-Commerce Sales & Customer Analytics Dashboard",
+    tech: "SQL · Python · Pandas · Power BI · Excel",
     description:
-      "Cleaned multi-region customer records and built interactive BI dashboards isolating age, income, and commute purchase drivers.",
+      "Analyzed sales, customer, product, and regional data to track revenue, orders, profit, AOV, customer segments, and low-margin categories.",
+    targetHref: "#work",
+  },
+  {
+    id: "churn",
+    number: "PROJECT 02",
+    category: "Retention & Statistics",
+    title: "Customer Churn & Retention Analytics",
+    tech: "SQL · Python · Pandas · Power BI · Statistics",
+    description:
+      "Analyzed subscription, usage, payment, and engagement data to monitor churn, retention, tenure, and high-risk customer groups.",
+    targetHref: "#work",
+  },
+  {
+    id: "bike-sales",
+    number: "PROJECT 03",
+    category: "Customer & Revenue BI",
+    title: "Bike Sales Data Analysis",
+    tech: "SQL · Excel · Tableau · Power BI",
+    description:
+      "Cleaned duplicate records, resolved missing values, and built Tableau & Power BI dashboards isolating demographic purchase drivers.",
     targetHref: "#case-study-bike",
   },
   {
     id: "superstore",
-    number: "PROJECT 02",
+    number: "PROJECT 04",
     category: "Profitability Diagnostics",
-    title: "Superstore Margin & Discount Leakage Analysis",
-    tech: "SQL (MySQL) · GROUP BY & Subqueries",
+    title: "Superstore Sales Analysis",
+    tech: "SQL (MySQL)",
     description:
-      "Analyzed regional sales and discount bands in MySQL to uncover >20% markdown margin erosion and guide pricing controls.",
+      "Analyzed sales and profit data to uncover regional profitability patterns, loss-making products, and discount-driven margin leakage.",
     targetHref: "#case-study-superstore",
-  },
-  {
-    id: "placeholder-03",
-    number: "PROJECT 03",
-    category: "Upcoming Case Study",
-    title: "Operations & Financial KPI Reporting (Placeholder)",
-    tech: "Excel · Power BI · SQL",
-    description:
-      "Reserved slot for an upcoming recurring financial or operational reporting dashboard—replace in src/data/portfolio.ts.",
-    targetHref: "#work",
-    isPlaceholder: true,
   },
 ];
 
@@ -234,58 +243,58 @@ ORDER BY profit_k DESC;`;
 export const SKILLS_CATEGORIES = [
   {
     id: "sql",
-    category: "Programming & Databases",
-    primaryTool: "SQL (MySQL) & Python",
+    category: "SQL & Data",
+    primaryTool: "MySQL & Data Preparation",
     badge: "Core Query Engine",
     description:
-      "Writing structured SQL queries and Python/Pandas workflows to clean, join, segment, and analyze multi-table business datasets.",
+      "Cleaning, transforming, and validating business datasets with structured SQL queries in MySQL Workbench.",
     capabilities: [
-      "SQL JOINs, Subqueries & GROUP BY",
-      "Python & Pandas EDA",
-      "Data Cleaning & Deduplication",
-      "MySQL Workbench",
+      "MySQL & MySQL Workbench",
+      "Joins, Aggregations & GROUP BY",
+      "Subqueries",
+      "Data Cleaning & Validation",
     ],
   },
   {
     id: "bi",
-    category: "BI & Data Visualization",
+    category: "BI & Visualization",
     primaryTool: "Power BI & Tableau",
     badge: "Executive Dashboards",
     description:
-      "Designing clean, interactive dashboards with dynamic filters and structured data models for rapid decision-making.",
+      "Building and maintaining interactive KPI dashboards communicating performance, trends, and areas requiring attention.",
     capabilities: [
-      "Power BI Data Modeling",
-      "Tableau Interactive Filters",
-      "Executive KPI Dashboards",
-      "Demographic & Regional Drill-downs",
+      "Power BI Dashboards",
+      "Tableau Dashboards",
+      "KPI Dashboards & Reporting",
+      "Data Visualization",
     ],
   },
   {
     id: "excel",
-    category: "Spreadsheet Analytics",
+    category: "Excel",
     primaryTool: "Microsoft Excel",
-    badge: "Rapid Modeling",
+    badge: "Business Reporting",
     description:
-      "Transforming raw operational exports into structured summaries, lookup models, and management-ready trackers.",
+      "Preparing recurring business reports, structured lookup models, and management-ready analytical trackers.",
     capabilities: [
-      "Pivot Tables & Slicers",
-      "XLOOKUP & VLOOKUP",
-      "Data Cleaning & Standardization",
-      "Interactive Excel Dashboards",
+      "Pivot Tables",
+      "VLOOKUP & XLOOKUP",
+      "Data Cleaning",
+      "Excel Dashboards",
     ],
   },
   {
     id: "ops",
-    category: "Statistics & Business Reporting",
-    primaryTool: "Commercial Analytics",
-    badge: "Domain Strength",
+    category: "Analytics",
+    primaryTool: "Python, Pandas & Statistics",
+    badge: "Exploratory Analysis",
     description:
-      "Combining statistical segmentation with real-world commercial acumen from Hyderabad IT analytics and UK retail operations.",
+      "Transforming operational, e-commerce, and subscription datasets to uncover trends, segments, and actionable recommendations.",
     capabilities: [
-      "Statistical & Churn Analysis",
-      "Daily Financial & EOD Figures",
-      "Cash-Handling Reconciliation",
-      "Profitability & Retention Insights",
+      "Python & Pandas",
+      "Data Transformation",
+      "Exploratory & Trend Analysis",
+      "Customer & Statistical Analysis",
     ],
   },
 ];
@@ -312,50 +321,31 @@ export interface ExperienceItem {
 export const EXPERIENCE: ExperienceItem[] = [
   {
     role: "Data Analyst",
-    roleProgression: "Progressed from Data Associate",
     company: "Madul Tech Software Private Limited",
-    location: "Hyderabad, Telangana, India",
+    location: "Hyderabad, India",
     period: "Mar 2024 – Present",
-    highlightTag: "Current Role · Analytics & BI",
+    highlightTag: "Current Role · Analytics & Reporting",
     summary:
-      "Delivering end-to-end SQL, Python/Pandas, Power BI, and statistical analytics solutions across e-commerce sales performance and customer retention.",
-    projects: [
-      {
-        title: "Customer Churn & Retention Analytics",
-        stack: "SQL · Python · Pandas · Power BI · Statistics",
-        bullets: [
-          "Analyzed customer subscription, usage, payment, and engagement data using SQL and Python/Pandas to identify factors associated with customer churn.",
-          "Developed an interactive Power BI dashboard monitoring churn rate, retention rate, customer tenure, subscription plans, and churn trends across customer segments.",
-          "Performed customer segmentation and statistical analysis to identify high-risk customer groups and key retention patterns.",
-          "Presented data-driven recommendations focused on customer onboarding, retention strategies, and reducing churn.",
-        ],
-      },
-      {
-        title: "E-Commerce Sales & Customer Analytics Dashboard",
-        roleNote: "Data Associate",
-        stack: "SQL · Python · Pandas · Power BI · Excel",
-        bullets: [
-          "Analyzed e-commerce sales, customer, product, and regional data using SQL and Python/Pandas to identify revenue trends, customer behavior, and product performance.",
-          "Built an interactive Power BI dashboard tracking revenue, orders, profit, average order value (AOV), customer segments, and monthly sales trends.",
-          "Performed KPI and profitability analysis to identify high-performing products, low-margin categories, and customer segments requiring business attention.",
-          "Transformed analytical findings into actionable business recommendations for sales growth, customer retention, and product optimization.",
-        ],
-      },
+      "Transforming business data into reliable recurring reports, KPI dashboards, and actionable stakeholder recommendations.",
+    bullets: [
+      "Analyze business data and prepare recurring reports using SQL, Excel, Power BI and Tableau to support business decision making.",
+      "Clean, transform and validate datasets using joins, aggregations and data-quality checks to improve reporting consistency.",
+      "Build and maintain KPI dashboards communicating business performance, trends and areas requiring attention.",
+      "Translate analytical findings into clear business insights and recommendations for stakeholders.",
     ],
   },
   {
-    role: "Sales & Operations Assistant",
+    role: "Sales Assistant",
     company: "Betfred",
     location: "London, United Kingdom",
     period: "2022 – 2024",
-    highlightTag: "UK Commercial Operations & Reporting",
+    highlightTag: "UK Operations & Daily Reporting",
     summary:
-      "Managed high-volume customer betting transactions and daily financial reconciliation in a regulated UK retail environment.",
+      "Processed high-volume transactions and supported daily financial reconciliation and business monitoring in a regulated UK retail environment.",
     bullets: [
-      "Generated daily business performance figures and audited cash-handling reports to ensure accurate end-of-day financial reporting.",
-      "Monitored customer betting patterns and reviewed system-generated pattern reports to support risk and business monitoring.",
-      "Processed and settled transactions through Betfred back-end software while maintaining strict data and settlement accuracy.",
-      "Operated fixed-odds and sports betting terminals, resolving customer queries with clear communication and attention to detail.",
+      "Processed customer transactions using back-end software while maintaining accuracy and adherence to operating procedures.",
+      "Monitored customer betting patterns and reviewed reports to support business monitoring.",
+      "Generated daily business figures and checked cash-handling reports for accurate end-of-day reporting.",
     ],
   },
 ];
@@ -382,9 +372,10 @@ export const EDUCATION = [
 export const STRENGTHS = [
   "Analytical Thinking",
   "Problem Solving",
+  "Data Storytelling",
   "Attention to Detail",
-  "Quick Learner",
-  "Executive Communication",
+  "Business Reporting",
+  "Stakeholder Communication",
 ];
 
 export const ABOUT_WORKFLOW = [

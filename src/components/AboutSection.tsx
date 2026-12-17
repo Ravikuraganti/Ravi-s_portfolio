@@ -22,7 +22,7 @@ export default function AboutSection() {
               <strong className="font-medium text-slate-200">
                 Data Analyst
               </strong>{" "}
-              (progressed from Data Associate) at{" "}
+              at{" "}
               <strong className="font-medium text-slate-200">
                 Madul Tech Software Private Limited
               </strong>{" "}
